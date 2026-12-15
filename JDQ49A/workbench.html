@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JDQ49A · 电路工作台</title>
+<style>
+*{box-sizing:border-box}body{max-width:1350px;margin:auto;padding:18px;color:#253832;background:#f6f2e8;font:15px/1.6 system-ui}
+h1{font: bold 28px Georgia;margin:8px 0}a{color:#136557}button,select,input{font:inherit;padding:4px;border-radius:4px;border:1px solid #b7b2a7;background:#fffaf1;max-width:100%}button{cursor:pointer;padding:5px 11px}button:enabled:hover,#apply,#solve:enabled{background:#166455;color:white}
+.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:9px 0}
+#panels{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:12px}aside{min-width:0;background:#ebe4d6;padding:14px;border-radius:7px}#map{overflow:auto;height:65vh;border:1px solid #c0b9a7;background:#fffdf6;border-radius:6px}
+svg{background:#fffdf6}svg path{stroke:#59736b;stroke-width:1.6;fill:none}svg text{font:12px monospace;text-anchor:middle;fill:#264139}svg .label{font-weight:bold;font-size:14px}svg .meter{font-size:10px}svg .amps{font-size:14px;fill:#ae4b26}svg .dot{fill:#234a40}svg .arrow{fill:#cb5927;stroke:none;transform-box:fill-box;transform-origin:center}
+svg g[data-pick]{cursor:pointer}svg g[data-pick]:hover path,svg .selected path{stroke:#d86429;stroke-width:2.7}svg .selected text{fill:#bf4714;font-weight:bold}
+svg .live>path:not(.arrow){stroke-dasharray:9 4;animation:flow 1s linear infinite}svg .live.reverse>path:not(.arrow){animation-direction:reverse}
+@keyframes flow{to{stroke-dashoffset:-26}}
+#msg{font-weight:600;color:#8f401d}#time,canvas{width:100%}#value{font:16px monospace}#detail{overflow-wrap:anywhere}#val{width:125px}
+#plot{position:relative;background:#132f29;margin:12px 0}#cursor{position:absolute;top:0;bottom:0;width:1px;background:#f9af65}canvas{display:block;height:128px}small{color:#565d4c}
+@media(max-width:800px){#panels{grid-template-columns:100%}#map{height:44vh}body{padding:10px}}
+svg.pair{display:block;margin:auto}svg.pair .amps,svg.pair .meter{font-size:12px}svg.pair path{stroke:#263e38;stroke-width:1.9}svg.pair .arrow{stroke:none}svg.pair .live>path{animation:none;stroke-dasharray:none}svg.pair .selected path,svg.pair g[data-pick]:hover path{stroke:#ce5622}
+</style>
+<body data-model="JDQ49A">
+<a href="index.html" id="back">← 返回演奏台</a>
+<h1>JDQ49A　电路工作台</h1>
+<div class="row"><select id="key" aria-label="键位与独立电路"></select><select id="stage" aria-label="电路分图"></select>
+<select id="layout" aria-label="布局"><option>原图式布局</option><option>端子矩阵</option></select> <a target="_blank" href="../JDQ49/佳莺JDQ49A.pdf">对照原图 ↗</a> <label>缩放 <input id="zoom" type="range" min="40" max="180" value="100"></label>
+<button id="svg">保存分图 SVG</button><button id="deck">导出整份网表</button></div>
+<div id="panels"><div id="map"></div><aside>
+<div id="msg"></div>
+<div class="row"><select id="probe" aria-label="探针"></select><button id="pause">暂停</button></div>
+<div id="detail"></div>
+<div id="plot"><canvas id="trace" width="640" height="240"></canvas><span id="cursor"></span></div>
+<div id="value"></div><input id="time" aria-label="时间帧" type="range" min="0">
+<div id="edit"><div class="row"><input id="val" type="number" step="any" aria-label="元件值"><span id="unit"></span><button id="apply">应用</button><button id="cut">断路</button></div></div>
+<div class="row"><button id="solve">本机重算</button><button id="reset">恢复默认</button></div>
+<small>点击节点名或导线读电压，点击元件读电流。黑点表示相连，交叉无点表示不相连。端子按网表顺序标记，箭头为常规电流方向。切换键位会重置实验。</small>
+</aside></div>
+<p>主振荡、分频、颤音和节奏时钟参照原图布局，其余分图采用端子矩阵。交叉反馈线在中心不相连。分图按仿真网表生成，编号为模型位号。音色支路是隔离的测试电路。颤音、节奏与打击乐单独求解。工作台实验不改变演奏台音色。</p>
+<details><summary>本机重算与断路说明</summary>在项目根目录运行 <code>python engine/bench_server.py</code>，然后<a href="http://127.0.0.1:17862/JDQ49A/workbench.html">打开本机版</a>。需要 Python、NumPy、Node.js 和 ngspice。离线可查看参考数据、改参及导出。断路用 10¹² Ω 或 10⁻¹⁸ F 近似。图中为慢放的采样瞬态，非实时示波器。</details>
+<script src="flow.js"></script><script src="../engine/bench.js"></script></body></html>

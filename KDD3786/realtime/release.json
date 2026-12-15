@@ -1,0 +1,30 @@
+{
+  "rate": 9600,
+  "ms": 300,
+  "results": [
+    {
+      "style": 4,
+      "mode": 0,
+      "tone": 2,
+      "events": [
+        1
+      ]
+    },
+    {
+      "style": 4,
+      "mode": 1,
+      "tone": 3,
+      "events": [
+        1
+      ]
+    },
+    {
+      "style": 5,
+      "mode": 0,
+      "tone": 1,
+      "events": [
+        1
+      ]
+    }
+  ]
+}

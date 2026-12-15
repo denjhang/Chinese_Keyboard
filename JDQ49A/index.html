@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>佳莺 JDQ-49A · 节奏电子琴</title>
+<link rel="stylesheet" href="style.css">
+<a href="workbench.html">电路工作台 · 分图、波形与改参 ↗</a>
+<header><div><small>常州电子仪器厂　 /　音阶与节奏研究</small><h1>佳莺　JDQ-49A</h1></div><nav><a href="../JDQ49/index.html">切换 JDQ-49</a>　<a href="../JDQ49/佳莺JDQ49A.pdf">原厂图纸 ↗</a></nav></header>
+<main>
+<section class="strip">
+<div><small>01　音源</small><div class="line"><button id="power" class="on">电源</button><select id="source" aria-label="声源"><option>WASM 负载</option><option>ngspice 回放</option></select></div></div>
+<div><small>02　音色选择</small><div id="tonesRow" class="line"></div></div>
+<div><small>03　演奏</small><div class="line"><button id="vib">颤音</button><button id="hold">保持</button><button id="equal">标准音</button><label>音量 <input id="volume" type="range" value="42"></label></div></div>
+</section>
+<div class="rhythm">
+<div class="line"><button id="play">▶ 启动节奏</button><select id="pattern" aria-label="节奏选择"></select><label>速度 <input id="tempo" type="range" min="0" max="100" value="50"></label><b id="bpm"></b><label>节奏音量 <input id="level" type="range" value="38"></label></div>
+<div id="steps"></div><span id="legend">● 低鼓　◆ 高音打击　· 空拍</span>
+</div>
+<div class="line" id="status"></div>
+<div id="scroll"><div id="keys"></div></div>
+</main>
+<p>用 A W S E D F T G Y H U J K 演奏，Z / X 换八度，空格清音。每组保留最高键。默认按原图键阻计算，开启“标准音”可切换到 A4 = 440 Hz 十二平均律。</p>
+<details open><summary>音源测量与四组微调</summary>
+<div id="read"></div><canvas id="scope" width="1280" height="190"></canvas>
+<p>橙线为功放端，青线为 8 Ω 负载。显示原始模型持续音的两个周期。两端微调作用于 WASM 模式，网表按默认阻值导出。</p>
+<div id="trims"></div>
+<div class="line"><button id="reset">微调归零</button><button id="mute">断开扬声器</button><button id="save">导出 ngspice</button><button id="lt">导出 LTspice</button><a href="active/tuning.csv">逐键音准</a><a href="active/sustain.csv">持续音测量</a></div>
+</details>
+<details><summary>节奏电路与开关译码</summary>
+<p>速度按 47 kΩ 调节范围映射。显示的 BPM 按两个时钟脉冲为一拍换算。节奏名称按实验接线标注，原厂档名、打击乐音色和开关机械联动未获实机确认。</p>
+<div id="switchInfo"></div><a href="tempo.cir">节奏时钟网表</a>　<a href="drum.cir">打击乐网表</a>
+<a href="matrix.png"><img loading="lazy" src="matrix.png" alt="四行二极管矩阵及两级分频"></a>
+</details>
+<details id="assembly"><summary>四组音源与节奏板 · 3D 示意</summary>
+<label>拆分 <input type="range" id="split" value="20"></label>　<span id="partName">拖动旋转，点击定位。板件位置为示意。</span><div id="scene"></div></details>
+<details><summary>原图键盘与试听</summary>
+<a href="keys.png"><img loading="lazy" src="keys.png" alt="键盘开关板阻值"></a>
+<p>原图从 C1 到 C5 编号，页面沿用 JDQ-49 的 C2 至 C6 标记，频率为模型假设。</p>
+<audio controls preload="none" src="JDQ49A-AB.wav"></audio>
+<p>前 24 秒为四种音色的实时与回放对照，随后为节奏试听。</p></details>
+<script src="../engine/core.js"></script><script src="../engine/runtime.js"></script>
+<script src="../engine/three.js"></script><script src="../engine/viewer.js"></script>
+<script src="model.js"></script><script src="active.js"></script><script src="active-bank.js"></script>
+<script src="beats.js"></script><script src="rhythm.js"></script><script src="app.js"></script></html>

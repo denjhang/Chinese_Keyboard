@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "keyboard, pointer, priority, latch, release, power",
+    "spice: 58 live key/tap checks",
+    "spice: both exported decks match input files",
+    "wasm: 58 live key/tap checks",
+    "cut, restore, capacitance and pitch",
+    "wasm: both exported decks match input files",
+    "video metadata, WebGL scene, separation, rotation, zoom and selection: BG5　/　一级分频",
+    "390px layout"
+  ],
+  "errors": []
+}

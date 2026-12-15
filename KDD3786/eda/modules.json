@@ -1,0 +1,2673 @@
+{
+  "folder": "KDD3786",
+  "title": "Jinjiao KDD3786",
+  "scope": "Model reconstruction   /   Keyboard values inferred   /   Verify IC and switch pinouts",
+  "modules": {
+    "Power": [
+      {
+        "ref": "D01",
+        "kind": "D",
+        "value": "1N4001",
+        "nets": [
+          "AC1",
+          "RAW"
+        ]
+      },
+      {
+        "ref": "D02",
+        "kind": "D",
+        "value": "1N4001",
+        "nets": [
+          "AC2",
+          "RAW"
+        ]
+      },
+      {
+        "ref": "D03",
+        "kind": "D",
+        "value": "1N4001",
+        "nets": [
+          "GND",
+          "AC1"
+        ]
+      },
+      {
+        "ref": "D04",
+        "kind": "D",
+        "value": "1N4001",
+        "nets": [
+          "GND",
+          "AC2"
+        ]
+      },
+      {
+        "ref": "C01",
+        "kind": "C",
+        "value": "330u",
+        "nets": [
+          "RAW",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R01",
+        "kind": "R",
+        "value": "510r",
+        "nets": [
+          "RAW",
+          "Z9"
+        ]
+      },
+      {
+        "ref": "D05",
+        "kind": "D",
+        "value": "2CW14",
+        "nets": [
+          "GND",
+          "Z9"
+        ]
+      },
+      {
+        "ref": "C02",
+        "kind": "C",
+        "value": "22u",
+        "nets": [
+          "Z9",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q01",
+        "kind": "Q",
+        "value": "9013",
+        "nets": [
+          "RAW",
+          "Z9",
+          "BAT"
+        ]
+      },
+      {
+        "ref": "C03",
+        "kind": "C",
+        "value": "470u",
+        "nets": [
+          "BAT",
+          "GND"
+        ]
+      },
+      {
+        "ref": "K1",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "BAT",
+          "V9"
+        ]
+      },
+      {
+        "ref": "B1",
+        "kind": "B",
+        "value": "9V",
+        "nets": [
+          "BAT",
+          "GND"
+        ]
+      },
+      {
+        "ref": "T1",
+        "kind": "X",
+        "value": "220/12V",
+        "nets": [
+          "AC1",
+          "AC2"
+        ]
+      }
+    ],
+    "Oscillator": [
+      {
+        "ref": "R11",
+        "kind": "R",
+        "value": "51r",
+        "nets": [
+          "V9",
+          "V8"
+        ]
+      },
+      {
+        "ref": "R12",
+        "kind": "R",
+        "value": "1k",
+        "nets": [
+          "V8",
+          "REF"
+        ]
+      },
+      {
+        "ref": "D11",
+        "kind": "D",
+        "value": "2CW",
+        "nets": [
+          "DZ",
+          "REF"
+        ]
+      },
+      {
+        "ref": "D12",
+        "kind": "D",
+        "value": "2CK",
+        "nets": [
+          "DZ",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q11",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "V8",
+          "REF",
+          "VS"
+        ]
+      },
+      {
+        "ref": "C11",
+        "kind": "C",
+        "value": "220u",
+        "nets": [
+          "V8",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C12",
+        "kind": "C",
+        "value": "100u",
+        "nets": [
+          "VS",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R13",
+        "kind": "R",
+        "value": "16k",
+        "nets": [
+          "VS",
+          "B12"
+        ]
+      },
+      {
+        "ref": "R14",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "B12",
+          "LIMIT"
+        ]
+      },
+      {
+        "ref": "D13",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "LIMIT",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R15",
+        "kind": "R",
+        "value": "4.3k",
+        "nets": [
+          "VS",
+          "B13"
+        ]
+      },
+      {
+        "ref": "Q12",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "B13",
+          "B12",
+          "KEY"
+        ]
+      },
+      {
+        "ref": "Q13",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "VS",
+          "B13",
+          "OSC"
+        ]
+      },
+      {
+        "ref": "C13",
+        "kind": "C",
+        "value": "10n",
+        "nets": [
+          "KEY",
+          "OSC"
+        ]
+      },
+      {
+        "ref": "R16",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "OSC",
+          "CLK1"
+        ]
+      },
+      {
+        "ref": "R17",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "OSC",
+          "DIV"
+        ]
+      },
+      {
+        "ref": "R18",
+        "kind": "R",
+        "value": "510r",
+        "nets": [
+          "DIV",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R19",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "DIV",
+          "FB"
+        ]
+      },
+      {
+        "ref": "C14",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "DIV",
+          "GND"
+        ]
+      }
+    ],
+    "Tone": [
+      {
+        "ref": "IC1",
+        "kind": "X",
+        "value": "4520",
+        "nets": [
+          "VCLK",
+          "V9",
+          "FB",
+          "NC4",
+          "NC5",
+          "NC6",
+          "GND",
+          "GND",
+          "CLK1",
+          "V9",
+          "F8",
+          "F4",
+          "F2",
+          "F1",
+          "GND",
+          "V9"
+        ]
+      },
+      {
+        "ref": "R21",
+        "kind": "R",
+        "value": "47k",
+        "nets": [
+          "VIB",
+          "VCLK"
+        ]
+      },
+      {
+        "ref": "R22",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "F1",
+          "T1"
+        ]
+      },
+      {
+        "ref": "R23",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "F2",
+          "T1"
+        ]
+      },
+      {
+        "ref": "R24",
+        "kind": "R",
+        "value": "6.2k",
+        "nets": [
+          "F2",
+          "T2"
+        ]
+      },
+      {
+        "ref": "R25",
+        "kind": "R",
+        "value": "15k",
+        "nets": [
+          "F2",
+          "T3"
+        ]
+      },
+      {
+        "ref": "R26",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "F4",
+          "T1"
+        ]
+      },
+      {
+        "ref": "R27",
+        "kind": "R",
+        "value": "15k",
+        "nets": [
+          "F4",
+          "T3"
+        ]
+      },
+      {
+        "ref": "R28",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "F4",
+          "T6"
+        ]
+      },
+      {
+        "ref": "R29",
+        "kind": "R",
+        "value": "6.2k",
+        "nets": [
+          "F8",
+          "T3"
+        ]
+      },
+      {
+        "ref": "R30",
+        "kind": "R",
+        "value": "8.2k",
+        "nets": [
+          "F8",
+          "T6"
+        ]
+      },
+      {
+        "ref": "R31",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "F8",
+          "T5"
+        ]
+      },
+      {
+        "ref": "R32",
+        "kind": "R",
+        "value": "4.7k",
+        "nets": [
+          "PICK",
+          "LP"
+        ]
+      },
+      {
+        "ref": "R33",
+        "kind": "R",
+        "value": "4.7k",
+        "nets": [
+          "LP",
+          "MELODY"
+        ]
+      },
+      {
+        "ref": "C22",
+        "kind": "C",
+        "value": "6800p",
+        "nets": [
+          "BRIGHT",
+          "MELODY"
+        ]
+      },
+      {
+        "ref": "C23",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "LP",
+          "GND"
+        ]
+      },
+      {
+        "ref": "K4",
+        "kind": "X",
+        "value": "2×6",
+        "nets": [
+          "T1",
+          "T2",
+          "T3",
+          "T6",
+          "T5",
+          "T6",
+          "PICK",
+          "BRIGHT",
+          "T6",
+          "T3",
+          "PLUCK"
+        ]
+      }
+    ],
+    "Tempo": [
+      {
+        "ref": "R20",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "VIBAC",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C21",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "VIB",
+          "VIBAC"
+        ]
+      },
+      {
+        "ref": "IC2",
+        "kind": "X",
+        "value": "4069",
+        "nets": [
+          "TP0",
+          "TP1",
+          "TP1",
+          "TP2",
+          "TP2",
+          "TEMPO",
+          "GND",
+          "VIB",
+          "VO1",
+          "VO1",
+          "VO2",
+          "VO2",
+          "VO3",
+          "V9"
+        ]
+      },
+      {
+        "ref": "R61",
+        "kind": "R",
+        "value": "100k",
+        "nets": [
+          "TP0",
+          "TP3"
+        ]
+      },
+      {
+        "ref": "R62",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "TP1",
+          "TP4"
+        ]
+      },
+      {
+        "ref": "C61",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "TP2",
+          "TP3"
+        ]
+      },
+      {
+        "ref": "R63",
+        "kind": "R",
+        "value": "47k",
+        "nets": [
+          "TEMPO",
+          "CLK3"
+        ]
+      },
+      {
+        "ref": "R64",
+        "kind": "R",
+        "value": "100k",
+        "nets": [
+          "VO3",
+          "VO4"
+        ]
+      },
+      {
+        "ref": "R65",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "VO2",
+          "VO5"
+        ]
+      },
+      {
+        "ref": "C62",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "VO1",
+          "VO4"
+        ]
+      },
+      {
+        "ref": "W3",
+        "kind": "W",
+        "value": "47k",
+        "nets": [
+          "TP4",
+          "TP3",
+          "TP3"
+        ]
+      },
+      {
+        "ref": "W5",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "VO5",
+          "VO4",
+          "VO4"
+        ]
+      }
+    ],
+    "Sequencer": [
+      {
+        "ref": "IC3",
+        "kind": "X",
+        "value": "4017",
+        "nets": [
+          "S5",
+          "S1",
+          "S0",
+          "S2",
+          "S6",
+          "S7",
+          "S3",
+          "GND",
+          "S8",
+          "S4",
+          "S9",
+          "NC12",
+          "GND",
+          "CLK3",
+          "RESET",
+          "V9"
+        ]
+      },
+      {
+        "ref": "C51",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "V9",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R51",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "RESET",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C52",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "CLK3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R52",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "DOWN",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R53",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "BEATP",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C53",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "DOWN",
+          "BEATP"
+        ]
+      },
+      {
+        "ref": "D51",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "S4",
+          "DOWN"
+        ]
+      },
+      {
+        "ref": "D52",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "S0",
+          "DOWN"
+        ]
+      },
+      {
+        "ref": "R54",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "DOWN",
+          "LGB"
+        ]
+      },
+      {
+        "ref": "R55",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "TRIG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R56",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "TRIG",
+          "LRB"
+        ]
+      },
+      {
+        "ref": "Q51",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "V9",
+          "LGB",
+          "LG"
+        ]
+      },
+      {
+        "ref": "Q52",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "V9",
+          "LRB",
+          "LR"
+        ]
+      },
+      {
+        "ref": "LED1",
+        "kind": "D",
+        "value": "绿",
+        "nets": [
+          "LG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "LED2",
+        "kind": "D",
+        "value": "红",
+        "nets": [
+          "LR",
+          "GND"
+        ]
+      },
+      {
+        "ref": "CT0",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "S1",
+          "P0"
+        ]
+      },
+      {
+        "ref": "RT0",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "P0",
+          "GND"
+        ]
+      },
+      {
+        "ref": "DT0",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "P0",
+          "TRIG"
+        ]
+      },
+      {
+        "ref": "CT1",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "S2",
+          "P1"
+        ]
+      },
+      {
+        "ref": "RT1",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "P1",
+          "GND"
+        ]
+      },
+      {
+        "ref": "DT1",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "P1",
+          "TRIG"
+        ]
+      },
+      {
+        "ref": "CT2",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "S6",
+          "P2"
+        ]
+      },
+      {
+        "ref": "RT2",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "P2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "DT2",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "P2",
+          "TRIG"
+        ]
+      },
+      {
+        "ref": "CT3",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "S3",
+          "P3"
+        ]
+      },
+      {
+        "ref": "RT3",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "P3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "DT3",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "P3",
+          "TRIG"
+        ]
+      },
+      {
+        "ref": "K3",
+        "kind": "X",
+        "value": "2×6",
+        "nets": [
+          "S8",
+          "S8",
+          "S4",
+          "S4",
+          "S3",
+          "S2",
+          "RESET",
+          "GND",
+          "S1",
+          "S2"
+        ]
+      },
+      {
+        "ref": "K2",
+        "kind": "X",
+        "value": "DPDT",
+        "nets": [
+          "TRIG",
+          "CYM",
+          "CHG",
+          "BEATP",
+          "DRUM",
+          "CHORD"
+        ]
+      }
+    ],
+    "Drums": [
+      {
+        "ref": "D71",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "DRUM",
+          "DRD"
+        ]
+      },
+      {
+        "ref": "R71",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "DRD",
+          "DR1"
+        ]
+      },
+      {
+        "ref": "R72",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "DR1",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R73",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "V8",
+          "DR2"
+        ]
+      },
+      {
+        "ref": "R74",
+        "kind": "R",
+        "value": "100k",
+        "nets": [
+          "DR3",
+          "DR4"
+        ]
+      },
+      {
+        "ref": "R75",
+        "kind": "R",
+        "value": "100k",
+        "nets": [
+          "DR2",
+          "DR4"
+        ]
+      },
+      {
+        "ref": "R76",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "DR2",
+          "DRO"
+        ]
+      },
+      {
+        "ref": "C71",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "DR1",
+          "DR2"
+        ]
+      },
+      {
+        "ref": "C72",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "DR1",
+          "DR3"
+        ]
+      },
+      {
+        "ref": "C73",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "DR4",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C74",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "DRO",
+          "MIX"
+        ]
+      },
+      {
+        "ref": "Q71",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "DR2",
+          "DR3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R81",
+        "kind": "R",
+        "value": "33k",
+        "nets": [
+          "CYM",
+          "NZ"
+        ]
+      },
+      {
+        "ref": "C81",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "NZ",
+          "GND"
+        ]
+      },
+      {
+        "ref": "D81",
+        "kind": "D",
+        "value": "2CW",
+        "nets": [
+          "NB",
+          "NZ"
+        ]
+      },
+      {
+        "ref": "R82",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "V8",
+          "NC"
+        ]
+      },
+      {
+        "ref": "R83",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "NE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q81",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "NC",
+          "NB",
+          "NE"
+        ]
+      },
+      {
+        "ref": "C82",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "NE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C83",
+        "kind": "C",
+        "value": "2000p",
+        "nets": [
+          "NC",
+          "NB2"
+        ]
+      },
+      {
+        "ref": "R84",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "V8",
+          "NC2"
+        ]
+      },
+      {
+        "ref": "R85",
+        "kind": "R",
+        "value": "1r",
+        "nets": [
+          "NC2",
+          "NB2"
+        ]
+      },
+      {
+        "ref": "Q82",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "NC2",
+          "NB2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C84",
+        "kind": "C",
+        "value": "1000p",
+        "nets": [
+          "NC2",
+          "NZ3"
+        ]
+      },
+      {
+        "ref": "R86",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "NZ3",
+          "NB3"
+        ]
+      },
+      {
+        "ref": "R87",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "V8",
+          "NB3"
+        ]
+      },
+      {
+        "ref": "R88",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "NB3",
+          "NE3"
+        ]
+      },
+      {
+        "ref": "R89",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "V8",
+          "NC3"
+        ]
+      },
+      {
+        "ref": "C85",
+        "kind": "C",
+        "value": "2000p",
+        "nets": [
+          "NC3",
+          "MIX"
+        ]
+      },
+      {
+        "ref": "C86",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "NE3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q83",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "NC3",
+          "NB3",
+          "NE3"
+        ]
+      },
+      {
+        "ref": "Q84",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "NE3",
+          "NG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R90",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "CYM",
+          "NG"
+        ]
+      }
+    ],
+    "Envelope": [
+      {
+        "ref": "R91",
+        "kind": "R",
+        "value": "8.2k",
+        "nets": [
+          "VIBAC",
+          "MB"
+        ]
+      },
+      {
+        "ref": "Q91",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "V8",
+          "MB",
+          "ME"
+        ]
+      },
+      {
+        "ref": "C91",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "ME",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R92",
+        "kind": "R",
+        "value": "75k",
+        "nets": [
+          "ME",
+          "MG"
+        ]
+      },
+      {
+        "ref": "R93",
+        "kind": "R",
+        "value": "7.5k",
+        "nets": [
+          "MG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R94",
+        "kind": "R",
+        "value": "30k",
+        "nets": [
+          "PLUCK",
+          "MP"
+        ]
+      },
+      {
+        "ref": "C92",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "MP",
+          "MG"
+        ]
+      },
+      {
+        "ref": "R95",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "V8",
+          "MO"
+        ]
+      },
+      {
+        "ref": "Q92",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "MO",
+          "MG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C93",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "MO",
+          "MW"
+        ]
+      },
+      {
+        "ref": "W4",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "MA",
+          "MW",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R96",
+        "kind": "R",
+        "value": "2.2k",
+        "nets": [
+          "MA",
+          "LINPUT"
+        ]
+      },
+      {
+        "ref": "R97",
+        "kind": "R",
+        "value": "750r",
+        "nets": [
+          "LINPUT",
+          "LV"
+        ]
+      },
+      {
+        "ref": "W2",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "LV",
+          "MIXAC",
+          "GND"
+        ]
+      }
+    ],
+    "Chord": [
+      {
+        "ref": "R41",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "CHG",
+          "CG"
+        ]
+      },
+      {
+        "ref": "Q41",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "HC",
+          "CG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R42",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "V8",
+          "HC"
+        ]
+      },
+      {
+        "ref": "C41",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "HC",
+          "HB"
+        ]
+      },
+      {
+        "ref": "R43",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "F1",
+          "HB"
+        ]
+      },
+      {
+        "ref": "D41",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "HB",
+          "GQ"
+        ]
+      },
+      {
+        "ref": "C42",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "HB",
+          "HO"
+        ]
+      },
+      {
+        "ref": "Q42",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "HO",
+          "HB",
+          "HC"
+        ]
+      },
+      {
+        "ref": "C43",
+        "kind": "C",
+        "value": "22u",
+        "nets": [
+          "HC",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R44",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "V8",
+          "HO"
+        ]
+      },
+      {
+        "ref": "C44",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "HO",
+          "CHBUS"
+        ]
+      },
+      {
+        "ref": "C45",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "F2",
+          "GD"
+        ]
+      },
+      {
+        "ref": "D42",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "GD",
+          "GND"
+        ]
+      },
+      {
+        "ref": "D43",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "GB",
+          "GD"
+        ]
+      },
+      {
+        "ref": "C46",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "GB",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R45",
+        "kind": "R",
+        "value": "100k",
+        "nets": [
+          "V8",
+          "GB"
+        ]
+      },
+      {
+        "ref": "Q43",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "GQ",
+          "GB",
+          "GND"
+        ]
+      },
+      {
+        "ref": "D44",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "CB",
+          "GQ"
+        ]
+      },
+      {
+        "ref": "R46",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "V8",
+          "CE"
+        ]
+      },
+      {
+        "ref": "R47",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "F2",
+          "CB"
+        ]
+      },
+      {
+        "ref": "C47",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "CE",
+          "CB"
+        ]
+      },
+      {
+        "ref": "C48",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "CB",
+          "CC"
+        ]
+      },
+      {
+        "ref": "R48",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "V8",
+          "CC"
+        ]
+      },
+      {
+        "ref": "Q44",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "CC",
+          "CB",
+          "CE"
+        ]
+      },
+      {
+        "ref": "Q45",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "CE",
+          "CG2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C49",
+        "kind": "C",
+        "value": "33u",
+        "nets": [
+          "CE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R49",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "CHORD",
+          "CG2"
+        ]
+      },
+      {
+        "ref": "C413",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "CC",
+          "CHBUS"
+        ]
+      }
+    ],
+    "Mixer": [
+      {
+        "ref": "R101",
+        "kind": "R",
+        "value": "620k",
+        "nets": [
+          "CHBUS",
+          "MIX"
+        ]
+      },
+      {
+        "ref": "C101",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "MIX",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R102",
+        "kind": "R",
+        "value": "270k",
+        "nets": [
+          "MIX",
+          "PRE"
+        ]
+      },
+      {
+        "ref": "C102",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "MIX",
+          "PRE"
+        ]
+      },
+      {
+        "ref": "Q101",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "PRE",
+          "MIX",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R103",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "V8",
+          "PRE"
+        ]
+      },
+      {
+        "ref": "C103",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "PRE",
+          "MIXAC"
+        ]
+      },
+      {
+        "ref": "C104",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "MIXAC",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R104",
+        "kind": "R",
+        "value": "75k",
+        "nets": [
+          "MIX",
+          "MICAC"
+        ]
+      },
+      {
+        "ref": "C105",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "MIC",
+          "MICAC"
+        ]
+      },
+      {
+        "ref": "R105",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "V9",
+          "MIC"
+        ]
+      },
+      {
+        "ref": "W1",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "RINPUT",
+          "MELODY",
+          "GND"
+        ]
+      }
+    ],
+    "Right Amp": [
+      {
+        "ref": "CR1",
+        "kind": "C",
+        "value": "10u",
+        "nets": [
+          "RIN",
+          "RINPUT"
+        ]
+      },
+      {
+        "ref": "RR1",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "ROUT",
+          "RIN"
+        ]
+      },
+      {
+        "ref": "CR2",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "ROUT",
+          "RIN"
+        ]
+      },
+      {
+        "ref": "QR1",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "RLO",
+          "RIN",
+          "RE"
+        ]
+      },
+      {
+        "ref": "RR2",
+        "kind": "R",
+        "value": "51r",
+        "nets": [
+          "RE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "QR2",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "RHI",
+          "RB",
+          "RLO"
+        ]
+      },
+      {
+        "ref": "RR3",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "RB",
+          "RLO"
+        ]
+      },
+      {
+        "ref": "DR1",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "RHI",
+          "RB"
+        ]
+      },
+      {
+        "ref": "QR3",
+        "kind": "Q",
+        "value": "9013",
+        "nets": [
+          "V9",
+          "RHI",
+          "ROUT"
+        ]
+      },
+      {
+        "ref": "QR4",
+        "kind": "P",
+        "value": "9012",
+        "nets": [
+          "GND",
+          "RLO",
+          "ROUT"
+        ]
+      },
+      {
+        "ref": "RR4",
+        "kind": "R",
+        "value": "750r",
+        "nets": [
+          "RHI",
+          "RSP"
+        ]
+      },
+      {
+        "ref": "CR3",
+        "kind": "C",
+        "value": "100u",
+        "nets": [
+          "RSP",
+          "ROUT"
+        ]
+      }
+    ],
+    "Left Amp": [
+      {
+        "ref": "CL1",
+        "kind": "C",
+        "value": "10u",
+        "nets": [
+          "LIN",
+          "LINPUT"
+        ]
+      },
+      {
+        "ref": "RL1",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "LOUT",
+          "LIN"
+        ]
+      },
+      {
+        "ref": "CL2",
+        "kind": "C",
+        "value": "2200p",
+        "nets": [
+          "LOUT",
+          "LIN"
+        ]
+      },
+      {
+        "ref": "QL1",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "LLO",
+          "LIN",
+          "LE"
+        ]
+      },
+      {
+        "ref": "RL2",
+        "kind": "R",
+        "value": "51r",
+        "nets": [
+          "LE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "QL2",
+        "kind": "Q",
+        "value": "3DG201",
+        "nets": [
+          "LHI",
+          "LB",
+          "LLO"
+        ]
+      },
+      {
+        "ref": "RL3",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "LB",
+          "LLO"
+        ]
+      },
+      {
+        "ref": "DL1",
+        "kind": "D",
+        "value": "2CK44",
+        "nets": [
+          "LHI",
+          "LB"
+        ]
+      },
+      {
+        "ref": "QL3",
+        "kind": "Q",
+        "value": "9013",
+        "nets": [
+          "V9",
+          "LHI",
+          "LOUT"
+        ]
+      },
+      {
+        "ref": "QL4",
+        "kind": "P",
+        "value": "9012",
+        "nets": [
+          "GND",
+          "LLO",
+          "LOUT"
+        ]
+      },
+      {
+        "ref": "RL4",
+        "kind": "R",
+        "value": "750r",
+        "nets": [
+          "LHI",
+          "LSP"
+        ]
+      },
+      {
+        "ref": "CL3",
+        "kind": "C",
+        "value": "100u",
+        "nets": [
+          "LSP",
+          "LOUT"
+        ]
+      }
+    ],
+    "Interfaces": [
+      {
+        "ref": "SP1",
+        "kind": "Y",
+        "value": "8r",
+        "nets": [
+          "V9",
+          "RSP"
+        ]
+      },
+      {
+        "ref": "SP2",
+        "kind": "Y",
+        "value": "8r",
+        "nets": [
+          "V9",
+          "LSP"
+        ]
+      },
+      {
+        "ref": "J1",
+        "kind": "X",
+        "value": "MIC",
+        "nets": [
+          "MIC",
+          "GND"
+        ]
+      },
+      {
+        "ref": "J2",
+        "kind": "X",
+        "value": "OUT",
+        "nets": [
+          "JACKR",
+          "RSP"
+        ]
+      },
+      {
+        "ref": "J3",
+        "kind": "X",
+        "value": "OUT",
+        "nets": [
+          "JACKL",
+          "LSP"
+        ]
+      },
+      {
+        "ref": "RJ1",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "V9",
+          "JACKR"
+        ]
+      },
+      {
+        "ref": "RJ2",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "V9",
+          "JACKL"
+        ]
+      }
+    ],
+    "Keyboard": [
+      {
+        "ref": "RK1",
+        "kind": "R",
+        "value": "10.7k",
+        "nets": [
+          "KEY",
+          "K1"
+        ]
+      },
+      {
+        "ref": "SK1",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K1",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK2",
+        "kind": "R",
+        "value": "1.5k",
+        "nets": [
+          "K1",
+          "K2"
+        ]
+      },
+      {
+        "ref": "SK2",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK3",
+        "kind": "R",
+        "value": "1.3k",
+        "nets": [
+          "K2",
+          "K3"
+        ]
+      },
+      {
+        "ref": "SK3",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK4",
+        "kind": "R",
+        "value": "1.47k",
+        "nets": [
+          "K3",
+          "K4"
+        ]
+      },
+      {
+        "ref": "SK4",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K4",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK5",
+        "kind": "R",
+        "value": "1.47k",
+        "nets": [
+          "K4",
+          "K5"
+        ]
+      },
+      {
+        "ref": "SK5",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K5",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK6",
+        "kind": "R",
+        "value": "1.54k",
+        "nets": [
+          "K5",
+          "K6"
+        ]
+      },
+      {
+        "ref": "SK6",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K6",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK7",
+        "kind": "R",
+        "value": "1.5k",
+        "nets": [
+          "K6",
+          "K7"
+        ]
+      },
+      {
+        "ref": "SK7",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK8",
+        "kind": "R",
+        "value": "1.82k",
+        "nets": [
+          "K7",
+          "K8"
+        ]
+      },
+      {
+        "ref": "SK8",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K8",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK9",
+        "kind": "R",
+        "value": "1.69k",
+        "nets": [
+          "K8",
+          "K9"
+        ]
+      },
+      {
+        "ref": "SK9",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K9",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK10",
+        "kind": "R",
+        "value": "1.91k",
+        "nets": [
+          "K9",
+          "K10"
+        ]
+      },
+      {
+        "ref": "SK10",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K10",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK11",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "K10",
+          "K11"
+        ]
+      },
+      {
+        "ref": "SK11",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K11",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK12",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "K11",
+          "K12"
+        ]
+      },
+      {
+        "ref": "SK12",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K12",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK13",
+        "kind": "R",
+        "value": "2.21k",
+        "nets": [
+          "K12",
+          "K13"
+        ]
+      },
+      {
+        "ref": "SK13",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K13",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK14",
+        "kind": "R",
+        "value": "2.37k",
+        "nets": [
+          "K13",
+          "K14"
+        ]
+      },
+      {
+        "ref": "SK14",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K14",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK15",
+        "kind": "R",
+        "value": "2.43k",
+        "nets": [
+          "K14",
+          "K15"
+        ]
+      },
+      {
+        "ref": "SK15",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K15",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK16",
+        "kind": "R",
+        "value": "2.61k",
+        "nets": [
+          "K15",
+          "K16"
+        ]
+      },
+      {
+        "ref": "SK16",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K16",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK17",
+        "kind": "R",
+        "value": "2.74k",
+        "nets": [
+          "K16",
+          "K17"
+        ]
+      },
+      {
+        "ref": "SK17",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K17",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK18",
+        "kind": "R",
+        "value": "2.8k",
+        "nets": [
+          "K17",
+          "K18"
+        ]
+      },
+      {
+        "ref": "SK18",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K18",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK19",
+        "kind": "R",
+        "value": "3.09k",
+        "nets": [
+          "K18",
+          "K19"
+        ]
+      },
+      {
+        "ref": "SK19",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K19",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK20",
+        "kind": "R",
+        "value": "3.4k",
+        "nets": [
+          "K19",
+          "K20"
+        ]
+      },
+      {
+        "ref": "SK20",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K20",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK21",
+        "kind": "R",
+        "value": "3.4k",
+        "nets": [
+          "K20",
+          "K21"
+        ]
+      },
+      {
+        "ref": "SK21",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K21",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK22",
+        "kind": "R",
+        "value": "3.57k",
+        "nets": [
+          "K21",
+          "K22"
+        ]
+      },
+      {
+        "ref": "SK22",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K22",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK23",
+        "kind": "R",
+        "value": "3.92k",
+        "nets": [
+          "K22",
+          "K23"
+        ]
+      },
+      {
+        "ref": "SK23",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K23",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK24",
+        "kind": "R",
+        "value": "4.02k",
+        "nets": [
+          "K23",
+          "K24"
+        ]
+      },
+      {
+        "ref": "SK24",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K24",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK25",
+        "kind": "R",
+        "value": "4.42k",
+        "nets": [
+          "K24",
+          "K25"
+        ]
+      },
+      {
+        "ref": "SK25",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K25",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK26",
+        "kind": "R",
+        "value": "4.42k",
+        "nets": [
+          "K25",
+          "K26"
+        ]
+      },
+      {
+        "ref": "SK26",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K26",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK27",
+        "kind": "R",
+        "value": "4.87k",
+        "nets": [
+          "K26",
+          "K27"
+        ]
+      },
+      {
+        "ref": "SK27",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K27",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK28",
+        "kind": "R",
+        "value": "5.11k",
+        "nets": [
+          "K27",
+          "K28"
+        ]
+      },
+      {
+        "ref": "SK28",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K28",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK29",
+        "kind": "R",
+        "value": "5.36k",
+        "nets": [
+          "K28",
+          "K29"
+        ]
+      },
+      {
+        "ref": "SK29",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K29",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK30",
+        "kind": "R",
+        "value": "5.76k",
+        "nets": [
+          "K29",
+          "K30"
+        ]
+      },
+      {
+        "ref": "SK30",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K30",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK31",
+        "kind": "R",
+        "value": "6.04k",
+        "nets": [
+          "K30",
+          "K31"
+        ]
+      },
+      {
+        "ref": "SK31",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K31",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK32",
+        "kind": "R",
+        "value": "6.34k",
+        "nets": [
+          "K31",
+          "K32"
+        ]
+      },
+      {
+        "ref": "SK32",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K32",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK33",
+        "kind": "R",
+        "value": "6.81k",
+        "nets": [
+          "K32",
+          "K33"
+        ]
+      },
+      {
+        "ref": "SK33",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K33",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK34",
+        "kind": "R",
+        "value": "7.15k",
+        "nets": [
+          "K33",
+          "K34"
+        ]
+      },
+      {
+        "ref": "SK34",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K34",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK35",
+        "kind": "R",
+        "value": "7.68k",
+        "nets": [
+          "K34",
+          "K35"
+        ]
+      },
+      {
+        "ref": "SK35",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K35",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK36",
+        "kind": "R",
+        "value": "7.87k",
+        "nets": [
+          "K35",
+          "K36"
+        ]
+      },
+      {
+        "ref": "SK36",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K36",
+          "GND"
+        ]
+      },
+      {
+        "ref": "RK37",
+        "kind": "R",
+        "value": "8.45k",
+        "nets": [
+          "K36",
+          "K37"
+        ]
+      },
+      {
+        "ref": "SK37",
+        "kind": "S",
+        "value": "NO",
+        "nets": [
+          "K37",
+          "GND"
+        ]
+      }
+    ]
+  }
+}

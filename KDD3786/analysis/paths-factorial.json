@@ -1,0 +1,291 @@
+{
+  "frames": 216000,
+  "nodes": [
+    "VIB",
+    "CLK3",
+    "TRIG",
+    "ME",
+    "MO",
+    "PLUCK",
+    "V9",
+    "LSP",
+    "RSP",
+    "V8",
+    "MIXAC",
+    "LV",
+    "LINPUT",
+    "LIN",
+    "LE",
+    "LOUT",
+    "MA",
+    "PRE"
+  ],
+  "rows": [
+    {
+      "tag": "base",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        }
+      },
+      "edges": 10331,
+      "residual": 9.999999569102783e-9
+    },
+    {
+      "tag": "mixCut",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C103": {
+          "F": 1e-12
+        }
+      },
+      "edges": 10330,
+      "residual": 9.999999723389027e-9
+    },
+    {
+      "tag": "stiff",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C11": {
+          "F": 0.022,
+          "ESR": 0.01
+        },
+        "C03": {
+          "F": 0.047,
+          "ESR": 0.01
+        }
+      },
+      "edges": 10330,
+      "residual": 9.999994925479069e-9
+    },
+    {
+      "tag": "mixCutStiff",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C103": {
+          "F": 1e-12
+        },
+        "C11": {
+          "F": 0.022,
+          "ESR": 0.01
+        },
+        "C03": {
+          "F": 0.047,
+          "ESR": 0.01
+        }
+      },
+      "edges": 10330,
+      "residual": 9.999945578552457e-9
+    },
+    {
+      "tag": "vibCut",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C21": {
+          "F": 1e-12
+        }
+      },
+      "edges": 10331,
+      "residual": 9.999933161835497e-9
+    },
+    {
+      "tag": "vibCutMixCut",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C21": {
+          "F": 1e-12
+        },
+        "C103": {
+          "F": 1e-12
+        }
+      },
+      "edges": 10331,
+      "residual": 9.999747063488447e-9
+    },
+    {
+      "tag": "vibCutStiff",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C21": {
+          "F": 1e-12
+        },
+        "C11": {
+          "F": 0.022,
+          "ESR": 0.01
+        },
+        "C03": {
+          "F": 0.047,
+          "ESR": 0.01
+        }
+      },
+      "edges": 10330,
+      "residual": 9.999999756215755e-9
+    },
+    {
+      "tag": "vibCutMixCutStiff",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C21": {
+          "F": 1e-12
+        },
+        "C103": {
+          "F": 1e-12
+        },
+        "C11": {
+          "F": 0.022,
+          "ESR": 0.01
+        },
+        "C03": {
+          "F": 0.047,
+          "ESR": 0.01
+        }
+      },
+      "edges": 10330,
+      "residual": 9.999999746281361e-9
+    },
+    {
+      "tag": "organCut",
+      "options": {
+        "tone": 0,
+        "mode": 1,
+        "style": 5,
+        "W1": 70,
+        "W2": 70,
+        "W3": 75,
+        "W4": 100,
+        "W5": 85,
+        "rate": 48000,
+        "feedback2A": true,
+        "candidate2A": true
+      },
+      "changes": {
+        "C91": {
+          "F": 5e-7
+        },
+        "C93": {
+          "F": 1e-12
+        }
+      },
+      "edges": 10331,
+      "residual": 9.999999016824445e-9
+    }
+  ]
+}

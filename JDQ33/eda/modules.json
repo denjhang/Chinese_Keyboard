@@ -1,0 +1,2605 @@
+{
+  "folder": "JDQ33",
+  "title": "Jiaying JDQ-33",
+  "scope": "Integrated model   /   Divider stages 2 and 3 under review   /   Verify before fabrication",
+  "modules": {
+    "Power": [
+      {
+        "ref": "BT1",
+        "kind": "B",
+        "value": "9V",
+        "nets": [
+          "VCC",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R55",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "VCC",
+          "Z8"
+        ]
+      },
+      {
+        "ref": "D2",
+        "kind": "D",
+        "value": "8V65",
+        "nets": [
+          "GND",
+          "Z8"
+        ]
+      },
+      {
+        "ref": "Q16",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "VCC",
+          "Z8",
+          "VREG"
+        ]
+      },
+      {
+        "ref": "C33",
+        "kind": "C",
+        "value": "220u",
+        "nets": [
+          "VREG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_17",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "VCC",
+          "Z6"
+        ]
+      },
+      {
+        "ref": "D2_3",
+        "kind": "D",
+        "value": "6V6",
+        "nets": [
+          "GND",
+          "Z6"
+        ]
+      },
+      {
+        "ref": "Q2_8",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "VCC",
+          "Z6",
+          "R_REG"
+        ]
+      },
+      {
+        "ref": "C2_10",
+        "kind": "C",
+        "value": "47u",
+        "nets": [
+          "R_REG",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C2_11",
+        "kind": "C",
+        "value": "100u",
+        "nets": [
+          "VCC",
+          "GND"
+        ]
+      }
+    ],
+    "Oscillator": [
+      {
+        "ref": "R7",
+        "kind": "R",
+        "value": "3.3k",
+        "nets": [
+          "VREG",
+          "C3"
+        ]
+      },
+      {
+        "ref": "R8",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "TAP0",
+          "W"
+        ]
+      },
+      {
+        "ref": "RW1",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "W",
+          "W",
+          "B4"
+        ]
+      },
+      {
+        "ref": "RW2",
+        "kind": "W",
+        "value": "10k",
+        "nets": [
+          "VREG",
+          "VREG",
+          "T"
+        ]
+      },
+      {
+        "ref": "R9",
+        "kind": "R",
+        "value": "15k",
+        "nets": [
+          "T",
+          "B3"
+        ]
+      },
+      {
+        "ref": "R10",
+        "kind": "R",
+        "value": "5.6k",
+        "nets": [
+          "VREG",
+          "C4"
+        ]
+      },
+      {
+        "ref": "C5",
+        "kind": "C",
+        "value": "10n",
+        "nets": [
+          "C3",
+          "B4"
+        ]
+      },
+      {
+        "ref": "C6",
+        "kind": "C",
+        "value": "6.8n",
+        "nets": [
+          "C4",
+          "B3"
+        ]
+      },
+      {
+        "ref": "Q3",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C3",
+          "B3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q4",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C4",
+          "B4",
+          "GND"
+        ]
+      }
+    ],
+    "Keyboard": [
+      {
+        "ref": "SK32",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP0"
+        ]
+      },
+      {
+        "ref": "R3_1",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "TAP0",
+          "TAP1"
+        ]
+      },
+      {
+        "ref": "SK31",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP1"
+        ]
+      },
+      {
+        "ref": "R3_2",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "TAP1",
+          "TAP2"
+        ]
+      },
+      {
+        "ref": "SK30",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP2"
+        ]
+      },
+      {
+        "ref": "R3_3",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "TAP2",
+          "TAP3"
+        ]
+      },
+      {
+        "ref": "SK29",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP3"
+        ]
+      },
+      {
+        "ref": "R3_4",
+        "kind": "R",
+        "value": "2.2k",
+        "nets": [
+          "TAP3",
+          "TAP4"
+        ]
+      },
+      {
+        "ref": "SK28",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP4"
+        ]
+      },
+      {
+        "ref": "R3_5",
+        "kind": "R",
+        "value": "2.4k",
+        "nets": [
+          "TAP4",
+          "TAP5"
+        ]
+      },
+      {
+        "ref": "SK27",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP5"
+        ]
+      },
+      {
+        "ref": "R3_6",
+        "kind": "R",
+        "value": "2.7k",
+        "nets": [
+          "TAP5",
+          "TAP6"
+        ]
+      },
+      {
+        "ref": "SK26",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP6"
+        ]
+      },
+      {
+        "ref": "R3_7",
+        "kind": "R",
+        "value": "2.7k",
+        "nets": [
+          "TAP6",
+          "TAP7"
+        ]
+      },
+      {
+        "ref": "SK25",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP7"
+        ]
+      },
+      {
+        "ref": "R3_8",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "TAP7",
+          "TAP8"
+        ]
+      },
+      {
+        "ref": "SK24",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP8"
+        ]
+      },
+      {
+        "ref": "R3_9",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "TAP8",
+          "TAP9"
+        ]
+      },
+      {
+        "ref": "SK23",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP9"
+        ]
+      },
+      {
+        "ref": "R3_10",
+        "kind": "R",
+        "value": "3.3k",
+        "nets": [
+          "TAP9",
+          "TAP10"
+        ]
+      },
+      {
+        "ref": "SK22",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP10"
+        ]
+      },
+      {
+        "ref": "R3_11",
+        "kind": "R",
+        "value": "3.6k",
+        "nets": [
+          "TAP10",
+          "TAP11"
+        ]
+      },
+      {
+        "ref": "SK21",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP11"
+        ]
+      },
+      {
+        "ref": "R3_12",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "TAP11",
+          "TAP12"
+        ]
+      },
+      {
+        "ref": "SK20",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP12"
+        ]
+      },
+      {
+        "ref": "R3_13",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "TAP12",
+          "TAP13"
+        ]
+      },
+      {
+        "ref": "SK19",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP13"
+        ]
+      },
+      {
+        "ref": "R3_14",
+        "kind": "R",
+        "value": "4.3k",
+        "nets": [
+          "TAP13",
+          "TAP14"
+        ]
+      },
+      {
+        "ref": "SK18",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP14"
+        ]
+      },
+      {
+        "ref": "R3_15",
+        "kind": "R",
+        "value": "4.7k",
+        "nets": [
+          "TAP14",
+          "TAP15"
+        ]
+      },
+      {
+        "ref": "SK17",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP15"
+        ]
+      },
+      {
+        "ref": "R3_16",
+        "kind": "R",
+        "value": "4.7k",
+        "nets": [
+          "TAP15",
+          "TAP16"
+        ]
+      },
+      {
+        "ref": "SK16",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP16"
+        ]
+      },
+      {
+        "ref": "R3_17",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "TAP16",
+          "TAP17"
+        ]
+      },
+      {
+        "ref": "SK15",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP17"
+        ]
+      },
+      {
+        "ref": "R3_18",
+        "kind": "R",
+        "value": "5.6k",
+        "nets": [
+          "TAP17",
+          "TAP18"
+        ]
+      },
+      {
+        "ref": "SK14",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP18"
+        ]
+      },
+      {
+        "ref": "R3_19",
+        "kind": "R",
+        "value": "5.6k",
+        "nets": [
+          "TAP18",
+          "TAP19"
+        ]
+      },
+      {
+        "ref": "SK13",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP19"
+        ]
+      },
+      {
+        "ref": "R3_20",
+        "kind": "R",
+        "value": "6.2k",
+        "nets": [
+          "TAP19",
+          "TAP20"
+        ]
+      },
+      {
+        "ref": "SK12",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP20"
+        ]
+      },
+      {
+        "ref": "R3_21",
+        "kind": "R",
+        "value": "6.2k",
+        "nets": [
+          "TAP20",
+          "TAP21"
+        ]
+      },
+      {
+        "ref": "SK11",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP21"
+        ]
+      },
+      {
+        "ref": "R3_22",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "TAP21",
+          "TAP22"
+        ]
+      },
+      {
+        "ref": "SK10",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP22"
+        ]
+      },
+      {
+        "ref": "R3_23",
+        "kind": "R",
+        "value": "7.5k",
+        "nets": [
+          "TAP22",
+          "TAP23"
+        ]
+      },
+      {
+        "ref": "SK9",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP23"
+        ]
+      },
+      {
+        "ref": "R3_24",
+        "kind": "R",
+        "value": "7.5k",
+        "nets": [
+          "TAP23",
+          "TAP24"
+        ]
+      },
+      {
+        "ref": "SK8",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP24"
+        ]
+      },
+      {
+        "ref": "R3_25",
+        "kind": "R",
+        "value": "8.2k",
+        "nets": [
+          "TAP24",
+          "TAP25"
+        ]
+      },
+      {
+        "ref": "SK7",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP25"
+        ]
+      },
+      {
+        "ref": "R3_26",
+        "kind": "R",
+        "value": "9.1k",
+        "nets": [
+          "TAP25",
+          "TAP26"
+        ]
+      },
+      {
+        "ref": "SK6",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP26"
+        ]
+      },
+      {
+        "ref": "R3_27",
+        "kind": "R",
+        "value": "9.1k",
+        "nets": [
+          "TAP26",
+          "TAP27"
+        ]
+      },
+      {
+        "ref": "SK5",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP27"
+        ]
+      },
+      {
+        "ref": "R3_28",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "TAP27",
+          "TAP28"
+        ]
+      },
+      {
+        "ref": "SK4",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP28"
+        ]
+      },
+      {
+        "ref": "R3_29",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "TAP28",
+          "TAP29"
+        ]
+      },
+      {
+        "ref": "SK3",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP29"
+        ]
+      },
+      {
+        "ref": "R3_30",
+        "kind": "R",
+        "value": "11k",
+        "nets": [
+          "TAP29",
+          "TAP30"
+        ]
+      },
+      {
+        "ref": "SK2",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP30"
+        ]
+      },
+      {
+        "ref": "R3_31",
+        "kind": "R",
+        "value": "12k",
+        "nets": [
+          "TAP30",
+          "TAP31"
+        ]
+      },
+      {
+        "ref": "SK1",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "VREG",
+          "TAP31"
+        ]
+      }
+    ],
+    "Dividers": [
+      {
+        "ref": "C7",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C4",
+          "F0"
+        ]
+      },
+      {
+        "ref": "R11",
+        "kind": "R",
+        "value": "1k",
+        "nets": [
+          "VREG",
+          "F0"
+        ]
+      },
+      {
+        "ref": "R12",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F0",
+          "C5"
+        ]
+      },
+      {
+        "ref": "R13",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F0",
+          "C6"
+        ]
+      },
+      {
+        "ref": "R14",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "C5",
+          "B6"
+        ]
+      },
+      {
+        "ref": "R15",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "B5",
+          "C6"
+        ]
+      },
+      {
+        "ref": "C8",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C5",
+          "B6"
+        ]
+      },
+      {
+        "ref": "C9",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "B5",
+          "C6"
+        ]
+      },
+      {
+        "ref": "Q5",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C5",
+          "B5",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q6",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C6",
+          "B6",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C10",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C6",
+          "F1"
+        ]
+      },
+      {
+        "ref": "R16",
+        "kind": "R",
+        "value": "1k",
+        "nets": [
+          "VREG",
+          "F1"
+        ]
+      },
+      {
+        "ref": "R17",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F1",
+          "C7"
+        ]
+      },
+      {
+        "ref": "R18",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F1",
+          "C8"
+        ]
+      },
+      {
+        "ref": "R19",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "C7",
+          "B8"
+        ]
+      },
+      {
+        "ref": "R20",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "B7",
+          "C8"
+        ]
+      },
+      {
+        "ref": "C11",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C7",
+          "B8"
+        ]
+      },
+      {
+        "ref": "C12",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "B7",
+          "C8"
+        ]
+      },
+      {
+        "ref": "Q7",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C7",
+          "B7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q8",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C8",
+          "B8",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C13",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C8",
+          "F2"
+        ]
+      },
+      {
+        "ref": "R21",
+        "kind": "R",
+        "value": "1k",
+        "nets": [
+          "VREG",
+          "F2"
+        ]
+      },
+      {
+        "ref": "R22",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F2",
+          "C9"
+        ]
+      },
+      {
+        "ref": "R23",
+        "kind": "R",
+        "value": "3.9k",
+        "nets": [
+          "F2",
+          "C10"
+        ]
+      },
+      {
+        "ref": "R24",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "C9",
+          "B10"
+        ]
+      },
+      {
+        "ref": "R25",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "B9",
+          "C10"
+        ]
+      },
+      {
+        "ref": "C14",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "C9",
+          "B10"
+        ]
+      },
+      {
+        "ref": "C15",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "B9",
+          "C10"
+        ]
+      },
+      {
+        "ref": "Q9",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C9",
+          "B9",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q10",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C10",
+          "B10",
+          "GND"
+        ]
+      }
+    ],
+    "Voices": [
+      {
+        "ref": "C17",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "C11",
+          "MIX6"
+        ]
+      },
+      {
+        "ref": "R30",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "MIX6",
+          "C8"
+        ]
+      },
+      {
+        "ref": "C18",
+        "kind": "C",
+        "value": "4.7n",
+        "nets": [
+          "MIX6",
+          "J9"
+        ]
+      },
+      {
+        "ref": "R31",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "J9",
+          "Y9"
+        ]
+      },
+      {
+        "ref": "C19",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "C6",
+          "J10"
+        ]
+      },
+      {
+        "ref": "R32",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "J10",
+          "J10A"
+        ]
+      },
+      {
+        "ref": "R33",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "J10",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C20",
+        "kind": "C",
+        "value": "10n",
+        "nets": [
+          "J10A",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R34",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "J10A",
+          "Y10"
+        ]
+      },
+      {
+        "ref": "R35",
+        "kind": "R",
+        "value": "39k",
+        "nets": [
+          "C5",
+          "J11"
+        ]
+      },
+      {
+        "ref": "R36",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "C7",
+          "J11"
+        ]
+      },
+      {
+        "ref": "R37",
+        "kind": "R",
+        "value": "9.1k",
+        "nets": [
+          "J11",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C21",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "J11",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R38",
+        "kind": "R",
+        "value": "4.7k",
+        "nets": [
+          "J11",
+          "Y11"
+        ]
+      },
+      {
+        "ref": "R39",
+        "kind": "R",
+        "value": "39k",
+        "nets": [
+          "C7",
+          "J12"
+        ]
+      },
+      {
+        "ref": "R40",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "C9",
+          "J12"
+        ]
+      },
+      {
+        "ref": "R41",
+        "kind": "R",
+        "value": "5.1k",
+        "nets": [
+          "J12",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C22",
+        "kind": "C",
+        "value": "47n",
+        "nets": [
+          "J12",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R42",
+        "kind": "R",
+        "value": "4.3k",
+        "nets": [
+          "J12",
+          "Y12"
+        ]
+      },
+      {
+        "ref": "C23",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "C8",
+          "J13"
+        ]
+      },
+      {
+        "ref": "R43",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "J13",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R44",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "J13",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C24",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "J13",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R45",
+        "kind": "R",
+        "value": "12k",
+        "nets": [
+          "J13",
+          "Y13"
+        ]
+      },
+      {
+        "ref": "SK_2",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "Y9",
+          "TOP"
+        ]
+      },
+      {
+        "ref": "SK_3",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "Y10",
+          "TOP"
+        ]
+      },
+      {
+        "ref": "SK_4",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "Y11",
+          "TOP"
+        ]
+      },
+      {
+        "ref": "SK_5",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "Y12",
+          "TOP"
+        ]
+      },
+      {
+        "ref": "SK_6",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "Y13",
+          "TOP"
+        ]
+      }
+    ],
+    "Audio": [
+      {
+        "ref": "RW4",
+        "kind": "W",
+        "value": "5k",
+        "nets": [
+          "TOP",
+          "VOL",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R46",
+        "kind": "R",
+        "value": "24k",
+        "nets": [
+          "VOL",
+          "INPUT"
+        ]
+      },
+      {
+        "ref": "C26",
+        "kind": "C",
+        "value": "3.3u",
+        "nets": [
+          "INPUT",
+          "B12"
+        ]
+      },
+      {
+        "ref": "R47",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "LEVEL",
+          "INPUT2"
+        ]
+      },
+      {
+        "ref": "Q12",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C12",
+          "B12",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R48",
+        "kind": "R",
+        "value": "180k",
+        "nets": [
+          "C12",
+          "B12"
+        ]
+      },
+      {
+        "ref": "C28",
+        "kind": "C",
+        "value": "100p",
+        "nets": [
+          "C12",
+          "B12"
+        ]
+      },
+      {
+        "ref": "R49",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "PRE",
+          "C12"
+        ]
+      },
+      {
+        "ref": "C29",
+        "kind": "C",
+        "value": "3.3u",
+        "nets": [
+          "C12",
+          "B13"
+        ]
+      },
+      {
+        "ref": "Q13",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "DRIVE",
+          "B13",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R50",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "VCC",
+          "PRE"
+        ]
+      },
+      {
+        "ref": "C30",
+        "kind": "C",
+        "value": "100p",
+        "nets": [
+          "DRIVE",
+          "B13"
+        ]
+      },
+      {
+        "ref": "R51",
+        "kind": "R",
+        "value": "6.2r",
+        "nets": [
+          "UP",
+          "ANODE"
+        ]
+      },
+      {
+        "ref": "D1",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "ANODE",
+          "DRIVE"
+        ]
+      },
+      {
+        "ref": "Q14",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "VCC",
+          "UP",
+          "OUT"
+        ]
+      },
+      {
+        "ref": "Q15",
+        "kind": "P",
+        "value": "PNP",
+        "nets": [
+          "GND",
+          "DRIVE",
+          "OUT"
+        ]
+      },
+      {
+        "ref": "C31",
+        "kind": "C",
+        "value": "220u",
+        "nets": [
+          "OUT",
+          "SPEAKER"
+        ]
+      },
+      {
+        "ref": "Rload",
+        "kind": "Y",
+        "value": "8r",
+        "nets": [
+          "SPEAKER",
+          "VCC"
+        ]
+      },
+      {
+        "ref": "R52",
+        "kind": "R",
+        "value": "390r",
+        "nets": [
+          "UP",
+          "SPEAKER"
+        ]
+      },
+      {
+        "ref": "R53",
+        "kind": "R",
+        "value": "300r",
+        "nets": [
+          "VCC",
+          "SNUB"
+        ]
+      },
+      {
+        "ref": "R54",
+        "kind": "R",
+        "value": "15r",
+        "nets": [
+          "SNUB",
+          "SPEAKER"
+        ]
+      },
+      {
+        "ref": "C32",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "SPEAKER",
+          "UP"
+        ]
+      },
+      {
+        "ref": "C25",
+        "kind": "C",
+        "value": "100u",
+        "nets": [
+          "PRE",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C27",
+        "kind": "C",
+        "value": "33u",
+        "nets": [
+          "INPUT2",
+          "B12"
+        ]
+      },
+      {
+        "ref": "RW3",
+        "kind": "W",
+        "value": "100k",
+        "nets": [
+          "OUT",
+          "OUT",
+          "B13"
+        ]
+      }
+    ],
+    "Rhythm Clock": [
+      {
+        "ref": "R2_1",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "VCC",
+          "R_C1"
+        ]
+      },
+      {
+        "ref": "R2_2",
+        "kind": "R",
+        "value": "27k",
+        "nets": [
+          "VCC",
+          "R_B2"
+        ]
+      },
+      {
+        "ref": "R2_4W3",
+        "kind": "W",
+        "value": "100k",
+        "nets": [
+          "VCC",
+          "VCC",
+          "R_W"
+        ]
+      },
+      {
+        "ref": "R2_3",
+        "kind": "R",
+        "value": "12k",
+        "nets": [
+          "R_W",
+          "R_B1"
+        ]
+      },
+      {
+        "ref": "R2_4",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "VCC",
+          "R_C2"
+        ]
+      },
+      {
+        "ref": "C2_1",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "R_C1",
+          "R_B2"
+        ]
+      },
+      {
+        "ref": "C2_2",
+        "kind": "C",
+        "value": "15u",
+        "nets": [
+          "R_C2",
+          "R_B1"
+        ]
+      },
+      {
+        "ref": "Q2_1",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C1",
+          "R_B1",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_2",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C2",
+          "R_B2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C2_3",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C2",
+          "R_F1"
+        ]
+      },
+      {
+        "ref": "R2_5",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "VCC",
+          "R_F1"
+        ]
+      },
+      {
+        "ref": "R2_6",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "R_F1",
+          "R_C3"
+        ]
+      },
+      {
+        "ref": "R2_7",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "R_F1",
+          "R_C4"
+        ]
+      },
+      {
+        "ref": "R2_8",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_C3",
+          "R_B4"
+        ]
+      },
+      {
+        "ref": "R2_9",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_C4",
+          "R_B3"
+        ]
+      },
+      {
+        "ref": "C2_4",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C3",
+          "R_B4"
+        ]
+      },
+      {
+        "ref": "C2_5",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C4",
+          "R_B3"
+        ]
+      },
+      {
+        "ref": "Q2_3",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C3",
+          "R_B3",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_4",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C4",
+          "R_B4",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C2_6",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C4",
+          "R_F2"
+        ]
+      },
+      {
+        "ref": "R2_10",
+        "kind": "R",
+        "value": "3k",
+        "nets": [
+          "VCC",
+          "R_F2"
+        ]
+      },
+      {
+        "ref": "R2_11",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "R_F2",
+          "R_C5"
+        ]
+      },
+      {
+        "ref": "R2_12",
+        "kind": "R",
+        "value": "6.8k",
+        "nets": [
+          "R_F2",
+          "R_C6"
+        ]
+      },
+      {
+        "ref": "R2_13",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_C5",
+          "R_B6"
+        ]
+      },
+      {
+        "ref": "R2_14",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_C6",
+          "R_B5"
+        ]
+      },
+      {
+        "ref": "C2_7",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C5",
+          "R_B6"
+        ]
+      },
+      {
+        "ref": "C2_8",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_C6",
+          "R_B5"
+        ]
+      },
+      {
+        "ref": "Q2_5",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C5",
+          "R_B5",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_6",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C6",
+          "R_B6",
+          "GND"
+        ]
+      }
+    ],
+    "Beat Logic": [
+      {
+        "ref": "S2_K89",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "R_C6",
+          "R_J15"
+        ]
+      },
+      {
+        "ref": "C2_9",
+        "kind": "C",
+        "value": "1n",
+        "nets": [
+          "R_J15",
+          "R_B7"
+        ]
+      },
+      {
+        "ref": "R2_15",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_B7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_7",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C7",
+          "R_B7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_16",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "VCC",
+          "R_C7"
+        ]
+      },
+      {
+        "ref": "D2_1",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_C3",
+          "R_C7"
+        ]
+      },
+      {
+        "ref": "D2_2",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_C5",
+          "R_C7"
+        ]
+      },
+      {
+        "ref": "D2_4",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_GATE",
+          "R_C3"
+        ]
+      },
+      {
+        "ref": "D2_5",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_GATE",
+          "R_C5"
+        ]
+      },
+      {
+        "ref": "D2_6",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_B9",
+          "R_C2"
+        ]
+      },
+      {
+        "ref": "D2_7",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_B12",
+          "R_C2"
+        ]
+      },
+      {
+        "ref": "R2_18",
+        "kind": "R",
+        "value": "39k",
+        "nets": [
+          "VCC",
+          "R_GATE"
+        ]
+      },
+      {
+        "ref": "R2_19",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_GATE",
+          "R_B9"
+        ]
+      },
+      {
+        "ref": "R2_20",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_GATE",
+          "R_B11"
+        ]
+      },
+      {
+        "ref": "R2_21",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_B11",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_22",
+        "kind": "R",
+        "value": "24k",
+        "nets": [
+          "VCC",
+          "R_C9"
+        ]
+      },
+      {
+        "ref": "Q2_9",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C9",
+          "R_B9",
+          "R_B10"
+        ]
+      },
+      {
+        "ref": "Q2_10",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_HEAVY",
+          "R_B10",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_23",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "VCC",
+          "R_HEAVY"
+        ]
+      },
+      {
+        "ref": "R2_24",
+        "kind": "R",
+        "value": "510r",
+        "nets": [
+          "R_LAMP",
+          "R_HEAVY"
+        ]
+      },
+      {
+        "ref": "D2_led",
+        "kind": "D",
+        "value": "LED",
+        "nets": [
+          "VCC",
+          "R_LAMP"
+        ]
+      },
+      {
+        "ref": "Q2_11",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_B12",
+          "R_B11",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_25",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "VCC",
+          "R_B12"
+        ]
+      },
+      {
+        "ref": "R2_26",
+        "kind": "R",
+        "value": "24k",
+        "nets": [
+          "VCC",
+          "R_C12"
+        ]
+      },
+      {
+        "ref": "Q2_12",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C12",
+          "R_B12",
+          "R_B13"
+        ]
+      },
+      {
+        "ref": "R2_27",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "VCC",
+          "R_WEAK"
+        ]
+      },
+      {
+        "ref": "Q2_13",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_WEAK",
+          "R_B13",
+          "GND"
+        ]
+      }
+    ],
+    "Percussion": [
+      {
+        "ref": "R2_28",
+        "kind": "R",
+        "value": "20r",
+        "nets": [
+          "R_J3",
+          "R_G14"
+        ]
+      },
+      {
+        "ref": "D2_8",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_E14",
+          "R_G14"
+        ]
+      },
+      {
+        "ref": "C2_12",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "R_C14",
+          "R_A"
+        ]
+      },
+      {
+        "ref": "C2_13",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "R_A",
+          "R_B"
+        ]
+      },
+      {
+        "ref": "C2_14",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "R_B",
+          "R_B14"
+        ]
+      },
+      {
+        "ref": "R2_29",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_A",
+          "R_E14"
+        ]
+      },
+      {
+        "ref": "R2_30",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_B",
+          "R_E14"
+        ]
+      },
+      {
+        "ref": "Q2_14",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C14",
+          "R_B14",
+          "R_E14"
+        ]
+      },
+      {
+        "ref": "R2_31",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_C14",
+          "R_MIX"
+        ]
+      },
+      {
+        "ref": "R2_32",
+        "kind": "R",
+        "value": "1M",
+        "nets": [
+          "R_B14",
+          "R_C14"
+        ]
+      },
+      {
+        "ref": "R2_33",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_REG",
+          "R_C14"
+        ]
+      },
+      {
+        "ref": "R2_34",
+        "kind": "R",
+        "value": "24k",
+        "nets": [
+          "R_REG",
+          "R_E14"
+        ]
+      },
+      {
+        "ref": "C2_16",
+        "kind": "C",
+        "value": "3.3u",
+        "nets": [
+          "R_E14",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R2_35",
+        "kind": "R",
+        "value": "270r",
+        "nets": [
+          "R_J5",
+          "R_G15"
+        ]
+      },
+      {
+        "ref": "D2_9",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_E15",
+          "R_G15"
+        ]
+      },
+      {
+        "ref": "R2_36",
+        "kind": "R",
+        "value": "150k",
+        "nets": [
+          "C10",
+          "R_B15"
+        ]
+      },
+      {
+        "ref": "R2_37",
+        "kind": "R",
+        "value": "150k",
+        "nets": [
+          "R_MIX",
+          "R_C15"
+        ]
+      },
+      {
+        "ref": "R2_38",
+        "kind": "R",
+        "value": "1M",
+        "nets": [
+          "R_C15",
+          "R_B15"
+        ]
+      },
+      {
+        "ref": "R2_39",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_REG",
+          "R_C15"
+        ]
+      },
+      {
+        "ref": "R2_40",
+        "kind": "R",
+        "value": "24k",
+        "nets": [
+          "R_REG",
+          "R_E15"
+        ]
+      },
+      {
+        "ref": "C2_17",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "R_E15",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_15",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C15",
+          "R_B15",
+          "R_E15"
+        ]
+      },
+      {
+        "ref": "R2_41",
+        "kind": "R",
+        "value": "620r",
+        "nets": [
+          "R_J8",
+          "R_G16"
+        ]
+      },
+      {
+        "ref": "D2_10",
+        "kind": "D",
+        "value": "D",
+        "nets": [
+          "R_E16",
+          "R_G16"
+        ]
+      },
+      {
+        "ref": "R2_42",
+        "kind": "R",
+        "value": "150k",
+        "nets": [
+          "C8",
+          "R_B16"
+        ]
+      },
+      {
+        "ref": "R2_43",
+        "kind": "R",
+        "value": "300k",
+        "nets": [
+          "R_MIX",
+          "R_C16"
+        ]
+      },
+      {
+        "ref": "R2_44",
+        "kind": "R",
+        "value": "1M",
+        "nets": [
+          "R_C16",
+          "R_B16"
+        ]
+      },
+      {
+        "ref": "R2_45",
+        "kind": "R",
+        "value": "20k",
+        "nets": [
+          "R_REG",
+          "R_C16"
+        ]
+      },
+      {
+        "ref": "R2_46",
+        "kind": "R",
+        "value": "51k",
+        "nets": [
+          "R_REG",
+          "R_E16"
+        ]
+      },
+      {
+        "ref": "C2_18",
+        "kind": "C",
+        "value": "2.2u",
+        "nets": [
+          "R_E16",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2_16",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "R_C16",
+          "R_B16",
+          "R_E16"
+        ]
+      },
+      {
+        "ref": "C2_15",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "R_MIX",
+          "R_J9"
+        ]
+      },
+      {
+        "ref": "2W2",
+        "kind": "W",
+        "value": "5k",
+        "nets": [
+          "R_J9",
+          "LEVEL",
+          "GND"
+        ]
+      },
+      {
+        "ref": "S2_K7j3",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "R_J3",
+          "R_HEAVY"
+        ]
+      },
+      {
+        "ref": "S2_K7j5",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "R_J5",
+          "R_WEAK"
+        ]
+      },
+      {
+        "ref": "S2_K7j8",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "R_J8",
+          "VCC"
+        ]
+      }
+    ],
+    "Vibrato": [
+      {
+        "ref": "R1",
+        "kind": "R",
+        "value": "5.6k",
+        "nets": [
+          "VREG",
+          "C1"
+        ]
+      },
+      {
+        "ref": "R2",
+        "kind": "R",
+        "value": "56k",
+        "nets": [
+          "VREG",
+          "B2"
+        ]
+      },
+      {
+        "ref": "R3",
+        "kind": "R",
+        "value": "56k",
+        "nets": [
+          "VREG",
+          "B1"
+        ]
+      },
+      {
+        "ref": "R4",
+        "kind": "R",
+        "value": "5.6k",
+        "nets": [
+          "VREG",
+          "C2"
+        ]
+      },
+      {
+        "ref": "C1",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "C1",
+          "B2"
+        ]
+      },
+      {
+        "ref": "C2",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "C2",
+          "B1"
+        ]
+      },
+      {
+        "ref": "Q1",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C1",
+          "B1",
+          "GND"
+        ]
+      },
+      {
+        "ref": "Q2",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C2",
+          "B2",
+          "GND"
+        ]
+      },
+      {
+        "ref": "C3",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "C2",
+          "LFO"
+        ]
+      },
+      {
+        "ref": "R5",
+        "kind": "R",
+        "value": "3.3k",
+        "nets": [
+          "LFO",
+          "MOD"
+        ]
+      },
+      {
+        "ref": "R6",
+        "kind": "R",
+        "value": "15k",
+        "nets": [
+          "MOD",
+          "C3"
+        ]
+      },
+      {
+        "ref": "C4",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "MOD",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R26",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "MOD",
+          "ENV"
+        ]
+      },
+      {
+        "ref": "C16",
+        "kind": "C",
+        "value": "1u",
+        "nets": [
+          "ENV",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R27",
+        "kind": "R",
+        "value": "22k",
+        "nets": [
+          "ENV",
+          "B11"
+        ]
+      },
+      {
+        "ref": "R28",
+        "kind": "R",
+        "value": "2k",
+        "nets": [
+          "VREG",
+          "C11"
+        ]
+      },
+      {
+        "ref": "Q11",
+        "kind": "Q",
+        "value": "NPN",
+        "nets": [
+          "C11",
+          "B11",
+          "E11"
+        ]
+      },
+      {
+        "ref": "R29",
+        "kind": "R",
+        "value": "510r",
+        "nets": [
+          "E11",
+          "GND"
+        ]
+      }
+    ],
+    "Bass": [
+      {
+        "ref": "CBass",
+        "kind": "C",
+        "value": "4.7u",
+        "nets": [
+          "C9",
+          "Y7"
+        ]
+      },
+      {
+        "ref": "RBass",
+        "kind": "R",
+        "value": "10k",
+        "nets": [
+          "Y7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "CShunt",
+        "kind": "C",
+        "value": "22n",
+        "nets": [
+          "Y7",
+          "GND"
+        ]
+      },
+      {
+        "ref": "R3_32",
+        "kind": "R",
+        "value": "12k",
+        "nets": [
+          "Y7",
+          "D3"
+        ]
+      },
+      {
+        "ref": "Scontact",
+        "kind": "S",
+        "value": "SPST",
+        "nets": [
+          "D3",
+          "TOP"
+        ]
+      }
+    ]
+  }
+}

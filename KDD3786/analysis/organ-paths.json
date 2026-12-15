@@ -1,0 +1,451 @@
+{
+  "recording_FS": {
+    "rms": 0.095725,
+    "peakHz": 644.75,
+    "H4vsH1_dB": 16.15,
+    "envelope_dB": 21.39,
+    "H4_envelope_dB": 35.24
+  },
+  "baseline": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 85,
+      "W2": 85,
+      "W3": 45,
+      "W4": 0,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3110,
+    "C91_F": 1e-06,
+    "left_V": {
+      "rms": 1.1203,
+      "peakHz": 313.25,
+      "H4vsH1_dB": -5.04,
+      "envelope_dB": 9.35,
+      "H4_envelope_dB": 14.2
+    },
+    "right_V": {
+      "rms": 1.587741,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -10.22,
+      "envelope_dB": 2.01,
+      "H4_envelope_dB": 3.52
+    },
+    "average_V": {
+      "rms": 1.2094,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -9.11,
+      "envelope_dB": 3.83,
+      "H4_envelope_dB": 6.34
+    }
+  },
+  "floor": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 0,
+      "W2": 0,
+      "W3": 45,
+      "W4": 0,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3111,
+    "C91_F": 1e-06,
+    "left_V": {
+      "rms": 0.001352,
+      "peakHz": 668.75,
+      "H4vsH1_dB": 24.28,
+      "envelope_dB": 6.39,
+      "H4_envelope_dB": 8.04
+    },
+    "right_V": {
+      "rms": 0.000358,
+      "peakHz": 162.25,
+      "H4vsH1_dB": -1.64,
+      "envelope_dB": 1.46,
+      "H4_envelope_dB": 3.9
+    },
+    "average_V": {
+      "rms": 0.000685,
+      "peakHz": 668.75,
+      "H4vsH1_dB": 13.96,
+      "envelope_dB": 6.68,
+      "H4_envelope_dB": 8.71
+    }
+  },
+  "main": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 85,
+      "W2": 0,
+      "W3": 45,
+      "W4": 0,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3111,
+    "C91_F": 1e-06,
+    "left_V": {
+      "rms": 0.009717,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -7.93,
+      "envelope_dB": 0.82,
+      "H4_envelope_dB": 4.56
+    },
+    "right_V": {
+      "rms": 1.607884,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -9.81,
+      "envelope_dB": 2.0,
+      "H4_envelope_dB": 3.58
+    },
+    "average_V": {
+      "rms": 0.800355,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -9.82,
+      "envelope_dB": 2.0,
+      "H4_envelope_dB": 3.57
+    }
+  },
+  "accomp": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 0,
+      "W2": 85,
+      "W3": 45,
+      "W4": 0,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3110,
+    "C91_F": 1e-06,
+    "left_V": {
+      "rms": 1.061714,
+      "peakHz": 313.25,
+      "H4vsH1_dB": -1.18,
+      "envelope_dB": 10.16,
+      "H4_envelope_dB": 16.12
+    },
+    "right_V": {
+      "rms": 0.014328,
+      "peakHz": 313.0,
+      "H4vsH1_dB": 4.01,
+      "envelope_dB": 9.0,
+      "H4_envelope_dB": 11.59
+    },
+    "average_V": {
+      "rms": 0.524885,
+      "peakHz": 313.25,
+      "H4vsH1_dB": -1.22,
+      "envelope_dB": 10.21,
+      "H4_envelope_dB": 16.38
+    }
+  },
+  "mand": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 0,
+      "W2": 0,
+      "W3": 45,
+      "W4": 85,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3108,
+    "C91_F": 1e-06,
+    "probe": {
+      "F4": {
+        "rms": 4.179393,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 37.11,
+        "envelope_dB": 0.06,
+        "H4_envelope_dB": 3.21,
+        "mean_Hz_by_100ms": [
+          640,
+          660,
+          640,
+          650,
+          640,
+          660,
+          640,
+          650,
+          650,
+          650,
+          640,
+          650
+        ]
+      },
+      "PLUCK": {
+        "rms": 3.16605,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 35.07,
+        "envelope_dB": 0.31,
+        "H4_envelope_dB": 3.29
+      },
+      "MG": {
+        "rms": 0.509201,
+        "peakHz": 627.5,
+        "H4vsH1_dB": 35.46,
+        "envelope_dB": 1.06,
+        "H4_envelope_dB": 3.05
+      },
+      "MO": {
+        "rms": 2.632334,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 32.31,
+        "envelope_dB": 0.65,
+        "H4_envelope_dB": 3.64
+      },
+      "MW": {
+        "rms": 2.621545,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 32.29,
+        "envelope_dB": 0.63,
+        "H4_envelope_dB": 3.64
+      },
+      "LINPUT": {
+        "rms": 1.524154,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 33.14,
+        "envelope_dB": 0.92,
+        "H4_envelope_dB": 3.73
+      },
+      "VIB": {
+        "rising_ms": [
+          80.625,
+          176.75,
+          275.125,
+          371.25,
+          469.5,
+          565.75,
+          664.0,
+          760.125,
+          858.375,
+          954.625,
+          1052.875,
+          1149.0
+        ]
+      },
+      "ME": {
+        "rms": 0.95491,
+        "peakHz": 61.75,
+        "H4vsH1_dB": -10.99,
+        "envelope_dB": 15.67,
+        "H4_envelope_dB": 35.82
+      },
+      "C91_quartiles": {
+        "bottom": {
+          "ME_mean_V": 1.6153413781325023,
+          "MG_p95_V": 0.6814035177230835,
+          "MO_below_1V_fraction": 0.146,
+          "MO_ac_rms_V": 2.4971335497579417
+        },
+        "top": {
+          "ME_mean_V": 4.069923986593882,
+          "MG_p95_V": 0.6824262827634812,
+          "MO_below_1V_fraction": 0.246,
+          "MO_ac_rms_V": 2.622009632251581
+        }
+      }
+    },
+    "left_V": {
+      "rms": 2.708997,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 38.77,
+      "envelope_dB": 1.0,
+      "H4_envelope_dB": 4.26
+    },
+    "right_V": {
+      "rms": 0.028215,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 37.2,
+      "envelope_dB": 5.38,
+      "H4_envelope_dB": 7.73
+    },
+    "average_V": {
+      "rms": 1.343203,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 38.74,
+      "envelope_dB": 0.96,
+      "H4_envelope_dB": 4.25
+    }
+  },
+  "mand_B": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 0,
+      "W2": 0,
+      "W3": 45,
+      "W4": 85,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3110,
+    "C91_F": 5e-07,
+    "probe": {
+      "F4": {
+        "rms": 4.178316,
+        "peakHz": 627.75,
+        "H4vsH1_dB": 35.59,
+        "envelope_dB": 0.06,
+        "H4_envelope_dB": 3.16,
+        "mean_Hz_by_100ms": [
+          640,
+          660,
+          640,
+          650,
+          640,
+          660,
+          640,
+          660,
+          640,
+          650,
+          640,
+          660
+        ]
+      },
+      "PLUCK": {
+        "rms": 3.168392,
+        "peakHz": 627.75,
+        "H4vsH1_dB": 34.64,
+        "envelope_dB": 0.31,
+        "H4_envelope_dB": 3.13
+      },
+      "MG": {
+        "rms": 0.528057,
+        "peakHz": 627.75,
+        "H4vsH1_dB": 33.83,
+        "envelope_dB": 1.28,
+        "H4_envelope_dB": 3.05
+      },
+      "MO": {
+        "rms": 2.42693,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 27.65,
+        "envelope_dB": 5.28,
+        "H4_envelope_dB": 7.07
+      },
+      "MW": {
+        "rms": 2.396418,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 27.68,
+        "envelope_dB": 5.25,
+        "H4_envelope_dB": 7.04
+      },
+      "LINPUT": {
+        "rms": 1.390799,
+        "peakHz": 668.5,
+        "H4vsH1_dB": 27.2,
+        "envelope_dB": 6.29,
+        "H4_envelope_dB": 7.06
+      },
+      "VIB": {
+        "rising_ms": [
+          80.625,
+          179.625,
+          278.125,
+          377.125,
+          475.5,
+          573.0,
+          671.5,
+          769.0,
+          867.375,
+          966.375,
+          1064.875,
+          1163.875
+        ]
+      },
+      "ME": {
+        "rms": 1.376024,
+        "peakHz": 61.25,
+        "H4vsH1_dB": -13.8,
+        "envelope_dB": 25.57,
+        "H4_envelope_dB": 32.86
+      },
+      "C91_quartiles": {
+        "bottom": {
+          "ME_mean_V": 0.6183979461193084,
+          "MG_p95_V": 0.6723460614681244,
+          "MO_below_1V_fraction": 0.0,
+          "MO_ac_rms_V": 1.4965664128728886
+        },
+        "top": {
+          "ME_mean_V": 4.050298219998678,
+          "MG_p95_V": 0.6837782204151154,
+          "MO_below_1V_fraction": 0.24466666666666667,
+          "MO_ac_rms_V": 2.806643336488818
+        }
+      }
+    },
+    "left_V": {
+      "rms": 2.635798,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 37.32,
+      "envelope_dB": 1.39,
+      "H4_envelope_dB": 4.08
+    },
+    "right_V": {
+      "rms": 0.025377,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 32.96,
+      "envelope_dB": 6.28,
+      "H4_envelope_dB": 7.66
+    },
+    "average_V": {
+      "rms": 1.307731,
+      "peakHz": 663.5,
+      "H4vsH1_dB": 37.3,
+      "envelope_dB": 1.37,
+      "H4_envelope_dB": 4.07
+    }
+  },
+  "low": {
+    "settings": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 5,
+      "W2": 5,
+      "W3": 45,
+      "W4": 5,
+      "W5": 50,
+      "rate": 48000
+    },
+    "edges": 3111,
+    "C91_F": 1e-06,
+    "left_V": {
+      "rms": 1.073383,
+      "peakHz": 668.75,
+      "H4vsH1_dB": 25.98,
+      "envelope_dB": 6.31,
+      "H4_envelope_dB": 7.79
+    },
+    "right_V": {
+      "rms": 0.1183,
+      "peakHz": 162.0,
+      "H4vsH1_dB": -6.27,
+      "envelope_dB": 2.18,
+      "H4_envelope_dB": 4.11
+    },
+    "average_V": {
+      "rms": 0.519663,
+      "peakHz": 668.75,
+      "H4vsH1_dB": 14.09,
+      "envelope_dB": 6.32,
+      "H4_envelope_dB": 8.11
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "BT1": {
+    "ref": "BT1",
+    "code": "C70374",
+    "manufacturer": "QIJEY",
+    "model": "9V电池铜线扣 铜100mm",
+    "package": "BAT-TH_2P-9VBATTERY",
+    "symbol": "e5c9b3a897f7443981b3f2fd99fb88e4",
+    "footprint": "c4056eadf02b4a918dff19cfe2ddda30",
+    "label": "9V C70374",
+    "original": "9V",
+    "pins": [
+      [
+        "1",
+        "+",
+        "1"
+      ],
+      [
+        "2",
+        "-",
+        "2"
+      ]
+    ]
+  },
+  "C2_11": {
+    "ref": "C2_11",
+    "code": "C970684",
+    "manufacturer": "DMBJ(振宝佳)",
+    "model": "RVT1C101M0605 100UF 16V",
+    "package": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD",
+    "symbol": "aab5a7f6c2ba45819a90b18a23967287",
+    "footprint": "b9edaecb07714ba28f55fb154f740b16",
+    "label": "100u",
+    "original": "100u",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ]
+    ]
+  },
+  "R55": {
+    "ref": "R55",
+    "code": "C22975",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF2001T5E",
+    "package": "R0603",
+    "symbol": "aa8afcdf2fb7888783da54ff10956e12",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "2k",
+    "original": "2k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "D2": {
+    "ref": "D2",
+    "code": "C2125",
+    "manufacturer": "CJ(江苏长电/长晶)",
+    "model": "MMSZ5238B",
+    "package": "SOD-123_L2.8-W1.8-LS3.7-RD",
+    "symbol": "92f2f8f786ec4007b5d09e53805d2829",
+    "footprint": "60a676d313ae48718a81c380b73dfe4f",
+    "label": "MMSZ5238B",
+    "original": "8V65",
+    "pins": [
+      [
+        "2",
+        "A",
+        "1"
+      ],
+      [
+        "1",
+        "K",
+        "2"
+      ]
+    ]
+  },
+  "Q16": {
+    "ref": "Q16",
+    "code": "C2148",
+    "manufacturer": "CJ(江苏长电/长晶)",
+    "model": "S9014",
+    "package": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "symbol": "f6ecf3d99b253b820a00f4ab1dadf5fe",
+    "footprint": "bade90667a6e4731855e9a223387b8a6",
+    "label": "S9014",
+    "original": "NPN",
+    "pins": [
+      [
+        "3",
+        "C",
+        "3"
+      ],
+      [
+        "1",
+        "B",
+        "1"
+      ],
+      [
+        "2",
+        "E",
+        "2"
+      ]
+    ]
+  },
+  "C33": {
+    "ref": "C33",
+    "code": "C970695",
+    "manufacturer": "DMBJ(振宝佳)",
+    "model": "RVT1C221M0607 220UF 16V",
+    "package": "CAP-SMD_BD6.3-L6.6-W6.6-LS7.2-FD",
+    "symbol": "2620d34a7940491398e6e9ca2dbcd2c7",
+    "footprint": "b9edaecb07714ba28f55fb154f740b16",
+    "label": "220u",
+    "original": "220u",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ]
+    ]
+  },
+  "R2_17": {
+    "ref": "R2_17",
+    "code": "C22975",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF2001T5E",
+    "package": "R0603",
+    "symbol": "aa8afcdf2fb7888783da54ff10956e12",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "2k",
+    "original": "2k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "D2_3": {
+    "ref": "D2_3",
+    "code": "C3041401",
+    "manufacturer": "ST(先科)",
+    "model": "HZ7A3",
+    "package": "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+    "symbol": "15e46a1e39e045c381649849079283e9",
+    "footprint": "6c939f0b67d24ba88150ca5feca61f68",
+    "label": "HZ7A3",
+    "original": "6V6",
+    "pins": [
+      [
+        "1",
+        "C",
+        "2"
+      ],
+      [
+        "2",
+        "A",
+        "1"
+      ]
+    ]
+  },
+  "Q2_8": {
+    "ref": "Q2_8",
+    "code": "C2148",
+    "manufacturer": "CJ(江苏长电/长晶)",
+    "model": "S9014",
+    "package": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "symbol": "f6ecf3d99b253b820a00f4ab1dadf5fe",
+    "footprint": "bade90667a6e4731855e9a223387b8a6",
+    "label": "S9014",
+    "original": "NPN",
+    "pins": [
+      [
+        "3",
+        "C",
+        "3"
+      ],
+      [
+        "1",
+        "B",
+        "1"
+      ],
+      [
+        "2",
+        "E",
+        "2"
+      ]
+    ]
+  },
+  "C2_10": {
+    "ref": "C2_10",
+    "code": "C970676",
+    "manufacturer": "DMBJ(振宝佳)",
+    "model": "RVT1C470M0505 47UF 16V",
+    "package": "CAP-SMD_BD5.0-L5.3-W5.3-FD",
+    "symbol": "9c4ae5c9df174efbbf4f5a1b9a902b91",
+    "footprint": "45fb9552a18349cfbac4f8f3e8af134a",
+    "label": "47u",
+    "original": "47u",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ]
+    ]
+  },
+  "R7": {
+    "ref": "R7",
+    "code": "C22978",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF3301T5E",
+    "package": "R0603",
+    "symbol": "cb327be7d573ef8872e8ba2e1b8e66fb",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "3.3k",
+    "original": "3.3k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "R10": {
+    "ref": "R10",
+    "code": "C23189",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF5601T5E",
+    "package": "R0603",
+    "symbol": "a6c436cc1a3f620034de25f386f31112",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "5.6k",
+    "original": "5.6k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "Q3": {
+    "ref": "Q3",
+    "code": "C2148",
+    "manufacturer": "CJ(江苏长电/长晶)",
+    "model": "S9014",
+    "package": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "symbol": "f6ecf3d99b253b820a00f4ab1dadf5fe",
+    "footprint": "bade90667a6e4731855e9a223387b8a6",
+    "label": "S9014",
+    "original": "NPN",
+    "pins": [
+      [
+        "3",
+        "C",
+        "3"
+      ],
+      [
+        "1",
+        "B",
+        "1"
+      ],
+      [
+        "2",
+        "E",
+        "2"
+      ]
+    ]
+  },
+  "Q4": {
+    "ref": "Q4",
+    "code": "C2148",
+    "manufacturer": "CJ(江苏长电/长晶)",
+    "model": "S9014",
+    "package": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+    "symbol": "f6ecf3d99b253b820a00f4ab1dadf5fe",
+    "footprint": "bade90667a6e4731855e9a223387b8a6",
+    "label": "S9014",
+    "original": "NPN",
+    "pins": [
+      [
+        "3",
+        "C",
+        "3"
+      ],
+      [
+        "1",
+        "B",
+        "1"
+      ],
+      [
+        "2",
+        "E",
+        "2"
+      ]
+    ]
+  },
+  "R8": {
+    "ref": "R8",
+    "code": "C25804",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF1002T5E",
+    "package": "R0603",
+    "symbol": "b210af5a1436310a86e8b108e2e5a90b",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "10k",
+    "original": "10k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "RW1": {
+    "ref": "RW1",
+    "code": "C34846",
+    "manufacturer": "BOURNS",
+    "model": "3296W-1-103LF",
+    "package": "RES-ADJ-TH_3296W",
+    "symbol": "ac03a5d344a9079aa652ac0acfc24550",
+    "footprint": "5e404972447a403ca43a83aeb15e254e",
+    "label": "10k 3296W-1-103LF",
+    "original": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3"
+      ]
+    ]
+  },
+  "RW2": {
+    "ref": "RW2",
+    "code": "C34846",
+    "manufacturer": "BOURNS",
+    "model": "3296W-1-103LF",
+    "package": "RES-ADJ-TH_3296W",
+    "symbol": "ac03a5d344a9079aa652ac0acfc24550",
+    "footprint": "5e404972447a403ca43a83aeb15e254e",
+    "label": "10k 3296W-1-103LF",
+    "original": "10k",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "3",
+        "3",
+        "3"
+      ]
+    ]
+  },
+  "R9": {
+    "ref": "R9",
+    "code": "C22809",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "model": "0603WAF1502T5E",
+    "package": "R0603",
+    "symbol": "7737d0c123fb3d757f4b7bda15730fc6",
+    "footprint": "398691f1f785460098bbe5ee6590333c",
+    "label": "15k",
+    "original": "15k",
+    "pins": [
+      [
+        "2",
+        "2",
+        "2"
+      ],
+      [
+        "1",
+        "1",
+        "1"
+      ]
+    ]
+  },
+  "C5": {
+    "ref": "C5",
+    "code": "C100042",
+    "manufacturer": "YAGEO(国巨)",
+    "model": "CC0603KRX7R9BB103",
+    "package": "C0603",
+    "symbol": "9f17650e9e1943e4b1c5ea7104e9a136",
+    "footprint": "f8151fdc728a41ebbc304e11d39e5437",
+    "label": "10n",
+    "original": "10n",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ]
+    ]
+  },
+  "C6": {
+    "ref": "C6",
+    "code": "C107097",
+    "manufacturer": "YAGEO(国巨)",
+    "model": "CC0603KRX7R9BB682",
+    "package": "C0603",
+    "symbol": "4950e987c2844c8796c1bd3ddda1dd09",
+    "footprint": "f8151fdc728a41ebbc304e11d39e5437",
+    "label": "6.8n",
+    "original": "6.8n",
+    "pins": [
+      [
+        "1",
+        "1",
+        "1"
+      ],
+      [
+        "2",
+        "2",
+        "2"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "paths": 58,
+  "maxCents": 6.7625461366388375,
+  "maxRelativeRMS": 0.032698165245182986,
+  "lfoHz": 5.107624954396206,
+  "renderSeconds": 2.5045673,
+  "audioSeconds": 29,
+  "kddDC": 0.2557544757033251
+}

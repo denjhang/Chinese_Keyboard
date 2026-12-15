@@ -1,0 +1,164 @@
+{
+  "opt": {
+    "tone": 0,
+    "mode": 1,
+    "style": 5,
+    "W1": 70,
+    "W2": 70,
+    "W3": 75,
+    "W4": 100,
+    "W5": 85,
+    "rate": 48000,
+    "feedback2A": true,
+    "candidate2A": true
+  },
+  "C91_F": 5e-7,
+  "nodes": [
+    "VIB",
+    "ME",
+    "MG",
+    "MO",
+    "PLUCK",
+    "LINPUT",
+    "V9",
+    "LSP",
+    "RSP"
+  ],
+  "frames": 24000,
+  "results": [
+    {
+      "tag": "reference",
+      "id": "reference",
+      "edges": 1288,
+      "residual_A": 9.999350906265766e-9
+    },
+    {
+      "tag": "Q91-BF-55",
+      "id": "Q91",
+      "param": "BF",
+      "value": 55,
+      "edges": 1288,
+      "residual_A": 9.999733547680301e-9
+    },
+    {
+      "tag": "Q91-BF-180",
+      "id": "Q91",
+      "param": "BF",
+      "value": 180,
+      "edges": 1288,
+      "residual_A": 9.9995233243755e-9
+    },
+    {
+      "tag": "Q92-BF-55",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "edges": 1288,
+      "residual_A": 9.998857919508391e-9
+    },
+    {
+      "tag": "Q92-BF-180",
+      "id": "Q92",
+      "param": "BF",
+      "value": 180,
+      "edges": 1288,
+      "residual_A": 9.999959664177454e-9
+    },
+    {
+      "tag": "Q92-Is-1e-15",
+      "id": "Q92",
+      "param": "Is",
+      "value": 1e-15,
+      "edges": 1288,
+      "residual_A": 9.998987662946873e-9
+    },
+    {
+      "tag": "Q92-Is-1e-13",
+      "id": "Q92",
+      "param": "Is",
+      "value": 1e-13,
+      "edges": 1288,
+      "residual_A": 9.999576917279276e-9
+    },
+    {
+      "tag": "R92-ohm-71250",
+      "id": "R92",
+      "param": "ohm",
+      "value": 71250,
+      "edges": 1288,
+      "residual_A": 9.999772019627928e-9
+    },
+    {
+      "tag": "R92-ohm-78750",
+      "id": "R92",
+      "param": "ohm",
+      "value": 78750,
+      "edges": 1288,
+      "residual_A": 9.997302661179986e-9
+    },
+    {
+      "tag": "R93-ohm-7125",
+      "id": "R93",
+      "param": "ohm",
+      "value": 7125,
+      "edges": 1288,
+      "residual_A": 9.999506600271516e-9
+    },
+    {
+      "tag": "R93-ohm-7875",
+      "id": "R93",
+      "param": "ohm",
+      "value": 7875,
+      "edges": 1288,
+      "residual_A": 9.999323293522767e-9
+    },
+    {
+      "tag": "R94-ohm-28500",
+      "id": "R94",
+      "param": "ohm",
+      "value": 28500,
+      "edges": 1288,
+      "residual_A": 9.999714723906046e-9
+    },
+    {
+      "tag": "R94-ohm-31500",
+      "id": "R94",
+      "param": "ohm",
+      "value": 31500,
+      "edges": 1288,
+      "residual_A": 9.99975689284099e-9
+    },
+    {
+      "tag": "C91-F-4e-7",
+      "id": "C91",
+      "param": "F",
+      "value": 4e-7,
+      "edges": 1288,
+      "residual_A": 9.999444947225224e-9
+    },
+    {
+      "tag": "C91-F-6e-7",
+      "id": "C91",
+      "param": "F",
+      "value": 6e-7,
+      "edges": 1288,
+      "residual_A": 9.999327800434359e-9
+    },
+    {
+      "tag": "C92-F-3.76e-8",
+      "id": "C92",
+      "param": "F",
+      "value": 3.76e-8,
+      "edges": 1288,
+      "residual_A": 9.999787874336424e-9
+    },
+    {
+      "tag": "C92-F-5.64e-8",
+      "id": "C92",
+      "param": "F",
+      "value": 5.64e-8,
+      "edges": 1288,
+      "residual_A": 9.999676481447374e-9
+    }
+  ]
+}

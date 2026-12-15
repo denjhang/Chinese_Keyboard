@@ -1,0 +1,722 @@
+{
+  "options": {
+    "rate": 9600,
+    "tone": 0,
+    "mode": 1,
+    "style": 5,
+    "W1": 85,
+    "W2": 85,
+    "W3": 45,
+    "W4": 0,
+    "W5": 85,
+    "feedback2A": true,
+    "candidate2A": true
+  },
+  "summary": {
+    "maxCents": 12.490920341025696,
+    "valid": 37
+  },
+  "rows": [
+    {
+      "key": 1,
+      "full": {
+        "edges": 1642,
+        "hz": 513.125,
+        "valid": 0,
+        "elapsed": 2193.544499999999
+      },
+      "fast": {
+        "edges": 1649,
+        "hz": 515.3125,
+        "valid": 10,
+        "elapsed": 211.62310000000116
+      },
+      "cents": 7.364725991594929,
+      "fine": {
+        "edges": 1652,
+        "hz": 516.25,
+        "valid": 0,
+        "elapsed": 1808.6349999999998
+      },
+      "matchedCents": -3.1467455783738703
+    },
+    {
+      "key": 2,
+      "full": {
+        "edges": 1549,
+        "hz": 484.0625,
+        "valid": 0,
+        "elapsed": 1442.8505000000014
+      },
+      "fast": {
+        "edges": 1558,
+        "hz": 486.875,
+        "valid": 10,
+        "elapsed": 197.7363000000014
+      },
+      "cents": 10.02970712652093,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 3,
+      "full": {
+        "edges": 1462,
+        "hz": 456.875,
+        "valid": 0,
+        "elapsed": 1487.8594000000003
+      },
+      "fast": {
+        "edges": 1467,
+        "hz": 458.4375,
+        "valid": 10,
+        "elapsed": 229.2523000000001
+      },
+      "cents": 5.91067166514307,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 4,
+      "full": {
+        "edges": 1381,
+        "hz": 431.5625,
+        "valid": 0,
+        "elapsed": 1382.4295999999995
+      },
+      "fast": {
+        "edges": 1391,
+        "hz": 434.6875,
+        "valid": 10,
+        "elapsed": 229.2471000000005
+      },
+      "cents": 12.490920341025696,
+      "fine": {
+        "edges": 1387,
+        "hz": 433.4375,
+        "valid": 0,
+        "elapsed": 1564.2717999999968
+      },
+      "matchedCents": 4.985558662363661
+    },
+    {
+      "key": 5,
+      "full": {
+        "edges": 1303,
+        "hz": 407.1875,
+        "valid": 0,
+        "elapsed": 1324.8539
+      },
+      "fast": {
+        "edges": 1309,
+        "hz": 409.0625,
+        "valid": 10,
+        "elapsed": 176.58050000000003
+      },
+      "cents": 7.9536160525274076,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 6,
+      "full": {
+        "edges": 1230,
+        "hz": 384.375,
+        "valid": 0,
+        "elapsed": 1945.2044000000005
+      },
+      "fast": {
+        "edges": 1234,
+        "hz": 385.625,
+        "valid": 10,
+        "elapsed": 392.9869000000017
+      },
+      "cents": 5.6208947073786755,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 7,
+      "full": {
+        "edges": 1161,
+        "hz": 362.8125,
+        "valid": 0,
+        "elapsed": 2006.7381000000023
+      },
+      "fast": {
+        "edges": 1168,
+        "hz": 365,
+        "valid": 10,
+        "elapsed": 179.83220000000438
+      },
+      "cents": 10.406762417341085,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 8,
+      "full": {
+        "edges": 1096,
+        "hz": 342.5,
+        "valid": 0,
+        "elapsed": 1754.085999999992
+      },
+      "fast": {
+        "edges": 1098,
+        "hz": 343.125,
+        "valid": 10,
+        "elapsed": 434.28050000000076
+      },
+      "cents": 3.1563072536064487,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 9,
+      "full": {
+        "edges": 1034,
+        "hz": 323.125,
+        "valid": 0,
+        "elapsed": 1756.3835
+      },
+      "fast": {
+        "edges": 1039,
+        "hz": 324.6875,
+        "valid": 10,
+        "elapsed": 224.19759999999587
+      },
+      "cents": 8.351362307132662,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 10,
+      "full": {
+        "edges": 977,
+        "hz": 305.3125,
+        "valid": 0,
+        "elapsed": 1417.3332999999948
+      },
+      "fast": {
+        "edges": 981,
+        "hz": 306.5625,
+        "valid": 10,
+        "elapsed": 180.10339999999997
+      },
+      "cents": 7.073489101024198,
+      "fine": {
+        "edges": 980,
+        "hz": 306.25,
+        "valid": 0,
+        "elapsed": 1533.102700000003
+      },
+      "matchedCents": 1.7656646600016195
+    },
+    {
+      "key": 11,
+      "full": {
+        "edges": 922,
+        "hz": 288.125,
+        "valid": 0,
+        "elapsed": 1050.5
+      },
+      "fast": {
+        "edges": 923,
+        "hz": 288.4375,
+        "valid": 10,
+        "elapsed": 166.9574000000066
+      },
+      "cents": 1.8766766597234603,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 12,
+      "full": {
+        "edges": 870,
+        "hz": 271.875,
+        "valid": 0,
+        "elapsed": 1840.9298999999955
+      },
+      "fast": {
+        "edges": 873,
+        "hz": 272.8125,
+        "valid": 10,
+        "elapsed": 195.73799999999756
+      },
+      "cents": 5.959503472019091,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 13,
+      "full": {
+        "edges": 821,
+        "hz": 256.5625,
+        "valid": 0,
+        "elapsed": 1319.1702000000005
+      },
+      "fast": {
+        "edges": 825,
+        "hz": 257.8125,
+        "valid": 10,
+        "elapsed": 234.21089999999822
+      },
+      "cents": 8.414276826447827,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 14,
+      "full": {
+        "edges": 775,
+        "hz": 242.1875,
+        "valid": 0,
+        "elapsed": 1295.3088000000025
+      },
+      "fast": {
+        "edges": 778,
+        "hz": 243.125,
+        "valid": 10,
+        "elapsed": 183.5105999999978
+      },
+      "cents": 6.688613789510489,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 15,
+      "full": {
+        "edges": 731,
+        "hz": 228.4375,
+        "valid": 0,
+        "elapsed": 1065.005999999994
+      },
+      "fast": {
+        "edges": 732,
+        "hz": 228.75,
+        "valid": 10,
+        "elapsed": 204.85820000000604
+      },
+      "cents": 2.366690797926205,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 16,
+      "full": {
+        "edges": 690,
+        "hz": 215.625,
+        "valid": 0,
+        "elapsed": 1100.1680000000124
+      },
+      "fast": {
+        "edges": 692,
+        "hz": 216.25,
+        "valid": 10,
+        "elapsed": 367.56320000000414
+      },
+      "cents": 5.010811165431976,
+      "fine": {
+        "edges": 692,
+        "hz": 216.25,
+        "valid": 0,
+        "elapsed": 1820.652700000006
+      },
+      "matchedCents": 0
+    },
+    {
+      "key": 17,
+      "full": {
+        "edges": 652,
+        "hz": 203.75,
+        "valid": 0,
+        "elapsed": 1219.3513000000166
+      },
+      "fast": {
+        "edges": 653,
+        "hz": 204.0625,
+        "valid": 10,
+        "elapsed": 295.21940000000177
+      },
+      "cents": 2.653232778424039,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 18,
+      "full": {
+        "edges": 615,
+        "hz": 192.1875,
+        "valid": 0,
+        "elapsed": 1255.1858000000066
+      },
+      "fast": {
+        "edges": 616,
+        "hz": 192.5,
+        "valid": 10,
+        "elapsed": 256.375300000007
+      },
+      "cents": 2.8127285619590996,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 19,
+      "full": {
+        "edges": 580,
+        "hz": 181.25,
+        "valid": 0,
+        "elapsed": 932.2005999999892
+      },
+      "fast": {
+        "edges": 582,
+        "hz": 181.875,
+        "valid": 10,
+        "elapsed": 225.76150000001508
+      },
+      "cents": 5.959503472019091,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 20,
+      "full": {
+        "edges": 548,
+        "hz": 171.25,
+        "valid": 0,
+        "elapsed": 1265.5246000000116
+      },
+      "fast": {
+        "edges": 549,
+        "hz": 171.5625,
+        "valid": 10,
+        "elapsed": 163.96280000000115
+      },
+      "cents": 3.1563072536064487,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 21,
+      "full": {
+        "edges": 517,
+        "hz": 161.5625,
+        "valid": 0,
+        "elapsed": 945.4157000000196
+      },
+      "fast": {
+        "edges": 519,
+        "hz": 162.1875,
+        "valid": 10,
+        "elapsed": 160.83469999999943
+      },
+      "cents": 6.684309651535571,
+      "fine": {
+        "edges": 518,
+        "hz": 161.875,
+        "valid": 0,
+        "elapsed": 1490.6280999999872
+      },
+      "matchedCents": 3.338928805592495
+    },
+    {
+      "key": 22,
+      "full": {
+        "edges": 488,
+        "hz": 152.5,
+        "valid": 0,
+        "elapsed": 1217.0834999999788
+      },
+      "fast": {
+        "edges": 489,
+        "hz": 152.8125,
+        "valid": 10,
+        "elapsed": 196.11030000000028
+      },
+      "cents": 3.5439808672169053,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 23,
+      "full": {
+        "edges": 461,
+        "hz": 144.0625,
+        "valid": 0,
+        "elapsed": 1049.963499999998
+      },
+      "fast": {
+        "edges": 462,
+        "hz": 144.375,
+        "valid": 10,
+        "elapsed": 165.39429999999993
+      },
+      "cents": 3.751321184063415,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 24,
+      "full": {
+        "edges": 435,
+        "hz": 135.9375,
+        "valid": 0,
+        "elapsed": 873.6726000000053
+      },
+      "fast": {
+        "edges": 435,
+        "hz": 135.9375,
+        "valid": 10,
+        "elapsed": 257.1617999999944
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 25,
+      "full": {
+        "edges": 410,
+        "hz": 128.125,
+        "valid": 0,
+        "elapsed": 932.659599999999
+      },
+      "fast": {
+        "edges": 411,
+        "hz": 128.4375,
+        "valid": 10,
+        "elapsed": 198.2994000000108
+      },
+      "cents": 4.217381011484231,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 26,
+      "full": {
+        "edges": 388,
+        "hz": 121.25,
+        "valid": 0,
+        "elapsed": 859.8584999999948
+      },
+      "fast": {
+        "edges": 389,
+        "hz": 121.5625,
+        "valid": 10,
+        "elapsed": 189.46110000000772
+      },
+      "cents": 4.4562033588770875,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 27,
+      "full": {
+        "edges": 365,
+        "hz": 114.0625,
+        "valid": 0,
+        "elapsed": 993.3127000000022
+      },
+      "fast": {
+        "edges": 366,
+        "hz": 114.375,
+        "valid": 10,
+        "elapsed": 144.63760000000184
+      },
+      "cents": 4.736621419995628,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 28,
+      "full": {
+        "edges": 345,
+        "hz": 107.8125,
+        "valid": 0,
+        "elapsed": 965.8404000000082
+      },
+      "fast": {
+        "edges": 345,
+        "hz": 107.8125,
+        "valid": 10,
+        "elapsed": 151.2483999999895
+      },
+      "cents": 0,
+      "fine": {
+        "edges": 345,
+        "hz": 107.8125,
+        "valid": 0,
+        "elapsed": 1088.635699999977
+      },
+      "matchedCents": 0
+    },
+    {
+      "key": 29,
+      "full": {
+        "edges": 326,
+        "hz": 101.875,
+        "valid": 0,
+        "elapsed": 1213.0208000000275
+      },
+      "fast": {
+        "edges": 326,
+        "hz": 101.875,
+        "valid": 10,
+        "elapsed": 286.6712000000043
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 30,
+      "full": {
+        "edges": 308,
+        "hz": 96.25,
+        "valid": 0,
+        "elapsed": 765.1701999999932
+      },
+      "fast": {
+        "edges": 308,
+        "hz": 96.25,
+        "valid": 10,
+        "elapsed": 259.0350999999937
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 31,
+      "full": {
+        "edges": 290,
+        "hz": 90.625,
+        "valid": 0,
+        "elapsed": 1093.0846999999994
+      },
+      "fast": {
+        "edges": 291,
+        "hz": 90.9375,
+        "valid": 10,
+        "elapsed": 162.14089999999123
+      },
+      "cents": 5.959503472019091,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 32,
+      "full": {
+        "edges": 274,
+        "hz": 85.625,
+        "valid": 0,
+        "elapsed": 838.8839999999909
+      },
+      "fast": {
+        "edges": 274,
+        "hz": 85.625,
+        "valid": 10,
+        "elapsed": 156.2818000000043
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 33,
+      "full": {
+        "edges": 259,
+        "hz": 80.9375,
+        "valid": 0,
+        "elapsed": 807.3001999999979
+      },
+      "fast": {
+        "edges": 259,
+        "hz": 80.9375,
+        "valid": 10,
+        "elapsed": 191.54350000001432
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 34,
+      "full": {
+        "edges": 244,
+        "hz": 76.25,
+        "valid": 0,
+        "elapsed": 669.3650999999954
+      },
+      "fast": {
+        "edges": 244,
+        "hz": 76.25,
+        "valid": 10,
+        "elapsed": 255.20870000000286
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 35,
+      "full": {
+        "edges": 231,
+        "hz": 72.1875,
+        "valid": 0,
+        "elapsed": 586.8562000000165
+      },
+      "fast": {
+        "edges": 231,
+        "hz": 72.1875,
+        "valid": 10,
+        "elapsed": 441.72990000002756
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 36,
+      "full": {
+        "edges": 218,
+        "hz": 68.125,
+        "valid": 0,
+        "elapsed": 646.6280000000042
+      },
+      "fast": {
+        "edges": 218,
+        "hz": 68.125,
+        "valid": 10,
+        "elapsed": 223.34730000001582
+      },
+      "cents": 0,
+      "fine": null,
+      "matchedCents": null
+    },
+    {
+      "key": 37,
+      "full": {
+        "edges": 205,
+        "hz": 64.0625,
+        "valid": 0,
+        "elapsed": 644.3924000000043
+      },
+      "fast": {
+        "edges": 205,
+        "hz": 64.0625,
+        "valid": 10,
+        "elapsed": 246.49199999999837
+      },
+      "cents": 0,
+      "fine": {
+        "edges": 206,
+        "hz": 64.375,
+        "valid": 0,
+        "elapsed": 944.5769
+      },
+      "matchedCents": -8.424513213326804
+    }
+  ]
+}

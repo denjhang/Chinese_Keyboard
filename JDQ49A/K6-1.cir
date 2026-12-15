@@ -1,0 +1,66 @@
+JDQ49A tempo and percussion trigger board
+Vreg reg 0 5
+Vbat vcc 0 12
+Rdummy speaker 0 8
+.model N NPN(IS=1e-14 BF=105 VAF=70 CJE=12p CJC=5p TF=5n)
+.model GE D(IS=50n N=1.25)
+R1 reg c1 5100
+R2 reg b2 15k
+R3 reg b1 38500.0
+R4 reg c2 1500
+C1 c1 b2 2.2u
+C2 c2 b1 10u
+Q1 c1 b1 0 N
+Q2 c2 b2 0 N
+Cin3 c2 feed3 4700p
+Rf3 reg feed3 1k
+Ra3 feed3 c3 3900
+Rb3 feed3 c4 3900
+Rx3 c3 b4 22k
+Ry3 c4 b3 22k
+Cx3 c3 b4 1000p
+Cy3 c4 b3 1000p
+Q3 c3 b3 0 N
+Q4 c4 b4 0 N
+Cin5 c4 feed5 1000p
+Rf5 reg feed5 1k
+Ra5 feed5 c5 3900
+Rb5 feed5 c6 3900
+Rx5 c5 b6 22k
+Ry5 c6 b5 22k
+Cx5 c5 b6 1000p
+Cy5 c6 b5 1000p
+Q5 c5 b5 0 N
+Q6 c6 b6 0 N
+Rpull0 reg m0 10k
+Cdiff0 m0 p0 1u
+Rdec0 p0 0 15k
+Dout0 p0 t15 GE
+Rterm0 t15 0 22k
+D0_4 m0 c4 GE
+D0_5 m0 c5 GE
+Rpull1 reg m1 10k
+Cdiff1 m1 p1 1u
+Rdec1 p1 0 15k
+Dout1 p1 t13 GE
+Rterm1 t13 0 22k
+D1_4 m1 c4 GE
+D1_6 m1 c6 GE
+Rpull2 reg m2 10k
+Cdiff2 m2 p2 1u
+Rdec2 p2 0 15k
+Dout2 p2 t11 GE
+Rterm2 t11 0 22k
+D2_3 m2 c3 GE
+Rpull3 reg m3 10k
+Cdiff3 m3 p3 1u
+Rdec3 p3 0 15k
+Dout3 p3 t14 GE
+Rterm3 t14 0 22k
+D3_3 m3 c3 GE
+D3_6 m3 c6 GE
+RK6a t14 t15 0.05
+.ic V(b1)=0.68 V(b2)=0 V(b3)=0.68 V(b4)=0 V(b5)=0.68 V(b6)=0
+.options method=gear reltol=0.0002
+.tran 200u 6 0 200u
+.end

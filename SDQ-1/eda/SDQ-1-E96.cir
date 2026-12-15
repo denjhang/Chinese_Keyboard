@@ -1,0 +1,132 @@
+SDQ-1 reconstructed circuit - estimated parts, not a factory netlist
+* K2 closed, J on battery. K1 and key contacts below are fixed for this run.
+Vbat battery 0 6
+RJ battery jack 0.02
+RK2 jack vcc 0.02
+.model N NPN(IS=1e-14 BF=90 VAF=70 CJE=12p CJC=5p TF=5n)
+.model ND NPN(IS=1e-14 BF=105 VAF=70)
+.model NP NPN(IS=1e-13 BF=100 VAF=50)
+.model PP PNP(IS=1e-7 BF=75 VAF=40)
+R1_10 vcc reg 750
+.model D1 D(IS=8.372130829025343e-12 N=1.276)
+D1_1 reg d1 D1
+.model D2 D(IS=8.372130829025343e-12 N=1.276)
+D1_2 d1 d2 D2
+.model D3 D(IS=8.372130829025343e-12 N=1.276)
+D1_3 d2 d3 D3
+.model D4 D(IS=8.372130829025343e-12 N=1.276)
+D1_4 d3 0 D4
+R1_1 reg c1 5100
+R1_2 reg b2 51000
+R1_3 reg c2 5100
+R1_4 vr b1 51000
+C1_1 c1 b2 0.00000156
+C1_2 c2 b1 0.00000345
+QBG1 c1 b1 0 N
+QBG2 c2 b2 0 N
+R1W1 reg keys 4292.969174468854
+Rkey29 keys tap0 1000000000000
+Rkey28 keys tap1 1000000000000
+R2_1 tap0 tap1 2050
+Rkey27 keys tap2 1000000000000
+R2_2 tap1 tap2 2150
+Rkey26 keys tap3 1000000000000
+R2_3 tap2 tap3 2320
+Rkey25 keys tap4 1000000000000
+R2_4 tap3 tap4 2430
+Rkey24 keys tap5 1000000000000
+R2_5 tap4 tap5 2550
+Rkey23 keys tap6 1000000000000
+R2_6 tap5 tap6 2740
+Rkey22 keys tap7 1000000000000
+R2_7 tap6 tap7 2870
+Rkey21 keys tap8 1000000000000
+R2_8 tap7 tap8 3090
+Rkey20 keys tap9 1000000000000
+R2_9 tap8 tap9 3240
+Rkey19 keys tap10 1000000000000
+R2_10 tap9 tap10 3480
+Rkey18 keys tap11 1000000000000
+R2_11 tap10 tap11 3570
+Rkey17 keys tap12 1000000000000
+R2_12 tap11 tap12 3920
+Rkey16 keys tap13 1000000000000
+R2_13 tap12 tap13 4020
+Rkey15 keys tap14 1000000000000
+R2_14 tap13 tap14 4320
+Rkey14 keys tap15 1000000000000
+R2_15 tap14 tap15 4640
+Rkey13 keys tap16 1000000000000
+R2_16 tap15 tap16 4870
+Rkey12 keys tap17 1000000000000
+R2_17 tap16 tap17 5110
+Rkey11 keys tap18 1000000000000
+R2_18 tap17 tap18 5490
+Rkey10 keys tap19 1000000000000
+R2_19 tap18 tap19 5760
+Rkey9 keys tap20 1000000000000
+R2_20 tap19 tap20 6190
+Rkey8 keys tap21 1000000000000
+R2_21 tap20 tap21 6490
+Rkey7 keys tap22 1000000000000
+R2_22 tap21 tap22 6810
+Rkey6 keys tap23 0.01
+R2_23 tap22 tap23 7320
+Rkey5 keys tap24 1000000000000
+R2_24 tap23 tap24 7680
+Rkey4 keys tap25 1000000000000
+R2_25 tap24 tap25 8250
+Rkey3 keys tap26 1000000000000
+R2_26 tap25 tap26 8660
+Rkey2 keys tap27 1000000000000
+R2_27 tap26 tap27 9090
+Rkey1 keys tap28 1000000000000
+R2_28 tap27 tap28 9760
+R1_5 reg c3 3300
+R1_6 tap0 b4 22000
+R1_7 trim b3 10000
+R1_8 vr c4 4700
+R1_9 reg vr 330
+R1W2 reg trim 5000
+C1_3 c3 b4 1.034e-8
+C1_4 b3 c4 4.7e-9
+C1_5 reg vr 0.0000022
+QBG3 c3 b3 0 N
+QBG4 c4 b4 0 N
+C1_6 c4 feed1 4.7e-9
+C1_9 c6 feed2 1.5e-9
+C1_10 feed2 0 5e-10
+R1_15 vcc feed1 1000
+R1_11 feed1 c5 3900
+R1_14 feed1 c6 3900
+R1_12 c5 b6 51000
+R1_13 c6 b5 51000
+C1_7 c5 b6 5.1e-10
+C1_8 c6 b5 5.1e-10
+QBG5 c5 b5 0 N
+QBG6 c6 b6 0 N
+R1_20 vcc feed2 1000
+R1_16 feed2 c7 3900
+R1_19 feed2 c8 3900
+R1_17 c7 b8 51000
+R1_18 c8 b7 51000
+C1_11 c7 b8 5.1e-10
+C1_12 c8 b7 5.1e-10
+QBG7 c7 b7 0 N
+QBG8 c8 b8 0 N
+RK1a c5 k1 1000000000000
+RK1c c8 k1 0.02
+R1_21 k1 top 5600
+RW1a top w 6000
+RW1b w 0 4000
+R1_22 w b9 10000
+R1_23 drive speaker 1000
+QBG9 drive b9 0 ND
+QBG10 vcc drive out NP
+QBG11 0 drive out PP
+C1_13 out speaker 0.0001
+RY vcc speaker 8
+.options method=gear reltol=0.0001 bypass=0
+.ic V(b1)=0.68 V(b3)=0.68 V(b5)=0.68 V(b7)=0.68
+.tran 6u 650m 0 6u uic
+.end

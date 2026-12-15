@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>金角 KDD3786 · 电子琴实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1440px;background:#101517;color:#eeeade;font:15px/1.7 system-ui;padding:0 4vw 40px}
+header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;padding:23px 0;border-bottom:1px solid #374043}strong{font-size:22px;letter-spacing:2px}small,label,p{color:#a8b5b5}b,a,output{color:#efbf78}button,select{background:#242d30;border:1px solid #414b4d;border-radius:7px;padding:10px 14px;color:inherit;cursor:pointer;font:inherit}button:hover,button.on{color:#171919;background:#e5b676}nav button{border:none;background:none}h2{font-size:19px;margin:14px 0}section{padding-top:15px}article{background:#192023;border:1px solid #313a3c;border-radius:14px;padding:18px;margin:14px 0}
+#stage{height:clamp(235px,32vw,475px);background:radial-gradient(ellipse,#383f40,#171e20 73%);border-radius:16px;position:relative;overflow:hidden}canvas{display:block;width:100%;touch-action:none}#stage canvas{height:100%}#status{position:absolute;left:18px;top:12px;font:16px monospace;color:#f5c683;pointer-events:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:14px}label>*{width:100%;display:block;margin-top:7px}input{accent-color:#e8b26b}#scope{height:230px}#view{height:65vh;overflow:auto;background:#333}#photo{display:block;width:100%}video{width:min(100%,840px)}.between{justify-content:space-between}#fallback{display:flex;height:100%;align-items:center}#fallback button{padding:0;flex:1;height:50%;background:white;color:black}#fallback .dark{background:#222;color:white;height:32%}#fallback .on{background:#eda} @media(max-width:620px){body{padding:0 10px}nav{gap:2px}button,select{padding:7px}article{padding:10px}}
+</style>
+<header><strong><b>金角</b>　KDD3786</strong><nav><button class=on>演奏台</button><button>电路仿真</button><button>电路工作台</button></nav></header>
+<section>
+<div class="row between"><h2>37 键电子琴　<small>上海开乐无线电厂</small></h2><div class=row><button id=power class=on>电源 ON</button><button id=reset>视角复位</button><button id=demo>▶ 试听</button><button id=stop>全部停止</button></div></div>
+<div id=stage><div id=status>READY</div></div>
+<p>拖动推子或机身 · 滚轮缩放 · 电脑键 A W S E D F T G Y H U J K · Z / X 切换八度 <b id=oct></b></p>
+<p>琴键只控制开关触点。WASM 计算两个扬声器端的信号，自动试听按 IC3 的计数状态换键。实机录音和历史实验只在电路仿真页作对照。</p></section>
+<section hidden>
+<article id=directComparison>
+<h2>Organ · 电路输出对拍</h2>
+<details open id="contactReview"><summary>按实机触键时间对拍 · 4.5 秒</summary>
+<p>根据 BV1TXvYBfExc 250.30 至 254.80 秒的白键边缝估计 5 次离键。每 50 ms 观察一次，首帧按 SK21 闭合处理。各组电路使用同一触键序列，推子固定，未模拟房间声。录音仅供比较。</p>
+<div class=row>
+<div><p>实机 · 混合录音</p><audio controls preload=none src="analysis/contact-reference.wav"></audio></div>
+<div><p>主旋律与伴奏 · W1、W2 各 85%</p><audio controls preload=none src="analysis/contact-baseline.wav"></audio></div>
+<div><p>伴奏 · W2 85%</p><audio controls preload=none src="analysis/contact-accomp.wav"></audio></div>
+<div><p>弹拨 · W4 85% · C91 0.5 µF</p><audio controls preload=none src="analysis/contact-mand_B.wav"></audio></div>
+<div><p>自由振动 · 估算声压 · W1、W2 各 85%</p><audio controls preload=none src="analysis/driver-free-pressure.wav"></audio></div>
+<div><p>假设密闭箱 · 估算声压 · W1、W2 各 85%</p><audio controls preload=none src="analysis/driver-sealed-pressure.wav"></audio></div>
+<div><p>图 2A · 三路 · C91 0.5 µF</p><audio controls preload=none src="analysis/contact-mix_B.wav"></audio></div>
+<div><p>图 2A · 关闭弹拨 · C91 0.5 µF</p><audio controls preload=none src="analysis/contact-mix_off.wav"></audio></div>
+<div><p>图 2A · 三路 · C91 1 µF</p><audio controls preload=none src="analysis/contact-mix_A.wav"></audio></div>
+<div><p>图 2A · 三路 · C91 0.5 µF · W5 估计 1.5 kΩ</p><audio controls preload=none src="analysis/contact-mix_photo.wav"></audio></div>
+<p>图 2A 四组采用修正的 IC3 时钟网络、候选键床和 8 Ω 负载。按画面估计主旋律、伴奏各 70%，速度 75%，弹拨 100% 或 0%。前三组 W5 有效值 5 kΩ。推子电阻曲线和伴奏模式未实测。前五组电路音轨保留旧时钟接线供历史比较。</p>
+</div>
+<p>点击下表的起伏数值试听该段。已从每段两端各去掉 100 ms。电路输出按双声道平均后计算，试听保留左右声道。音量未统一，请先调低播放音量。</p>
+<div id="contactRows" style="overflow:auto"></div>
+<p>第 5 段有一次明显衰减，画面未见对应松键。片段较短，推子也在变化，尚无法据此确定自动门控周期。</p></details>
+<details id="driveReview"><summary>Organ · Q92 与左功放改值实验</summary>
+<p>每次从当前元件表复制整机，使用图 2A 候选键床、SK21、K4 第一档、K3 第六档、单指和弦、9 V。W1、W2 各 70%，W3 75%，W5 有效值 1.5 kΩ，C91 0.5 µF。这里独立设置 Q92 与 W4，不改变主面板。暂不读取断线。</p>
+<div class=row><label>反馈电容 <select id="driveBuild"><option value="drawing">图 A · 两路各 2200 pF</option><option value="right">CR2 空装 · 照片空孔</option><option value="both">双空装 · CL2 待核</option></select></label>
+<label>负载 <select id="driveLoad"><option value="resistor">8 Ω 电阻</option><option value="free">动圈 · 自由振动</option><option value="sealed">动圈 · 假设密闭箱</option></select></label></div>
+<div class=row><label>Q92 BF <input id="driveBF" type="number" min="1" max="1000" value="90" step="any" style="width:82px"></label>
+<label>W4 <input id="driveLevel" type="number" min="0" max="100" value="100" style="width:72px"> %</label>
+<button id="driveRun">求解 0.5 秒</button><button id="driveStop" disabled>取消</button></div>
+<p id="driveStatus">点击下表工况可载入参数。55 与 90 均为实验设置，实装增益未知。</p>
+<div id="driveMedia" hidden><audio id="driveAudio" controls></audio> <a id="driveSave" download="KDD3786-Q92.wav">导出 WAV</a></div>
+<div id="driveTable" style="overflow:auto"></div>
+<p>上表是默认元件表的固定扫描。1 ms 按键，测量 100–400 ms 的 645 Hz 幅度起伏。左路功率按 8 Ω 电阻计算。试听统一以 10 V 为数字满幅，请从低音量开始。</p></details>
+<details id="photoReview"><summary>Organ 实机对拍 · 同一组推子下的扬声器与琴箱</summary>
+<p>BV1TXvYBfExc · 250.30–254.80 秒 · 六次 SK21。图 2A 候选键阻，C91 取 0.5 µF，W1–W5 估计为 70、70、75、100、85%。</p>
+<div class=row><label>负载与测点 <select id=photoLoad></select></label>
+<label>通道 <select id=photoSide><option value=mix>双路平均</option><option value=L>左路</option><option value=R>右路</option></select></label>
+<label>按键 <select id=photoHold></select></label></div>
+<div id=photoGraph></div><p id=photoSummary></p>
+<details><summary>双路相加时的谐波抵消</summary>
+<p>跟随上方按键选择，始终对比两路。每段在双路和的 H1、H4 峰处读取两路复振幅。负值表示相对两路同相叠加的衰减，越接近 0 dB，抵消越少。</p>
+<div style="overflow:auto"><table style="white-space:nowrap;text-align:right;border-spacing:12px 4px"><thead><tr><th>来源</th><th>H1 衰减</th><th>H4 衰减</th><th>对峰值比的影响</th><th>对频带能量比的影响</th><th>相加后 H4/H1</th></tr></thead><tbody id=photoLoss></tbody></table></div>
+<small>频带能量按 155–168 Hz 与 620–670 Hz 两段内的频谱幅度平方求和。</small>
+<small>六段中位数逐列计算。录音左右声道包含环境传播和混音，不能据此判定琴内扬声器极性。</small></details>
+<div style="overflow:auto"><table style="white-space:nowrap;text-align:right;border-spacing:12px 4px"><thead><tr><th>六段合计</th><th>H4 频率</th><th>H4/H1</th><th>645 Hz 起伏</th><th>调制谱峰</th><th>谐波平均绝对误差</th></tr></thead><tbody id=photoRows></tbody></table></div>
+<p>各谐波以 H4 为 0 dB。表中前三项取六段中位数，调制谱峰按六段包络功率求和，误差按 H1–H12 排除 H4 后计算。两路平均只用于比较，录音话筒位置未知。去掉第 5 段后，录音的调制谱峰由 4.1 Hz 移到搜索下限 2 Hz，无法据此认定固定门控频率。</p>
+<div class=row><div>实机录音<br><audio controls preload=none src="analysis/contact-reference.wav"></audio></div>
+<div>自由空气 · 估计声压<br><audio controls preload=none src="analysis/photo-free-pressure.wav"></audio></div>
+<div>独立密闭箱 · 估计声压<br><audio controls preload=none src="analysis/photo-sealed-pressure.wav"></audio></div>
+<div>共用密闭腔 · 估计声压<br><audio controls preload=none src="analysis/photo-shared-pressure.wav"></audio></div></div>
+<p>试听为全段双声道或原始混合录音，选择器只控制图表。各次仿真的试听按各自峰值缩放。声压采用轴向一米活塞近似，未标定箱体漏气、房间与话筒响应。</p></details>
+<details id="gateReview"><summary>645 Hz 包络探针 · 实机双声道与图 2A 电路</summary>
+<p>实机双声道录音　<audio controls preload=none src="analysis/contact-stereo.wav"></audio></p>
+<div class=row><label>按键段 <select id="gateWindow"></select></label><label>录音 <select id="gateMic"><option value="reference">双轨平均</option><option value="micL">录音左轨</option><option value="micR">录音右轨</option></select></label><label>电路 <select id="gateNode"></select></label></div>
+<div id="gateGraph"></div><p id="gateReadout"></p>
+<details open><summary>Organ · 六次按键的调制来源对照</summary>
+<label>观察点 <select id="causalNode"><option value="L">左扬声器差分</option><option value="R">右扬声器差分</option><option value="mix">两端平均</option><option value="PLUCK">K4 弹拨输出</option><option value="MO">Q92 集电极</option></select></label>
+<div id="causalTable" style="overflow:auto"></div>
+<details><summary>分开检查伴奏、调制和供电 · 九组对照</summary>
+<p>伴奏由 C103 经 W2、R97 进入 LINPUT，Q92 输出由 C93 经 W4、R96 汇入。隔离实验把指定的耦合电容降至 1 pF。供电对照将 C03、C11 容量提高 100 倍，ESR 降至 0.01 Ω，保留电池内阻。</p>
+<label>观察点 <select id="pathsNode"><option value="L">左扬声器差分</option><option value="LINPUT">混音点 LINPUT</option><option value="MO">Q92 集电极</option><option value="MIXAC">伴奏 MIXAC</option><option value="Vbe">QL1 基射电压</option><option value="LOUT">左功放输出</option><option value="gain">左端与混音点包络之比</option><option value="R">右扬声器差分</option></select></label>
+<div id="pathsTable" style="overflow:auto"></div>
+<details><summary>左功放 · 上下半周与输出管结电压</summary>
+<label>电路条件 <select id="railCase"></select></label>
+<label><input type="checkbox" id="railReference"> 查看 ngspice 波形</label>
+<div id="railMetrics" style="overflow:auto"></div><p id="railStatus"></p>
+<div id="railPlot"></div>
+<details><summary>W4 推子与谐波 · 同一段六次按键</summary>
+<label>模型 <select id="partialMode"><option value="air">共箱 · 估算声压</option><option value="volts">共箱 · 端电压</option><option value="resistor">8 Ω · 端电压</option></select></label>
+<label>对照声道 <select id="partialChannel"><option value="L">左</option><option value="R">右</option><option value="mix">双声道平均</option></select></label>
+<div id="partialTable" style="overflow:auto"></div>
+<details open><summary>追踪 1290 Hz · K4 至 Q92 的五组实验</summary>
+<p>实物《主板正面右侧》在开关上方标有 4R7（3 kΩ）与 4R9（8.2 kΩ）。图 A 中它们分别将 F4、F8 送到 T6。下表按共箱模型、W4 满推计算，切换只查看实验结果。</p>
+<label>支路 <select id="t6Case"><option value="base">原网表</option><option value="noF8">隔离 R30 · 4R9</option><option value="noF4">隔离 R28 · 4R7</option><option value="noAC">隔离 C92</option><option value="noVib">隔离 C21</option></select></label>
+<div id="t6Table" style="overflow:auto"></div><p id="t6Note"></p>
+<small>H4 很弱时 H8/H4 会放大，应结合 H4 电平判断。隔离电阻取 10 GΩ，隔离电容取 1 pF，均为诊断假设。</small>
+</details>
+
+<p>共箱声压试听 · 六段采用相同增益，保留推子引起的响度变化。实机原录音可在本页的双声道录音处试听。</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px">
+<label>W4 20%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-20.wav"></audio></label>
+<label>W4 40%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-40.wav"></audio></label>
+<label>W4 60%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-60.wav"></audio></label>
+<label>W4 80%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-80.wav"></audio></label>
+<label>W4 95%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-95.wav"></audio></label>
+<label>W4 100%<audio style="width:100%" controls preload="none" src="analysis/rail-W4-100.wav"></audio></label>
+</div>
+<small>以约 161 Hz 为基频，H4、H8、H12 分别约为 645、1290、1935 Hz。相位集中度为 H8 相位减去两倍 H4 相位的圆统计合向量长度，接近 1 表示相对相位稳定。深度使用 32 ms 窗，排除窗口越过稳态区间的样本。混音点与近轨占比始终测左功放。录音左右声道不等同于独立扬声器端电压。</small>
+</details>
+<small>图中为第 100–112 ms。表中汇总六段按住区间。近轨指 LOUT 距对应电源轨小于 0.5 V。QL3、QL4 列统计基射结正偏超过 0.5 V 且基集结正偏超过 0.1 V 的时间占比，作为饱和迹象。左右列采用 8 Ω 负载两端差分电压。</small>
+</details>
+<small>V9、V8 列为各按住段电压标准差的中位数。调制幅度取 645 Hz 包络对相应时钟基波的拟合值。ΔR² 为联合预测相对仅用 VIB 的提升。包络之比包含频谱叠加和负载变化，无法单独量化功放失真。低电平时请结合电平列判断。</small>
+</details>
+<p id="causalText"></p>
+<small>独立离线实验，采用图 B 的 C91 和录音反推的键阻。基准 W3 为 75%，W5 为 85%，K2 为单指和弦。每行只改变一个条件。深度取 645 Hz 包络的第 90 与第 10 百分位之差，再取六段中位数。R² 使用五段拟合、剩余一段验证，负值表示预测比段内趋势更差。两项单独拟合，不能相加当作贡献比例。</small>
+</details>
+<details><summary>左功放改值对拍 · 17 组共箱仿真</summary>
+<p>固定六次按键和推子，比较共箱声压平均与录音双声道平均。每格显示六段中位数，括号内为比图纸基准更接近录音的段数。点击指标切换。晶体管增益与元件范围仅用于灵敏度实验。</p>
+<label>指标 <select id="ampMetric"><option>H8 相对 H4 电平</option><option>H8 与 H4 电平差调制幅度</option><option>H4 起伏</option><option>H4 相对 H1 电平</option></select></label>
+<div id="ampColourTable" style="overflow:auto"></div>
+</details>
+<details><summary>门控来源实验 · 分别改变节奏和颤音</summary>
+<p>图 2A 候选键床，SK21 持续 2 秒，48 kHz 完整求解，略去前 250 ms。基准为风琴、单指和弦、W3 75%、W5 85%、C91 0.5 µF。每行只改变一项。W5 是模型参数，实物是否可调尚待核对。</p>
+<div style="overflow:auto"><table style="white-space:nowrap;text-align:right;border-spacing:12px 4px">
+<thead><tr><th>条件</th><th>CLK3 Hz</th><th>VIB Hz</th><th>C91 Hz</th><th colspan="2">Q92 集电极 %</th><th colspan="2">左扬声器 %</th><th colspan="2">右扬声器 %</th></tr>
+<tr><th colspan="4"></th><th>颤音</th><th>节奏</th><th>颤音</th><th>节奏</th><th>颤音</th><th>节奏</th></tr></thead><tbody id="clockRows"></tbody></table></div>
+<p>频率按 4.5 V 上升沿计算。百分数是对 645 Hz 包络同时拟合两路时钟基频所得的幅度，除以拟合均值。未计入其余谐波和残差。当前电路中 C91 跟随 VIB，左扬声器端仍能测到节奏分量。此实验无法确定实机门控接线。</p></details>
+<p>上图为 645 Hz 附近的幅度，相对各自六段持续按键的中位数。下图为 C91 电压，虚线标记仿真 IC3 第 14 脚上升沿。两套时钟没有对齐相位。录音左右轨不能直接对应琴内两只扬声器。</p>
+<p>图 2A 使用 W5 估值 1.5 kΩ 和 C91 0.5 µF。实机合并轨的调制谱峰为 4.1 Hz，去掉第 5 段后落到搜索下限 2 Hz，不能认定这是门控频率。这里测量窄带包络，与上表的全频段音量起伏不同。</p></details>
+<div class=row>
+<div><p>实机录音 · 4:10.37 起</p><audio controls preload=none src="analysis/organ-reference.wav"></audio></div>
+<div><p>ngspice 42 · SK21 整机瞬态</p><audio id=spiceAudio controls preload=none src="spice/speakers.wav"></audio><br><a style="color:#69decb" id=spiceDownload download="KDD3786-SPICE.wav">下载双声道 WAV</a></div>
+<div><p>JavaScript · SK21 多速率求解</p><audio controls preload=none src="analysis/organ-circuit.wav"></audio></div>
+</div>
+<p>实机与 JS 各 1.2 秒，ngspice 为 0.8 秒。录音取自 BV1TXvYBfExc，含房间声和推子变化。计算样本使用固定推子，左声道为伴奏，右声道为旋律。下方重新计算使用 JS，ngspice 为离线参考。</p>
+<details><summary>谐波与音量起伏 · 各段第 0.05 至 0.80 秒</summary>
+<p>旧对照窗口包含一次实机松键，两组仿真均持续按键。此处起伏不能单独衡量自动门控。各段以最强的前六次谐波为 0 dB。音量起伏取 10 毫秒均方根的第 90 与第 10 百分位之比。</p>
+<div style="overflow:auto"><table style="border-spacing:14px 6px;white-space:nowrap">
+<tr><th>来源</th><th>基频附近</th><th>基频</th><th>二次</th><th>三次</th><th>四次</th><th>五次</th><th>六次</th><th>起伏</th></tr>
+<tr><td>实机</td><td>159.75 Hz</td><td>-14.76</td><td>-10.92</td><td>-10.58</td><td>0.0</td><td>-19.51</td><td>-21.88</td><td>23.59 dB</td></tr>
+<tr><td>ngspice</td><td>162.25 Hz</td><td>0.0</td><td>-6.97</td><td>-17.06</td><td>-20.59</td><td>-30.87</td><td>-36.83</td><td>5.53 dB</td></tr>
+<tr><td>JS</td><td>162.0 Hz</td><td>0.0</td><td>-5.4</td><td>-15.05</td><td>-18.09</td><td>-30.84</td><td>-31.45</td><td>3.04 dB</td></tr>
+</table></div>
+<p>第四谐波偏弱，实机录音与电压波形的包络仍有差距。计算条件为 2/4 单指和弦，W1、W2 均为 85%，W3 为 45%，W4 为零，W5 为 50%。</p></details>
+</article>
+<h2>信号路径　<small>CMOS 时序与 K4 节点求解</small></h2>
+<article><div class="row between"><b>3DG201 主振荡 → IC1 4520 分频 → K4 电阻混合 → 主旋律输出</b><button id=test>保持 A 音</button></div>
+<canvas id=scope></canvas><small>实时求解节点 · 纵轴 CLK1 和 F1 按电源电压缩放，扬声器差分电压按 ±6 V 缩放。主振和滤波参数可在工作台按元件修改。</small>
+<p id=calc></p><p id=matrix></p><small>最近 4 秒 · 每 25 ms 采样 · 橙色 C43，绿色 C49</small><canvas id=envelope style="height:95px"></canvas><div class=row><label>W5 板内电阻位置 · 左端 10 kΩ，右端接近 0 Ω <input id=lfo type=range min=3 max=10 step=.1 value=6.5></label><label>电池电压 / V<input id=volts type=range min=0 max=10 step=.1 value=9></label><button id=mic>启用话筒直通</button></div><p id=rails></p></article>
+<article><b>IC2 4069 节拍 → IC3 4017 → K3 节奏选择 → 鼓 / 镲 / 和弦 → 伴奏输出</b><p id=counter></p>
+<p>模型以每八分音符一脉冲推进十进制计数器，按 K3 的触点选择复位输出。K2 选择自动打击乐或键控单指和弦。图 A 的两路 9013 / 9012 功放各接 8 Ω、½ W 扬声器，功放为分声道近似。K4 采用电阻和电容的瞬态节点方程，主振荡器按选频抽头估算，未进行逐管 SPICE 求解。</p></article>
+</section>
+<section hidden id=bench>
+<div class="row between"><h2>金角 KDD3786　<small>电路工作台</small></h2><div class=row id=views><button>原理图</button><button>PCB</button><button>3D 装配</button><button>飞线</button><button>节点电路</button></div></div>
+<div class=row><select id=blocks></select><select id=partList></select><select id=signals></select><button id=previous>←</button><button id=following>→</button><button id=fit>全景</button><button id=find>定位</button><button id=backside>翻板</button><button id=hideParts>隐藏器件</button></div>
+<label>IC1 与跨板线定位 <select id=wireLayout><option value=photo>实拍估位 · 含正面跨线</option><option value=paper>图 B 孔位 · 不叠加实拍跨线</option></select></label>
+<label>PCB、3D 与整机录制 · 功放反馈 <select id=boardAmp><option value=drawing>图 A 两路各 2200 pF</option><option value=right>右路 10C5 空孔</option><option value=both>双空装（左路待核）</option></select></label>
+<small>原理图保留图 A 全部符号。左路 CL2 仅示意跨接 RL1，不增加钻孔。实时试听沿用图 A。</small>
+<div class=desk>
+<div id=viewport><div id=surface></div><div id=legend></div></div>
+<aside>
+<div id=info></div>
+<div id=linkBox></div>
+<details id=triggerReview><summary>4017 触发支路对拍</summary>
+<small>固定测试 · 无按键 · W3 100% · 图 A。按钮定位元件，切换图 B 孔位可看铜箔。修改参数不会改变历史数据。</small>
+<p><select id=triggerMode><option>探戈 · 自动打击乐</option><option>迪斯科 · 单指和弦</option></select></p>
+<div id=triggerStats></div><div id=triggerBeats></div><div id=triggerPins></div></details>
+<details id=matrixReview><summary>37 键 × 72 档位组合 · 求解记录</summary>
+<small>跟随上方 K2、K3、K4。固定试验 · 9.6 kHz · 逐结限制 · 图 2A 候选键阻。顺序连奏，每键 50 ms。点击定位开关。颜色按本组最大值缩放，耗时橙色表示超过 25 ms。包含探针读取。</small>
+<p><select id=matrixMetric><option>主时钟上升沿</option><option>左路交流有效值 V</option><option>右路交流有效值 V</option><option>TRIG 上升沿</option><option>CLK3 上升沿</option><option>主板迭代次数</option><option>较慢块耗时 ms</option></select></p>
+<div id=matrixKeys style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px"></div><p id=matrixReadout></p></details>
+<div id=peers></div>
+</aside></div>
+<div class="row between"><small id=help></small><div class=row><button id=undoCuts>恢复连接</button><button id=saveCAD>导出模型 JSON</button><button id=saveSvg>导出 SVG</button></div></div>
+<details><summary>主旋律与弹拨支路断路实验 · <span id=cutState>全部接通</span></summary>
+<div class=row><button id=cutBJ6></button><button id=cutBJ3></button><button id=cutPLUCK></button><button id=cutMELODY></button></div>
+<p>MELODY 是 K4 滤波输出到 W1 滑臂的跨板线。断开后右功放仍接着 W1 的 10 kΩ 电阻，电源和反馈继续工作。该状态使用通用矩阵求解，实时演奏可能断流。</p>
+<p>图 B 假设接线，适用于实时演奏和按键录制重算。BJ6 送入第 1–3 档，BJ3 送入第 4–6 档，PLUCK 通往旋律板 R94。调高弹拨音量后比较左路输出。切换布局保留断路状态，切换断路会重启实时求解。其他断线仍会停止演奏。</p></details>
+<details><summary>模型依据和限制</summary><p>R 是节奏板，M 是旋律板，X 是外接件和键床。原理图根据网表分模块绘制，点击端子追踪同名网络。PCB 元件面和 3D 中 IC1 依据实物移至两推子之间，背面铜箔仍为纸图版。正面短跨线按照片拟合，落点未经测通。未印位号按功能分组编排。B 图为装配参考，灰色铜箔按扫描轮廓拟合，可能含断口、粘连和标字残片。蓝色虚线是同网连接提示，不是铜箔。板边、开关滑轨、封装和引脚顺序是估计值，不能据此制板。</p>
+<p>跨板线按图纸功能配对，颜色由落点位置推断。飞线页可改配色和模拟断开，未以实物测通。器件详情中显示模型采用的数值及脚序。C91 在两份图中标值不同。Q 为逻辑 C/B/E，D 为 A/K，W 为端点、滑片、端点。电源和输出仅为信号级近似，外接插孔及变压器只建模端子和外形。原始扫描件没有精确尺寸。</p></details>
+</section>
+<style>
+#bench button,#bench select{font-size:13px;padding:7px 12px}#bench select{max-width:240px}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) 256px;gap:12px;margin:12px 0}#viewport,aside{background:#182123;border:1px solid #364446;border-radius:12px;overflow:hidden;height:clamp(470px,67vh,900px)}
+#viewport{position:relative;background:radial-gradient(#324449,#10181b);touch-action:none}
+#surface,#surface>svg,#surface canvas{width:100%;height:100%;display:block;user-select:none}
+#surface [data-id],#surface [data-net]{cursor:pointer}
+#surface [data-id]:hover{filter:brightness(1.35)}
+#legend{position:absolute;left:10px;bottom:10px;background:#101719e8;color:#fbd495;border-radius:6px;padding:5px 10px;font:13px monospace;pointer-events:none}
+aside{overflow:auto;padding:13px;font-size:13px}aside h2{margin:0 0 8px}aside button{margin:2px}aside p{margin:8px 0}#peers{border-top:1px solid #445056;margin-top:12px;padding-top:12px}
+#bench .chip{display:inline-block;padding:3px 8px;border-radius:4px;background:#293937;color:#94e4cc}
+#bench .pin{display:flex;width:98%;justify-content:space-between}#bench input{max-width:100%}#help{max-width:60%}
+@media(max-width:850px){.desk{grid-template-columns:1fr}aside{height:auto;max-height:350px}#viewport{height:54vh}#help{max-width:100%}}
+</style>
+
+<article id=controls><div class=grid>
+<label>K4 音色<select id=tone></select></label><label>K3 节奏<select id=styleSel></select></label><label>K2 伴奏方式<select id=mode><option>自动打击乐</option><option selected>单指和弦</option></select></label>
+<label>主旋律<input id=main type=range value=65></label><label>伴奏<input id=acc type=range value=68></label><label>曼陀林<input id=mand type=range value=0></label><label>速度 <output style="display:inline" id=bpm></output><input id=tempo type=range min=50 max=200 value=105></label></div><div class=row style="margin-top:15px"><button id=play>▶ 启动伴奏</button><span id=beat></span><small>单指模式按住琴键可听节拍门控 · 主旋律与伴奏推子分别控制两条支路</small></div></article>
+<script src="three.js"></script>
+<script src="circuit.js"></script>
+<script src="copper.js"></script>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script src="model.js"></script>
+<script src="assembly3d.js"></script>
+<script src="symbols.js"></script>
+<script src="oscillator.js"></script>
+<script src="transient.js"></script>
+<script src="speaker.js"></script>
+<script src="analysis/trigger-data.js"></script><script src="realtime/trigger-review.js"></script>
+<script src="realtime/matrix-data.js"></script><script src="realtime/matrix-review.js"></script>
+<script src="realtime/clock-port-data.js"></script>
+<script src="bench.js"></script><script src="measure.js"></script>
+<script src="realtime/wasm.js"></script>
+<script src="realtime/compile.js"></script>
+<script src="realtime/render.js"></script>
+<script src="analysis/switch-data.js"></script>
+<script src="analysis/release-data.js"></script>
+<script src="realtime/panel.js"></script>
+<script src="analysis/live-cost.js"></script>
+<script src="realtime/live.js"></script>
+<script src="analysis/contact-data.js"></script>
+<script src="realtime/contact-review.js"></script>
+<script src="analysis/photo-response.js"></script>
+<script src="analysis/stereo-loss.js"></script>
+<script src="realtime/photo-review.js"></script>
+<script src="analysis/gate-data.js"></script>
+<script src="analysis/amp-colour-data.js"></script>
+<script src="analysis/clock-table.js"></script>
+<script src="realtime/gate-review.js"></script>
+<script src="analysis/causal-data.js"></script>
+<script src="realtime/causal.js"></script>
+<script src="analysis/paths-data.js"></script>
+<script src="realtime/paths-review.js"></script>
+<script src="analysis/rail-data.js"></script>
+<script src="realtime/rail-review.js"></script>
+<script src="analysis/rail-harmonics-data.js"></script>
+<script src="realtime/rail-harmonics.js"></script>
+<script src="analysis/t6-data.js"></script>
+<script src="realtime/t6.js"></script>
+<script src="analysis/drive-data.js"></script>
+<script src="realtime/drive-review.js"></script></html>

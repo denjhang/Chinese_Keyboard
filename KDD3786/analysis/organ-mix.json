@@ -1,0 +1,78 @@
+{
+  "mix_photo": {
+    "opt": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 70,
+      "W2": 70,
+      "W3": 75,
+      "W4": 100,
+      "W5": 85,
+      "rate": 48000,
+      "feedback2A": true,
+      "candidate2A": true
+    },
+    "peak": 9.999999149430575e-9,
+    "edges": 10330,
+    "scale": 5.523187798897471,
+    "C91_F": 5e-7
+  },
+  "mix_B": {
+    "opt": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 70,
+      "W2": 70,
+      "W3": 75,
+      "W4": 100,
+      "W5": 50,
+      "rate": 48000,
+      "feedback2A": true,
+      "candidate2A": true
+    },
+    "peak": 9.999996737466346e-9,
+    "edges": 10331,
+    "scale": 5.54008355594811,
+    "C91_F": 5e-7
+  },
+  "mix_off": {
+    "opt": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 70,
+      "W2": 70,
+      "W3": 75,
+      "W4": 0,
+      "W5": 50,
+      "rate": 48000,
+      "feedback2A": true,
+      "candidate2A": true
+    },
+    "peak": 9.99999985064856e-9,
+    "edges": 10334,
+    "scale": 4.253797718500653,
+    "C91_F": 5e-7
+  },
+  "mix_A": {
+    "opt": {
+      "tone": 0,
+      "mode": 1,
+      "style": 5,
+      "W1": 70,
+      "W2": 70,
+      "W3": 75,
+      "W4": 100,
+      "W5": 50,
+      "rate": 48000,
+      "feedback2A": true,
+      "candidate2A": true
+    },
+    "peak": 9.999999894347453e-9,
+    "edges": 10331,
+    "scale": 5.489730659534871,
+    "C91_F": 0.000001
+  }
+}

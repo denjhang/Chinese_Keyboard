@@ -1,0 +1,283 @@
+﻿Module,Ref,Kind,Value,Nets
+Power,BT1,B,9V,VCC / GND
+Power,R55,R,2k,VCC / Z8
+Power,D2,D,8V65,GND / Z8
+Power,Q16,Q,NPN,VCC / Z8 / VREG
+Power,C33,C,220u,VREG / GND
+Power,R2_17,R,2k,VCC / Z6
+Power,D2_3,D,6V6,GND / Z6
+Power,Q2_8,Q,NPN,VCC / Z6 / R_REG
+Power,C2_10,C,47u,R_REG / GND
+Power,C2_11,C,100u,VCC / GND
+Oscillator,R7,R,3.3k,VREG / C3
+Oscillator,R8,R,10k,TAP0 / W
+Oscillator,RW1,W,10k,W / W / B4
+Oscillator,RW2,W,10k,VREG / VREG / T
+Oscillator,R9,R,15k,T / B3
+Oscillator,R10,R,5.6k,VREG / C4
+Oscillator,C5,C,10n,C3 / B4
+Oscillator,C6,C,6.8n,C4 / B3
+Oscillator,Q3,Q,NPN,C3 / B3 / GND
+Oscillator,Q4,Q,NPN,C4 / B4 / GND
+Keyboard,SK32,S,SPST,VREG / TAP0
+Keyboard,R3_1,R,2k,TAP0 / TAP1
+Keyboard,SK31,S,SPST,VREG / TAP1
+Keyboard,R3_2,R,2k,TAP1 / TAP2
+Keyboard,SK30,S,SPST,VREG / TAP2
+Keyboard,R3_3,R,2k,TAP2 / TAP3
+Keyboard,SK29,S,SPST,VREG / TAP3
+Keyboard,R3_4,R,2.2k,TAP3 / TAP4
+Keyboard,SK28,S,SPST,VREG / TAP4
+Keyboard,R3_5,R,2.4k,TAP4 / TAP5
+Keyboard,SK27,S,SPST,VREG / TAP5
+Keyboard,R3_6,R,2.7k,TAP5 / TAP6
+Keyboard,SK26,S,SPST,VREG / TAP6
+Keyboard,R3_7,R,2.7k,TAP6 / TAP7
+Keyboard,SK25,S,SPST,VREG / TAP7
+Keyboard,R3_8,R,3k,TAP7 / TAP8
+Keyboard,SK24,S,SPST,VREG / TAP8
+Keyboard,R3_9,R,3k,TAP8 / TAP9
+Keyboard,SK23,S,SPST,VREG / TAP9
+Keyboard,R3_10,R,3.3k,TAP9 / TAP10
+Keyboard,SK22,S,SPST,VREG / TAP10
+Keyboard,R3_11,R,3.6k,TAP10 / TAP11
+Keyboard,SK21,S,SPST,VREG / TAP11
+Keyboard,R3_12,R,3.9k,TAP11 / TAP12
+Keyboard,SK20,S,SPST,VREG / TAP12
+Keyboard,R3_13,R,3.9k,TAP12 / TAP13
+Keyboard,SK19,S,SPST,VREG / TAP13
+Keyboard,R3_14,R,4.3k,TAP13 / TAP14
+Keyboard,SK18,S,SPST,VREG / TAP14
+Keyboard,R3_15,R,4.7k,TAP14 / TAP15
+Keyboard,SK17,S,SPST,VREG / TAP15
+Keyboard,R3_16,R,4.7k,TAP15 / TAP16
+Keyboard,SK16,S,SPST,VREG / TAP16
+Keyboard,R3_17,R,5.1k,TAP16 / TAP17
+Keyboard,SK15,S,SPST,VREG / TAP17
+Keyboard,R3_18,R,5.6k,TAP17 / TAP18
+Keyboard,SK14,S,SPST,VREG / TAP18
+Keyboard,R3_19,R,5.6k,TAP18 / TAP19
+Keyboard,SK13,S,SPST,VREG / TAP19
+Keyboard,R3_20,R,6.2k,TAP19 / TAP20
+Keyboard,SK12,S,SPST,VREG / TAP20
+Keyboard,R3_21,R,6.2k,TAP20 / TAP21
+Keyboard,SK11,S,SPST,VREG / TAP21
+Keyboard,R3_22,R,6.8k,TAP21 / TAP22
+Keyboard,SK10,S,SPST,VREG / TAP22
+Keyboard,R3_23,R,7.5k,TAP22 / TAP23
+Keyboard,SK9,S,SPST,VREG / TAP23
+Keyboard,R3_24,R,7.5k,TAP23 / TAP24
+Keyboard,SK8,S,SPST,VREG / TAP24
+Keyboard,R3_25,R,8.2k,TAP24 / TAP25
+Keyboard,SK7,S,SPST,VREG / TAP25
+Keyboard,R3_26,R,9.1k,TAP25 / TAP26
+Keyboard,SK6,S,SPST,VREG / TAP26
+Keyboard,R3_27,R,9.1k,TAP26 / TAP27
+Keyboard,SK5,S,SPST,VREG / TAP27
+Keyboard,R3_28,R,10k,TAP27 / TAP28
+Keyboard,SK4,S,SPST,VREG / TAP28
+Keyboard,R3_29,R,10k,TAP28 / TAP29
+Keyboard,SK3,S,SPST,VREG / TAP29
+Keyboard,R3_30,R,11k,TAP29 / TAP30
+Keyboard,SK2,S,SPST,VREG / TAP30
+Keyboard,R3_31,R,12k,TAP30 / TAP31
+Keyboard,SK1,S,SPST,VREG / TAP31
+Dividers,C7,C,1n,C4 / F0
+Dividers,R11,R,1k,VREG / F0
+Dividers,R12,R,3.9k,F0 / C5
+Dividers,R13,R,3.9k,F0 / C6
+Dividers,R14,R,51k,C5 / B6
+Dividers,R15,R,51k,B5 / C6
+Dividers,C8,C,1n,C5 / B6
+Dividers,C9,C,1n,B5 / C6
+Dividers,Q5,Q,NPN,C5 / B5 / GND
+Dividers,Q6,Q,NPN,C6 / B6 / GND
+Dividers,C10,C,1n,C6 / F1
+Dividers,R16,R,1k,VREG / F1
+Dividers,R17,R,3.9k,F1 / C7
+Dividers,R18,R,3.9k,F1 / C8
+Dividers,R19,R,51k,C7 / B8
+Dividers,R20,R,51k,B7 / C8
+Dividers,C11,C,1n,C7 / B8
+Dividers,C12,C,1n,B7 / C8
+Dividers,Q7,Q,NPN,C7 / B7 / GND
+Dividers,Q8,Q,NPN,C8 / B8 / GND
+Dividers,C13,C,1n,C8 / F2
+Dividers,R21,R,1k,VREG / F2
+Dividers,R22,R,3.9k,F2 / C9
+Dividers,R23,R,3.9k,F2 / C10
+Dividers,R24,R,51k,C9 / B10
+Dividers,R25,R,51k,B9 / C10
+Dividers,C14,C,1n,C9 / B10
+Dividers,C15,C,1n,B9 / C10
+Dividers,Q9,Q,NPN,C9 / B9 / GND
+Dividers,Q10,Q,NPN,C10 / B10 / GND
+Voices,C17,C,1u,C11 / MIX6
+Voices,R30,R,51k,MIX6 / C8
+Voices,C18,C,4.7n,MIX6 / J9
+Voices,R31,R,10k,J9 / Y9
+Voices,C19,C,4.7u,C6 / J10
+Voices,R32,R,6.8k,J10 / J10A
+Voices,R33,R,10k,J10 / GND
+Voices,C20,C,10n,J10A / GND
+Voices,R34,R,20k,J10A / Y10
+Voices,R35,R,39k,C5 / J11
+Voices,R36,R,20k,C7 / J11
+Voices,R37,R,9.1k,J11 / GND
+Voices,C21,C,1n,J11 / GND
+Voices,R38,R,4.7k,J11 / Y11
+Voices,R39,R,39k,C7 / J12
+Voices,R40,R,51k,C9 / J12
+Voices,R41,R,5.1k,J12 / GND
+Voices,C22,C,47n,J12 / GND
+Voices,R42,R,4.3k,J12 / Y12
+Voices,C23,C,4.7u,C8 / J13
+Voices,R43,R,10k,J13 / GND
+Voices,R44,R,20k,J13 / GND
+Voices,C24,C,22n,J13 / GND
+Voices,R45,R,12k,J13 / Y13
+Voices,SK_2,S,SPST,Y9 / TOP
+Voices,SK_3,S,SPST,Y10 / TOP
+Voices,SK_4,S,SPST,Y11 / TOP
+Voices,SK_5,S,SPST,Y12 / TOP
+Voices,SK_6,S,SPST,Y13 / TOP
+Audio,RW4,W,5k,TOP / VOL / GND
+Audio,R46,R,24k,VOL / INPUT
+Audio,C26,C,3.3u,INPUT / B12
+Audio,R47,R,20k,LEVEL / INPUT2
+Audio,Q12,Q,NPN,C12 / B12 / GND
+Audio,R48,R,180k,C12 / B12
+Audio,C28,C,100p,C12 / B12
+Audio,R49,R,6.8k,PRE / C12
+Audio,C29,C,3.3u,C12 / B13
+Audio,Q13,Q,NPN,DRIVE / B13 / GND
+Audio,R50,R,2k,VCC / PRE
+Audio,C30,C,100p,DRIVE / B13
+Audio,R51,R,6.2r,UP / ANODE
+Audio,D1,D,D,ANODE / DRIVE
+Audio,Q14,Q,NPN,VCC / UP / OUT
+Audio,Q15,P,PNP,GND / DRIVE / OUT
+Audio,C31,C,220u,OUT / SPEAKER
+Audio,Rload,Y,8r,SPEAKER / VCC
+Audio,R52,R,390r,UP / SPEAKER
+Audio,R53,R,300r,VCC / SNUB
+Audio,R54,R,15r,SNUB / SPEAKER
+Audio,C32,C,22n,SPEAKER / UP
+Audio,C25,C,100u,PRE / GND
+Audio,C27,C,33u,INPUT2 / B12
+Audio,RW3,W,100k,OUT / OUT / B13
+Rhythm Clock,R2_1,R,10k,VCC / R_C1
+Rhythm Clock,R2_2,R,27k,VCC / R_B2
+Rhythm Clock,R2_4W3,W,100k,VCC / VCC / R_W
+Rhythm Clock,R2_3,R,12k,R_W / R_B1
+Rhythm Clock,R2_4,R,2k,VCC / R_C2
+Rhythm Clock,C2_1,C,1u,R_C1 / R_B2
+Rhythm Clock,C2_2,C,15u,R_C2 / R_B1
+Rhythm Clock,Q2_1,Q,NPN,R_C1 / R_B1 / GND
+Rhythm Clock,Q2_2,Q,NPN,R_C2 / R_B2 / GND
+Rhythm Clock,C2_3,C,1n,R_C2 / R_F1
+Rhythm Clock,R2_5,R,3k,VCC / R_F1
+Rhythm Clock,R2_6,R,6.8k,R_F1 / R_C3
+Rhythm Clock,R2_7,R,6.8k,R_F1 / R_C4
+Rhythm Clock,R2_8,R,51k,R_C3 / R_B4
+Rhythm Clock,R2_9,R,51k,R_C4 / R_B3
+Rhythm Clock,C2_4,C,1n,R_C3 / R_B4
+Rhythm Clock,C2_5,C,1n,R_C4 / R_B3
+Rhythm Clock,Q2_3,Q,NPN,R_C3 / R_B3 / GND
+Rhythm Clock,Q2_4,Q,NPN,R_C4 / R_B4 / GND
+Rhythm Clock,C2_6,C,1n,R_C4 / R_F2
+Rhythm Clock,R2_10,R,3k,VCC / R_F2
+Rhythm Clock,R2_11,R,6.8k,R_F2 / R_C5
+Rhythm Clock,R2_12,R,6.8k,R_F2 / R_C6
+Rhythm Clock,R2_13,R,51k,R_C5 / R_B6
+Rhythm Clock,R2_14,R,51k,R_C6 / R_B5
+Rhythm Clock,C2_7,C,1n,R_C5 / R_B6
+Rhythm Clock,C2_8,C,1n,R_C6 / R_B5
+Rhythm Clock,Q2_5,Q,NPN,R_C5 / R_B5 / GND
+Rhythm Clock,Q2_6,Q,NPN,R_C6 / R_B6 / GND
+Beat Logic,S2_K89,S,SPST,R_C6 / R_J15
+Beat Logic,C2_9,C,1n,R_J15 / R_B7
+Beat Logic,R2_15,R,20k,R_B7 / GND
+Beat Logic,Q2_7,Q,NPN,R_C7 / R_B7 / GND
+Beat Logic,R2_16,R,20k,VCC / R_C7
+Beat Logic,D2_1,D,D,R_C3 / R_C7
+Beat Logic,D2_2,D,D,R_C5 / R_C7
+Beat Logic,D2_4,D,D,R_GATE / R_C3
+Beat Logic,D2_5,D,D,R_GATE / R_C5
+Beat Logic,D2_6,D,D,R_B9 / R_C2
+Beat Logic,D2_7,D,D,R_B12 / R_C2
+Beat Logic,R2_18,R,39k,VCC / R_GATE
+Beat Logic,R2_19,R,20k,R_GATE / R_B9
+Beat Logic,R2_20,R,20k,R_GATE / R_B11
+Beat Logic,R2_21,R,20k,R_B11 / GND
+Beat Logic,R2_22,R,24k,VCC / R_C9
+Beat Logic,Q2_9,Q,NPN,R_C9 / R_B9 / R_B10
+Beat Logic,Q2_10,Q,NPN,R_HEAVY / R_B10 / GND
+Beat Logic,R2_23,R,10k,VCC / R_HEAVY
+Beat Logic,R2_24,R,510r,R_LAMP / R_HEAVY
+Beat Logic,D2_led,D,LED,VCC / R_LAMP
+Beat Logic,Q2_11,Q,NPN,R_B12 / R_B11 / GND
+Beat Logic,R2_25,R,51k,VCC / R_B12
+Beat Logic,R2_26,R,24k,VCC / R_C12
+Beat Logic,Q2_12,Q,NPN,R_C12 / R_B12 / R_B13
+Beat Logic,R2_27,R,10k,VCC / R_WEAK
+Beat Logic,Q2_13,Q,NPN,R_WEAK / R_B13 / GND
+Percussion,R2_28,R,20r,R_J3 / R_G14
+Percussion,D2_8,D,D,R_E14 / R_G14
+Percussion,C2_12,C,22n,R_C14 / R_A
+Percussion,C2_13,C,22n,R_A / R_B
+Percussion,C2_14,C,22n,R_B / R_B14
+Percussion,R2_29,R,20k,R_A / R_E14
+Percussion,R2_30,R,20k,R_B / R_E14
+Percussion,Q2_14,Q,NPN,R_C14 / R_B14 / R_E14
+Percussion,R2_31,R,51k,R_C14 / R_MIX
+Percussion,R2_32,R,1M,R_B14 / R_C14
+Percussion,R2_33,R,20k,R_REG / R_C14
+Percussion,R2_34,R,24k,R_REG / R_E14
+Percussion,C2_16,C,3.3u,R_E14 / GND
+Percussion,R2_35,R,270r,R_J5 / R_G15
+Percussion,D2_9,D,D,R_E15 / R_G15
+Percussion,R2_36,R,150k,C10 / R_B15
+Percussion,R2_37,R,150k,R_MIX / R_C15
+Percussion,R2_38,R,1M,R_C15 / R_B15
+Percussion,R2_39,R,20k,R_REG / R_C15
+Percussion,R2_40,R,24k,R_REG / R_E15
+Percussion,C2_17,C,2.2u,R_E15 / GND
+Percussion,Q2_15,Q,NPN,R_C15 / R_B15 / R_E15
+Percussion,R2_41,R,620r,R_J8 / R_G16
+Percussion,D2_10,D,D,R_E16 / R_G16
+Percussion,R2_42,R,150k,C8 / R_B16
+Percussion,R2_43,R,300k,R_MIX / R_C16
+Percussion,R2_44,R,1M,R_C16 / R_B16
+Percussion,R2_45,R,20k,R_REG / R_C16
+Percussion,R2_46,R,51k,R_REG / R_E16
+Percussion,C2_18,C,2.2u,R_E16 / GND
+Percussion,Q2_16,Q,NPN,R_C16 / R_B16 / R_E16
+Percussion,C2_15,C,1u,R_MIX / R_J9
+Percussion,2W2,W,5k,R_J9 / LEVEL / GND
+Percussion,S2_K7j3,S,SPST,R_J3 / R_HEAVY
+Percussion,S2_K7j5,S,SPST,R_J5 / R_WEAK
+Percussion,S2_K7j8,S,SPST,R_J8 / VCC
+Vibrato,R1,R,5.6k,VREG / C1
+Vibrato,R2,R,56k,VREG / B2
+Vibrato,R3,R,56k,VREG / B1
+Vibrato,R4,R,5.6k,VREG / C2
+Vibrato,C1,C,1u,C1 / B2
+Vibrato,C2,C,1u,C2 / B1
+Vibrato,Q1,Q,NPN,C1 / B1 / GND
+Vibrato,Q2,Q,NPN,C2 / B2 / GND
+Vibrato,C3,C,4.7u,C2 / LFO
+Vibrato,R5,R,3.3k,LFO / MOD
+Vibrato,R6,R,15k,MOD / C3
+Vibrato,C4,C,1u,MOD / GND
+Vibrato,R26,R,10k,MOD / ENV
+Vibrato,C16,C,1u,ENV / GND
+Vibrato,R27,R,22k,ENV / B11
+Vibrato,R28,R,2k,VREG / C11
+Vibrato,Q11,Q,NPN,C11 / B11 / E11
+Vibrato,R29,R,510r,E11 / GND
+Bass,CBass,C,4.7u,C9 / Y7
+Bass,RBass,R,10k,Y7 / GND
+Bass,CShunt,C,22n,Y7 / GND
+Bass,R3_32,R,12k,Y7 / D3
+Bass,Scontact,S,SPST,D3 / TOP

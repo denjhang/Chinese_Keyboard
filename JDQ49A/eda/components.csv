@@ -1,0 +1,475 @@
+﻿Module,Ref,Kind,Value,Nets
+Power,BT1,B,12V,VCC / GND
+Power,PS1,X,5V REF,VCC / GND / VREG
+Keys 1,G1_RK1,R,20k,G1_B2 / G1_T1
+Keys 1,G1_W1,W,5k,G1_T1 / G1_T1 / G1_T2
+Keys 1,S49,S,NO,VREG / G1_T2
+Keys 1,G1_RK3,R,3.6k,G1_T2 / G1_T3
+Keys 1,G1_RK4,R,18k,G1_T3 / G1_T4
+Keys 1,S41,S,NO,VREG / G1_T4
+Keys 1,G1_RK5,R,3.6k,G1_T4 / G1_T5
+Keys 1,S40,S,NO,VREG / G1_T5
+Keys 1,G1_RK6,R,3.6k,G1_T5 / G1_T6
+Keys 1,S39,S,NO,VREG / G1_T6
+Keys 1,G1_RK7,R,6.8k,G1_T6 / G1_T7
+Keys 1,G1_RK8,R,20k,G1_T7 / G1_T8
+Keys 1,S33,S,NO,VREG / G1_T8
+Keys 1,G1_RK9,R,5.6k,G1_T8 / G1_T9
+Keys 1,S32,S,NO,VREG / G1_T9
+Keys 1,G1_RK10,R,5.6k,G1_T9 / G1_T10
+Keys 1,S31,S,NO,VREG / G1_T10
+Keys 1,G1_RK11,R,6.2k,G1_T10 / G1_T11
+Keys 1,S30,S,NO,VREG / G1_T11
+Keys 1,G1_RK12,R,6.2k,G1_T11 / G1_T12
+Keys 1,G1_RK13,R,39k,G1_T12 / G1_T13
+Keys 1,S24,S,NO,VREG / G1_T13
+Keys 1,G1_RK14,R,9.1k,G1_T13 / G1_T14
+Keys 1,S23,S,NO,VREG / G1_T14
+Keys 1,G1_RK15,R,10k,G1_T14 / G1_T15
+Keys 1,S22,S,NO,VREG / G1_T15
+Osc 1,G1_R1,R,3.3k,VREG / G1_C1
+Osc 1,G1_R2,R,15k,VREG / G1_B1
+Osc 1,G1_R4,R,5.6k,VREG / G1_C2
+Osc 1,G1_C1,C,10n,G1_C1 / G1_B2
+Osc 1,G1_C2,C,6.8n,G1_B1 / G1_C2
+Osc 1,G1_Q1,Q,NPN,G1_C1 / G1_B1 / GND
+Osc 1,G1_Q2,Q,NPN,G1_C2 / G1_B2 / GND
+Div 1,G1_Cin3,C,1n,G1_C2 / G1_FEED3
+Div 1,G1_Rf3,R,1k,VREG / G1_FEED3
+Div 1,G1_Ra3,R,3.9k,G1_FEED3 / G1_C3
+Div 1,G1_Rb3,R,3.9k,G1_FEED3 / G1_C4
+Div 1,G1_Rx3,R,51k,G1_C3 / G1_B4
+Div 1,G1_Ry3,R,51k,G1_B3 / G1_C4
+Div 1,G1_Cx3,C,1n,G1_C3 / G1_B4
+Div 1,G1_Cy3,C,1n,G1_B3 / G1_C4
+Div 1,G1_Q3,Q,NPN,G1_C3 / G1_B3 / GND
+Div 1,G1_Q4,Q,NPN,G1_C4 / G1_B4 / GND
+Div 1,G1_Cin5,C,1n,G1_C4 / G1_FEED5
+Div 1,G1_Rf5,R,1k,VREG / G1_FEED5
+Div 1,G1_Ra5,R,3.9k,G1_FEED5 / G1_C5
+Div 1,G1_Rb5,R,3.9k,G1_FEED5 / G1_C6
+Div 1,G1_Rx5,R,51k,G1_C5 / G1_B6
+Div 1,G1_Ry5,R,51k,G1_B5 / G1_C6
+Div 1,G1_Cx5,C,1n,G1_C5 / G1_B6
+Div 1,G1_Cy5,C,1n,G1_B5 / G1_C6
+Div 1,G1_Q5,Q,NPN,G1_C5 / G1_B5 / GND
+Div 1,G1_Q6,Q,NPN,G1_C6 / G1_B6 / GND
+Div 1,G1_Cin7,C,1n,G1_C6 / G1_FEED7
+Div 1,G1_Rf7,R,1k,VREG / G1_FEED7
+Div 1,G1_Ra7,R,3.9k,G1_FEED7 / G1_C7
+Div 1,G1_Rb7,R,3.9k,G1_FEED7 / G1_C8
+Div 1,G1_Rx7,R,51k,G1_C7 / G1_B8
+Div 1,G1_Ry7,R,51k,G1_B7 / G1_C8
+Div 1,G1_Cx7,C,1n,G1_C7 / G1_B8
+Div 1,G1_Cy7,C,1n,G1_B7 / G1_C8
+Div 1,G1_Q7,Q,NPN,G1_C7 / G1_B7 / GND
+Div 1,G1_Q8,Q,NPN,G1_C8 / G1_B8 / GND
+Tone 1,G1_R13,R,20k,VREG / G1_GATE
+Tone 1,G1_D48,D,Ge,G1_GATE / G1_C4
+Tone 1,G1_D49,D,Ge,G1_GATE / G1_C5
+Tone 1,G1_R14,R,75k,G1_GATE / G1_SOFT
+Tone 1,G1_C9,C,4.7n,G1_SOFT / GND
+Tone 1,G1_R15,R,51k,G1_SOFT / G1_MIX
+Tone 1,G1_R7,R,100k,G1_C3 / G1_MIX
+Tone 1,G1_R28,R,100k,G1_MIX / GND
+Tone 1,G1_R25,R,20k,VREG / G1_GATE2
+Tone 1,G1_D50,D,Ge,G1_GATE2 / G1_C6
+Tone 1,G1_D51,D,Ge,G1_GATE2 / G1_C7
+Tone 1,G1_R26,R,75k,G1_GATE2 / G1_LOW
+Tone 1,G1_C13,C,10n,G1_LOW / GND
+Tone 1,G1_R27,R,51k,G1_LOW / G1_MIX
+Tone 1,G1_Rmix1,R,47k,G1_C6 / G1_BLEND
+Tone 1,G1_Rmix2,R,100k,G1_C3 / G1_BLEND
+Tone 1,G1_Rmix3,R,150k,G1_MIX / G1_BLEND
+Tone 1,G1_Rt1,R,100k,G1_C6 / G1_FLUTE
+Tone 1,G1_Rt2,R,33k,G1_SOFT / G1_FLUTE
+Tone 1,G1_Ct,C,2.2n,G1_FLUTE / GND
+Voice Mix,G1_MX1,R,100k,G1_C6 / BUS1
+Voice Mix,G1_MX2,R,100k,G1_GATE / BUS2
+Voice Mix,G1_MX3,R,100k,G1_BLEND / BUS3
+Voice Mix,G1_MX4,R,100k,G1_FLUTE / BUS4
+Voice Mix,G2_MX1,R,100k,G2_C6 / BUS1
+Voice Mix,G2_MX2,R,100k,G2_GATE / BUS2
+Voice Mix,G2_MX3,R,100k,G2_BLEND / BUS3
+Voice Mix,G2_MX4,R,100k,G2_FLUTE / BUS4
+Voice Mix,G3_MX1,R,100k,G3_C6 / BUS1
+Voice Mix,G3_MX2,R,100k,G3_GATE / BUS2
+Voice Mix,G3_MX3,R,100k,G3_BLEND / BUS3
+Voice Mix,G3_MX4,R,100k,G3_FLUTE / BUS4
+Voice Mix,G4_MX1,R,100k,G4_C6 / BUS1
+Voice Mix,G4_MX2,R,100k,G4_GATE / BUS2
+Voice Mix,G4_MX3,R,100k,G4_BLEND / BUS3
+Voice Mix,G4_MX4,R,100k,G4_FLUTE / BUS4
+Keys 2,G2_RK1,R,22k,G2_B2 / G2_T1
+Keys 2,G2_W1,W,5k,G2_T1 / G2_T1 / G2_T2
+Keys 2,S48,S,NO,VREG / G2_T2
+Keys 2,G2_RK3,R,2.4k,G2_T2 / G2_T3
+Keys 2,S47,S,NO,VREG / G2_T3
+Keys 2,G2_RK4,R,2.4k,G2_T3 / G2_T4
+Keys 2,S46,S,NO,VREG / G2_T4
+Keys 2,G2_RK5,R,5.6k,G2_T4 / G2_T5
+Keys 2,G2_RK6,R,20k,G2_T5 / G2_T6
+Keys 2,S38,S,NO,VREG / G2_T6
+Keys 2,G2_RK7,R,3.9k,G2_T6 / G2_T7
+Keys 2,S37,S,NO,VREG / G2_T7
+Keys 2,G2_RK8,R,3.9k,G2_T7 / G2_T8
+Keys 2,G2_RK9,R,39k,G2_T8 / G2_T9
+Keys 2,S29,S,NO,VREG / G2_T9
+Keys 2,G2_RK10,R,6.8k,G2_T9 / G2_T10
+Keys 2,S28,S,NO,VREG / G2_T10
+Keys 2,G2_RK11,R,7.5k,G2_T10 / G2_T11
+Keys 2,S27,S,NO,VREG / G2_T11
+Keys 2,G2_RK12,R,6.8k,G2_T11 / G2_T12
+Keys 2,G2_RK13,R,47k,G2_T12 / G2_T13
+Keys 2,S21,S,NO,VREG / G2_T13
+Osc 2,G2_R1,R,3.3k,VREG / G2_C1
+Osc 2,G2_R2,R,15k,VREG / G2_B1
+Osc 2,G2_R4,R,5.6k,VREG / G2_C2
+Osc 2,G2_C1,C,10n,G2_C1 / G2_B2
+Osc 2,G2_C2,C,6.8n,G2_B1 / G2_C2
+Osc 2,G2_Q1,Q,NPN,G2_C1 / G2_B1 / GND
+Osc 2,G2_Q2,Q,NPN,G2_C2 / G2_B2 / GND
+Div 2,G2_Cin3,C,1n,G2_C2 / G2_FEED3
+Div 2,G2_Rf3,R,1k,VREG / G2_FEED3
+Div 2,G2_Ra3,R,3.9k,G2_FEED3 / G2_C3
+Div 2,G2_Rb3,R,3.9k,G2_FEED3 / G2_C4
+Div 2,G2_Rx3,R,51k,G2_C3 / G2_B4
+Div 2,G2_Ry3,R,51k,G2_B3 / G2_C4
+Div 2,G2_Cx3,C,1n,G2_C3 / G2_B4
+Div 2,G2_Cy3,C,1n,G2_B3 / G2_C4
+Div 2,G2_Q3,Q,NPN,G2_C3 / G2_B3 / GND
+Div 2,G2_Q4,Q,NPN,G2_C4 / G2_B4 / GND
+Div 2,G2_Cin5,C,1n,G2_C4 / G2_FEED5
+Div 2,G2_Rf5,R,1k,VREG / G2_FEED5
+Div 2,G2_Ra5,R,3.9k,G2_FEED5 / G2_C5
+Div 2,G2_Rb5,R,3.9k,G2_FEED5 / G2_C6
+Div 2,G2_Rx5,R,51k,G2_C5 / G2_B6
+Div 2,G2_Ry5,R,51k,G2_B5 / G2_C6
+Div 2,G2_Cx5,C,1n,G2_C5 / G2_B6
+Div 2,G2_Cy5,C,1n,G2_B5 / G2_C6
+Div 2,G2_Q5,Q,NPN,G2_C5 / G2_B5 / GND
+Div 2,G2_Q6,Q,NPN,G2_C6 / G2_B6 / GND
+Div 2,G2_Cin7,C,1n,G2_C6 / G2_FEED7
+Div 2,G2_Rf7,R,1k,VREG / G2_FEED7
+Div 2,G2_Ra7,R,3.9k,G2_FEED7 / G2_C7
+Div 2,G2_Rb7,R,3.9k,G2_FEED7 / G2_C8
+Div 2,G2_Rx7,R,51k,G2_C7 / G2_B8
+Div 2,G2_Ry7,R,51k,G2_B7 / G2_C8
+Div 2,G2_Cx7,C,1n,G2_C7 / G2_B8
+Div 2,G2_Cy7,C,1n,G2_B7 / G2_C8
+Div 2,G2_Q7,Q,NPN,G2_C7 / G2_B7 / GND
+Div 2,G2_Q8,Q,NPN,G2_C8 / G2_B8 / GND
+Tone 2,G2_R13,R,20k,VREG / G2_GATE
+Tone 2,G2_D48,D,Ge,G2_GATE / G2_C4
+Tone 2,G2_D49,D,Ge,G2_GATE / G2_C5
+Tone 2,G2_R14,R,75k,G2_GATE / G2_SOFT
+Tone 2,G2_C9,C,4.7n,G2_SOFT / GND
+Tone 2,G2_R15,R,51k,G2_SOFT / G2_MIX
+Tone 2,G2_R7,R,100k,G2_C3 / G2_MIX
+Tone 2,G2_R28,R,100k,G2_MIX / GND
+Tone 2,G2_R25,R,20k,VREG / G2_GATE2
+Tone 2,G2_D50,D,Ge,G2_GATE2 / G2_C6
+Tone 2,G2_D51,D,Ge,G2_GATE2 / G2_C7
+Tone 2,G2_R26,R,75k,G2_GATE2 / G2_LOW
+Tone 2,G2_C13,C,10n,G2_LOW / GND
+Tone 2,G2_R27,R,51k,G2_LOW / G2_MIX
+Tone 2,G2_Rmix1,R,47k,G2_C6 / G2_BLEND
+Tone 2,G2_Rmix2,R,100k,G2_C3 / G2_BLEND
+Tone 2,G2_Rmix3,R,150k,G2_MIX / G2_BLEND
+Tone 2,G2_Rt1,R,100k,G2_C6 / G2_FLUTE
+Tone 2,G2_Rt2,R,33k,G2_SOFT / G2_FLUTE
+Tone 2,G2_Ct,C,2.2n,G2_FLUTE / GND
+Keys 3,G3_RK1,R,30k,G3_B2 / G3_T1
+Keys 3,G3_W1,W,5k,G3_T1 / G3_T1 / G3_T2
+Keys 3,S45,S,NO,VREG / G3_T2
+Keys 3,G3_RK3,R,2.7k,G3_T2 / G3_T3
+Keys 3,S44,S,NO,VREG / G3_T3
+Keys 3,G3_RK4,R,3k,G3_T3 / G3_T4
+Keys 3,S43,S,NO,VREG / G3_T4
+Keys 3,G3_RK5,R,3k,G3_T4 / G3_T5
+Keys 3,S42,S,NO,VREG / G3_T5
+Keys 3,G3_RK6,R,4.7k,G3_T5 / G3_T6
+Keys 3,G3_RK7,R,18k,G3_T6 / G3_T7
+Keys 3,S36,S,NO,VREG / G3_T7
+Keys 3,G3_RK8,R,4.7k,G3_T7 / G3_T8
+Keys 3,S35,S,NO,VREG / G3_T8
+Keys 3,G3_RK9,R,4.7k,G3_T8 / G3_T9
+Keys 3,S34,S,NO,VREG / G3_T9
+Keys 3,G3_RK10,R,3.9k,G3_T9 / G3_T10
+Keys 3,G3_RK11,R,47k,G3_T10 / G3_T11
+Keys 3,S26,S,NO,VREG / G3_T11
+Keys 3,G3_RK12,R,8.2k,G3_T11 / G3_T12
+Keys 3,S25,S,NO,VREG / G3_T12
+Keys 3,G3_RK13,R,10k,G3_T12 / G3_T13
+Keys 3,G3_RK14,R,39k,G3_T13 / G3_T14
+Keys 3,S20,S,NO,VREG / G3_T14
+Osc 3,G3_R1,R,3.3k,VREG / G3_C1
+Osc 3,G3_R2,R,15k,VREG / G3_B1
+Osc 3,G3_R4,R,5.6k,VREG / G3_C2
+Osc 3,G3_C1,C,10n,G3_C1 / G3_B2
+Osc 3,G3_C2,C,6.8n,G3_B1 / G3_C2
+Osc 3,G3_Q1,Q,NPN,G3_C1 / G3_B1 / GND
+Osc 3,G3_Q2,Q,NPN,G3_C2 / G3_B2 / GND
+Div 3,G3_Cin3,C,1n,G3_C2 / G3_FEED3
+Div 3,G3_Rf3,R,1k,VREG / G3_FEED3
+Div 3,G3_Ra3,R,3.9k,G3_FEED3 / G3_C3
+Div 3,G3_Rb3,R,3.9k,G3_FEED3 / G3_C4
+Div 3,G3_Rx3,R,51k,G3_C3 / G3_B4
+Div 3,G3_Ry3,R,51k,G3_B3 / G3_C4
+Div 3,G3_Cx3,C,1n,G3_C3 / G3_B4
+Div 3,G3_Cy3,C,1n,G3_B3 / G3_C4
+Div 3,G3_Q3,Q,NPN,G3_C3 / G3_B3 / GND
+Div 3,G3_Q4,Q,NPN,G3_C4 / G3_B4 / GND
+Div 3,G3_Cin5,C,1n,G3_C4 / G3_FEED5
+Div 3,G3_Rf5,R,1k,VREG / G3_FEED5
+Div 3,G3_Ra5,R,3.9k,G3_FEED5 / G3_C5
+Div 3,G3_Rb5,R,3.9k,G3_FEED5 / G3_C6
+Div 3,G3_Rx5,R,51k,G3_C5 / G3_B6
+Div 3,G3_Ry5,R,51k,G3_B5 / G3_C6
+Div 3,G3_Cx5,C,1n,G3_C5 / G3_B6
+Div 3,G3_Cy5,C,1n,G3_B5 / G3_C6
+Div 3,G3_Q5,Q,NPN,G3_C5 / G3_B5 / GND
+Div 3,G3_Q6,Q,NPN,G3_C6 / G3_B6 / GND
+Div 3,G3_Cin7,C,1n,G3_C6 / G3_FEED7
+Div 3,G3_Rf7,R,1k,VREG / G3_FEED7
+Div 3,G3_Ra7,R,3.9k,G3_FEED7 / G3_C7
+Div 3,G3_Rb7,R,3.9k,G3_FEED7 / G3_C8
+Div 3,G3_Rx7,R,51k,G3_C7 / G3_B8
+Div 3,G3_Ry7,R,51k,G3_B7 / G3_C8
+Div 3,G3_Cx7,C,1n,G3_C7 / G3_B8
+Div 3,G3_Cy7,C,1n,G3_B7 / G3_C8
+Div 3,G3_Q7,Q,NPN,G3_C7 / G3_B7 / GND
+Div 3,G3_Q8,Q,NPN,G3_C8 / G3_B8 / GND
+Tone 3,G3_R13,R,20k,VREG / G3_GATE
+Tone 3,G3_D48,D,Ge,G3_GATE / G3_C4
+Tone 3,G3_D49,D,Ge,G3_GATE / G3_C5
+Tone 3,G3_R14,R,75k,G3_GATE / G3_SOFT
+Tone 3,G3_C9,C,4.7n,G3_SOFT / GND
+Tone 3,G3_R15,R,51k,G3_SOFT / G3_MIX
+Tone 3,G3_R7,R,100k,G3_C3 / G3_MIX
+Tone 3,G3_R28,R,100k,G3_MIX / GND
+Tone 3,G3_R25,R,20k,VREG / G3_GATE2
+Tone 3,G3_D50,D,Ge,G3_GATE2 / G3_C6
+Tone 3,G3_D51,D,Ge,G3_GATE2 / G3_C7
+Tone 3,G3_R26,R,75k,G3_GATE2 / G3_LOW
+Tone 3,G3_C13,C,10n,G3_LOW / GND
+Tone 3,G3_R27,R,51k,G3_LOW / G3_MIX
+Tone 3,G3_Rmix1,R,47k,G3_C6 / G3_BLEND
+Tone 3,G3_Rmix2,R,100k,G3_C3 / G3_BLEND
+Tone 3,G3_Rmix3,R,150k,G3_MIX / G3_BLEND
+Tone 3,G3_Rt1,R,100k,G3_C6 / G3_FLUTE
+Tone 3,G3_Rt2,R,33k,G3_SOFT / G3_FLUTE
+Tone 3,G3_Ct,C,2.2n,G3_FLUTE / GND
+Keys 4,G4_RK1,R,39k,G4_B2 / G4_T1
+Keys 4,G4_W1,W,5k,G4_T1 / G4_T1 / G4_T2
+Keys 4,S19,S,NO,VREG / G4_T2
+Keys 4,G4_RK3,R,3.6k,G4_T2 / G4_T3
+Keys 4,S18,S,NO,VREG / G4_T3
+Keys 4,G4_RK4,R,3.6k,G4_T3 / G4_T4
+Keys 4,S17,S,NO,VREG / G4_T4
+Keys 4,G4_RK5,R,3.9k,G4_T4 / G4_T5
+Keys 4,S16,S,NO,VREG / G4_T5
+Keys 4,G4_RK6,R,4.3k,G4_T5 / G4_T6
+Keys 4,S15,S,NO,VREG / G4_T6
+Keys 4,G4_RK7,R,4.3k,G4_T6 / G4_T7
+Keys 4,S14,S,NO,VREG / G4_T7
+Keys 4,G4_RK8,R,4.7k,G4_T7 / G4_T8
+Keys 4,S13,S,NO,VREG / G4_T8
+Keys 4,G4_RK9,R,5.1k,G4_T8 / G4_T9
+Keys 4,S12,S,NO,VREG / G4_T9
+Keys 4,G4_RK10,R,5.1k,G4_T9 / G4_T10
+Keys 4,S11,S,NO,VREG / G4_T10
+Keys 4,G4_RK11,R,5.6k,G4_T10 / G4_T11
+Keys 4,S10,S,NO,VREG / G4_T11
+Keys 4,G4_RK12,R,5.6k,G4_T11 / G4_T12
+Keys 4,S9,S,NO,VREG / G4_T12
+Keys 4,G4_RK13,R,6.2k,G4_T12 / G4_T13
+Keys 4,S8,S,NO,VREG / G4_T13
+Keys 4,G4_RK14,R,6.8k,G4_T13 / G4_T14
+Keys 4,S7,S,NO,VREG / G4_T14
+Keys 4,G4_RK15,R,6.8k,G4_T14 / G4_T15
+Keys 4,S6,S,NO,VREG / G4_T15
+Keys 4,G4_RK16,R,7.5k,G4_T15 / G4_T16
+Keys 4,S5,S,NO,VREG / G4_T16
+Keys 4,G4_RK17,R,7.5k,G4_T16 / G4_T17
+Keys 4,S4,S,NO,VREG / G4_T17
+Keys 4,G4_RK18,R,8.2k,G4_T17 / G4_T18
+Keys 4,S3,S,NO,VREG / G4_T18
+Keys 4,G4_RK19,R,9.1k,G4_T18 / G4_T19
+Keys 4,S2,S,NO,VREG / G4_T19
+Keys 4,G4_RK20,R,9.1k,G4_T19 / G4_T20
+Keys 4,S1,S,NO,VREG / G4_T20
+Osc 4,G4_R1,R,5.1k,VREG / G4_C1
+Osc 4,G4_R2,R,15k,VREG / G4_B1
+Osc 4,G4_R4,R,5.6k,VREG / G4_C2
+Osc 4,G4_C1,C,33n,G4_C1 / G4_B2
+Osc 4,G4_C2,C,33n,G4_B1 / G4_C2
+Osc 4,G4_Q1,Q,NPN,G4_C1 / G4_B1 / GND
+Osc 4,G4_Q2,Q,NPN,G4_C2 / G4_B2 / GND
+Div 4,G4_Cin3,C,1n,G4_C2 / G4_FEED3
+Div 4,G4_Rf3,R,1k,VREG / G4_FEED3
+Div 4,G4_Ra3,R,3.9k,G4_FEED3 / G4_C3
+Div 4,G4_Rb3,R,3.9k,G4_FEED3 / G4_C4
+Div 4,G4_Rx3,R,51k,G4_C3 / G4_B4
+Div 4,G4_Ry3,R,51k,G4_B3 / G4_C4
+Div 4,G4_Cx3,C,1n,G4_C3 / G4_B4
+Div 4,G4_Cy3,C,1n,G4_B3 / G4_C4
+Div 4,G4_Q3,Q,NPN,G4_C3 / G4_B3 / GND
+Div 4,G4_Q4,Q,NPN,G4_C4 / G4_B4 / GND
+Div 4,G4_Cin5,C,1n,G4_C4 / G4_FEED5
+Div 4,G4_Rf5,R,1k,VREG / G4_FEED5
+Div 4,G4_Ra5,R,3.9k,G4_FEED5 / G4_C5
+Div 4,G4_Rb5,R,3.9k,G4_FEED5 / G4_C6
+Div 4,G4_Rx5,R,51k,G4_C5 / G4_B6
+Div 4,G4_Ry5,R,51k,G4_B5 / G4_C6
+Div 4,G4_Cx5,C,1n,G4_C5 / G4_B6
+Div 4,G4_Cy5,C,1n,G4_B5 / G4_C6
+Div 4,G4_Q5,Q,NPN,G4_C5 / G4_B5 / GND
+Div 4,G4_Q6,Q,NPN,G4_C6 / G4_B6 / GND
+Tone 4,G4_R13,R,20k,VREG / G4_GATE
+Tone 4,G4_D48,D,Ge,G4_GATE / G4_C4
+Tone 4,G4_D49,D,Ge,G4_GATE / G4_C5
+Tone 4,G4_R14,R,75k,G4_GATE / G4_SOFT
+Tone 4,G4_C9,C,4.7n,G4_SOFT / GND
+Tone 4,G4_R15,R,51k,G4_SOFT / G4_MIX
+Tone 4,G4_R7,R,100k,G4_C3 / G4_MIX
+Tone 4,G4_R28,R,100k,G4_MIX / GND
+Tone 4,G4_Rmix1,R,47k,G4_C6 / G4_BLEND
+Tone 4,G4_Rmix2,R,100k,G4_C3 / G4_BLEND
+Tone 4,G4_Rmix3,R,150k,G4_MIX / G4_BLEND
+Tone 4,G4_Rt1,R,100k,G4_C6 / G4_FLUTE
+Tone 4,G4_Rt2,R,33k,G4_SOFT / G4_FLUTE
+Tone 4,G4_Ct,C,2.2n,G4_FLUTE / GND
+Select,K1,S,VOICE 1,BUS1 / VOL_IN
+Select,K2,S,VOICE 2,BUS2 / VOL_IN
+Select,K3,S,VOICE 3,BUS3 / VOL_IN
+Select,K4,S,VOICE 4,BUS4 / VOL_IN
+Select,W1,W,10k,VOL_IN / W0 / GND
+Select,RM1,R,100k,D_KICK / VOL_IN
+Select,RM2,R,100k,D_HIGH / VOL_IN
+Audio,CinA0,C,4.7u,W0 / BASE0
+Audio,R146_0,R,62k,VCC / BASE0
+Audio,R144_0,R,100k,BASE0 / GND
+Audio,Q44_0,Q,NPN,VCC / BASE0 / EM0
+Audio,R145_0,R,2.4k,EM0 / GND
+Audio,C68_0,C,22u,EM0 / AC0
+Audio,Rin0,R,22k,AC0 / D0
+Audio,Rfb0,R,39k,OUT0 / D0
+Audio,R147_0,R,10k,D0 / GND
+Audio,Q46_0,Q,NPN,DRIVE0 / D0 / GND
+Audio,R148_0,R,620r,VCC / DRIVE0
+Audio,C74_0,C,510p,D0 / DRIVE0
+Audio,Q45_0,Q,NPN,VCC / DRIVE0 / OUT0
+Audio,Q47_0,P,PNP,GND / DRIVE0 / OUT0
+Audio,C72_0,C,2200u,OUT0 / Y0
+Audio,Rload0,Y,8r,Y0 / GND
+Vibrato,L_R133,R,5.6k,VREG / L_C1
+Vibrato,L_R134,R,62k,VREG / L_TRIM
+Vibrato,L_RW11,W,50k,L_TRIM / L_TRIM / L_B2
+Vibrato,L_R135,R,62k,VREG / L_B1
+Vibrato,L_R136,R,5.6k,VREG / L_C2
+Vibrato,L_C61,C,1u,L_C1 / L_B2
+Vibrato,L_C62,C,1u,L_C2 / L_B1
+Vibrato,L_Q39,Q,NPN,L_C1 / L_B1 / GND
+Vibrato,L_Q40,Q,NPN,L_C2 / L_B2 / GND
+Vibrato,L_C63,C,47u,L_C2 / L_MOD
+Vibrato,L_R137,R,3.3k,L_MOD / L_OUT
+Vibrato,L_C64,C,1u,L_OUT / GND
+Vibrato,L_R5,R,75k,L_OUT / L_C1
+Clock,T_R1,R,5.1k,VREG / T_C1
+Clock,T_R2,R,15k,VREG / T_B2
+Clock,T_RW3,W,50k,VREG / VREG / T_B1
+Clock,T_R4,R,1.5k,VREG / T_C2
+Clock,T_C1,C,2.2u,T_C1 / T_B2
+Clock,T_C2,C,10u,T_C2 / T_B1
+Clock,T_Q1,Q,NPN,T_C1 / T_B1 / GND
+Clock,T_Q2,Q,NPN,T_C2 / T_B2 / GND
+Clock,T_Cin3,C,4.7n,T_C2 / T_FEED3
+Clock,T_Rf3,R,1k,VREG / T_FEED3
+Clock,T_Ra3,R,3.9k,T_FEED3 / T_C3
+Clock,T_Rb3,R,3.9k,T_FEED3 / T_C4
+Clock,T_Rx3,R,22k,T_C3 / T_B4
+Clock,T_Ry3,R,22k,T_C4 / T_B3
+Clock,T_Cx3,C,1n,T_C3 / T_B4
+Clock,T_Cy3,C,1n,T_C4 / T_B3
+Clock,T_Q3,Q,NPN,T_C3 / T_B3 / GND
+Clock,T_Q4,Q,NPN,T_C4 / T_B4 / GND
+Clock,T_Cin5,C,1n,T_C4 / T_FEED5
+Clock,T_Rf5,R,1k,VREG / T_FEED5
+Clock,T_Ra5,R,3.9k,T_FEED5 / T_C5
+Clock,T_Rb5,R,3.9k,T_FEED5 / T_C6
+Clock,T_Rx5,R,22k,T_C5 / T_B6
+Clock,T_Ry5,R,22k,T_C6 / T_B5
+Clock,T_Cx5,C,1n,T_C5 / T_B6
+Clock,T_Cy5,C,1n,T_C6 / T_B5
+Clock,T_Q5,Q,NPN,T_C5 / T_B5 / GND
+Clock,T_Q6,Q,NPN,T_C6 / T_B6 / GND
+Decode,T_Rpull0,R,10k,VREG / T_M0
+Decode,T_Cdiff0,C,1u,T_M0 / T_P0
+Decode,T_Rdec0,R,15k,T_P0 / GND
+Decode,T_Dout0,D,GE,T_P0 / T_T15
+Decode,T_Rterm0,R,22k,T_T15 / GND
+Decode,T_D0_4,D,GE,T_M0 / T_C4
+Decode,T_D0_5,D,GE,T_M0 / T_C5
+Decode,T_Rpull1,R,10k,VREG / T_M1
+Decode,T_Cdiff1,C,1u,T_M1 / T_P1
+Decode,T_Rdec1,R,15k,T_P1 / GND
+Decode,T_Dout1,D,GE,T_P1 / T_T13
+Decode,T_Rterm1,R,22k,T_T13 / GND
+Decode,T_D1_4,D,GE,T_M1 / T_C4
+Decode,T_D1_6,D,GE,T_M1 / T_C6
+Decode,T_Rpull2,R,10k,VREG / T_M2
+Decode,T_Cdiff2,C,1u,T_M2 / T_P2
+Decode,T_Rdec2,R,15k,T_P2 / GND
+Decode,T_Dout2,D,GE,T_P2 / T_T11
+Decode,T_Rterm2,R,22k,T_T11 / GND
+Decode,T_D2_3,D,GE,T_M2 / T_C3
+Decode,T_Rpull3,R,10k,VREG / T_M3
+Decode,T_Cdiff3,C,1u,T_M3 / T_P3
+Decode,T_Rdec3,R,15k,T_P3 / GND
+Decode,T_Dout3,D,GE,T_P3 / T_T14
+Decode,T_Rterm3,R,22k,T_T14 / GND
+Decode,T_D3_3,D,GE,T_M3 / T_C3
+Decode,T_D3_6,D,GE,T_M3 / T_C6
+Decode,K6,S,SPST,T_T14 / T_T15
+Percussion,K5,S,RUN,T_T15 / D_TRIGGER
+Percussion,D_Chit,C,1u,D_TRIGGER / D_PULSE
+Percussion,D_Rh,R,15k,D_PULSE / GND
+Percussion,D_Dh,D,Dg,D_PULSE / D_PIN
+Percussion,D_Rin,R,10k,D_PIN / D_TC
+Percussion,D_Rbias,R,25k,D_TC / GND
+Percussion,D_C1,C,47n,D_COL / D_TC
+Percussion,D_C2,C,47n,D_TC / D_BASE
+Percussion,D_R1,R,51k,D_COL / D_TR
+Percussion,D_R2,R,51k,D_TR / D_BASE
+Percussion,D_C3,C,100n,D_TR / GND
+Percussion,D_Rc,R,10k,VREG / D_COL
+Percussion,D_Q1,Q,NPN,D_COL / D_BASE / GND
+Percussion,D_C4,C,10u,D_COL / D_B
+Percussion,D_Rb,R,51k,VREG / D_B
+Percussion,D_Rg,R,10k,D_B / GND
+Percussion,D_Rk,R,2.2k,VREG / D_KICK
+Percussion,D_Re,R,200r,D_E / GND
+Percussion,D_Ce,C,4.7u,D_E / GND
+Percussion,D_Q2,Q,NPN,D_KICK / D_B / D_E
+Percussion,D_Rdrive,R,22k,D_PIN / D_GB
+Percussion,D_Q3,Q,NPN,D_GN / D_GB / GND
+Percussion,D_Rpull,R,10k,VREG / D_GN
+Percussion,D_Q4,Q,NPN,VREG / D_GN / D_GE
+Percussion,D_Rge,R,820r,D_GE / GND
+Percussion,D_C5,C,10u,D_GE / D_X
+Percussion,D_Rlim,R,100k,D_X / D_B1
+Percussion,D_R11,R,1M,D_C1 / D_B1
+Percussion,D_R12,R,1M,D_C2 / D_B2
+Percussion,D_R13,R,1M,D_C3 / D_B3
+Percussion,D_R14,R,10k,VREG / D_C1
+Percussion,D_R15,R,10k,VREG / D_C2
+Percussion,D_R16,R,10k,VREG / D_C3
+Percussion,D_Q5,Q,NPN,D_C1 / D_B1 / GND
+Percussion,D_Q6,Q,NPN,D_C2 / D_B2 / GND
+Percussion,D_Q7,Q,NPN,D_C3 / D_B3 / GND
+Percussion,D_C6,C,10n,D_C1 / D_B2
+Percussion,D_C7,C,4.7n,D_C2 / D_B3
+Percussion,D_C8,C,1n,D_C3 / GND
+Percussion,D_C9,C,100u,D_C3 / D_HIGH
+Percussion,D_Rout,R,22k,D_HIGH / GND

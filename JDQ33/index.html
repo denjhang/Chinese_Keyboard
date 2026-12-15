@@ -1,0 +1,181 @@
+<!doctype html><html lang="zh"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>佳莺 JDQ-33</title>
+<style>
+body{margin:6vw auto;padding:0 4vw;max-width:1040px;background:#eee9dd;color:#292821;font:16px system-ui}
+main{padding:24px;background:linear-gradient(#c65a18,#94390c);color:ivory;border-radius:15px;box-shadow:0 10px 0 #593b29}
+h1{font:italic bold 32px Georgia;color:#fff4d2;margin:0 0 20px}
+#stage{height:clamp(275px,48vw,500px);background:#ddd6c7;border-radius:12px;touch-action:none}
+#stage canvas{width:100%;height:100%}
+#scope{width:100%;height:115px;border-radius:6px;background:#172622}
+article{margin:30px 0;padding:18px;background:#fcf8ee;border-radius:14px}
+article output{color:#81401d}article button{background:#284639;color:white}
+main .active{background:#34241a!important;color:#fff7ce}h2{font-size:19px}
+@media(max-width:530px){main,article{padding:12px}#keys button{font-size:10px}#keys .black{font-size:9px}}
+button,select{border:0;background:#ece4cd;color:#302d24;padding:10px;border-radius:4px;cursor:pointer}
+.active,button:active{background:#ec994b!important;color:black}
+section{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}
+#keys{position:relative;height:clamp(135px,20vw,230px);touch-action:none;margin-top:24px;margin-left:5%}
+#rhythmKey{position:absolute;left:-5.26%;height:100%;width:5%;padding:0;writing-mode:vertical-rl}
+#keys button{position:absolute;height:100%;width:5.263%;border:1px solid #302820;padding:0;display:grid;align-items:end;padding-bottom:10px}
+#keys .black{background:#161a19;color:white;width:3.2%;height:62%;z-index:1}
+a{color:#305952}output{color:#ffc978}input{accent-color:#df934b;width:105px}video{width:48%}
+#lamps{display:inline-flex;gap:7px;min-width:83px}
+#lamps i{display:block;border-radius:100%;background:#541916;width:14px;height:14px;box-shadow:inset 0 2px 4px #39170b}
+#lamps .lit{background:#ffe288;box-shadow:0 0 12px #ffedaf}
+#lamps .lit:first-child{background:#ff5540;box-shadow:0 0 10px #ff5836}
+#rhythmStrip{padding:12px;background:#63230866;border-radius:9px;margin-top:18px}
+#beatText{min-width:130px;font-variant-numeric:tabular-nums}
+#keys #rhythmKey{color:#682d0d;display:flex;align-items:center;justify-content:center;background:#efd697;writing-mode:vertical-rl;letter-spacing:4px}
+#keys #rhythmKey.active{background:#ffbc49!important;color:#562807}
+#keys button{touch-action:none;user-select:none}
+input[type=checkbox]{width:auto;vertical-align:middle}
+#tones button[aria-pressed=true]{outline:2px solid #ffda84}
+main label{display:inline-flex;align-items:center;gap:4px}
+main section{row-gap:10px}
+</style>
+<p>佳莺电子琴研究库　 /　 33 键电子琴</p>
+<main><h1>JDQ–33　佳莺</h1>
+<section><button id=power class=active>电源</button>音量<input type=range id=vol value=35><output id=note>就绪</output></section>
+<section><span id=tones style="display:flex;flex-wrap:wrap;gap:6px"></span>
+<label><input id=combine type=checkbox>组合音色</label><label><input id=bassLock type=checkbox>锁定低音</label><output id=bassText>伴音键释放</output></section>
+<section><select id=engine><option>WASM 实时</option><option>ngspice 瞬态</option></select>
+<label><input style="width:auto" type=checkbox id=keep>保持</label>
+<label><input style="width:auto" type=checkbox id=vibrato>低频调制试听</label>
+<label><input style="width:auto" type=checkbox id=fault>键触点断路</label>
+<label>1W1 <input id=tuning type=range min=7500 max=10000 step=50 value=8700></label><output id=ohms>8700 Ω</output></section>
+<div id=rhythmStrip>
+<section><button id=acc>启动节拍</button><span id=lamps></span><output id=beatText></output>
+<label><input id=metronome type=checkbox checked>独立节拍器</label>
+<select id=meter aria-label=拍号><option value=2>2/4</option><option value=3>3/4</option><option value=4 selected>4/4</option></select>
+<select id=styleMode aria-label=强弱拍音色><option>鼓 · 低八度拨弦</option><option>低八度拨弦 · 拨弦</option></select></section>
+<section><label>速度<input id=bpm type=range min=87 max=160 value=112><output id=speed>112</output> BPM</label>
+<label>强度<input type=range id=level value=45><output id=strength>45%</output></label>
+<small>取消独立节拍器，拨弦随当前或上次按键变调。</small></section></div>
+<div id=keys><button id=rhythmKey aria-label=低音伴音键>伴音</button></div></main>
+<p>按住左端伴音键或空格，再弹旋律叠加低音。松开即撤掉低音。按回车切换节拍。多键时高音优先。</p>
+<p>月琴单独使用。开启组合音色可叠加其余四档。低音来自同一音源的三级分频，未另配大、小三和弦。</p>
+<article><h2>低音与节拍对照</h2>
+<p>依次试听 2/4、3/4、4/4。每段第一小节弹旋律，第二小节接通低音。</p>
+<audio controls preload=metadata src="accompaniment.wav" style="max-width:100%"></audio>
+<p>第 15 键长笛持续发声。160 ms 接通低音，340 ms 断开。</p>
+<audio controls preload=metadata src="contact.wav" style="max-width:100%"></audio>
+<p><a href="contact.cir">动态开关网表</a> · <a href="rhythm/coupled-3-0-0.cir">3/4 节奏网表</a> · <a href="coupled.csv">强弱拍联接测试</a></p></article>
+<article><h2>扬声器负载 · 8 Ω</h2>
+<canvas id=scope width=1200 height=180></canvas>
+<p id=flow>按键后显示主振荡与三级分频频率</p>
+<section><button id=deck>导出 ngspice</button><button id=ltdeck>导出 LTspice</button>
+<a href="measurements.csv">双求解器对照</a> · <a href="wasm-check.csv">实时误差</a> · <a href="bass.csv">低音对照</a> · <a href="meter.csv">节拍测试</a> · <a href="bursts.csv">鼓与拨弦</a></section>
+<small>默认参数下对照 57 ms 附近的交流波形。ngspice 模式固定使用标称调音。音量和可选的低频调制作用于播放端。</small></article>
+<article><h2>内部结构 · 示意</h2><div id=stage></div>
+<section>拆解<input type=range id=spread value=45><button id=reset>复位</button><output id=partInfo>拖动旋转，滚轮缩放，点选器件查看位号</output></section>
+<a href="佳莺JDQ33说明书带原理图.pdf">说明书</a> · <a href="佳莺JDQ33高清电路图.pdf">电路图</a> · <a href="osc.png">振荡与分频</a> · <a href="rail.png">键阻</a> · <a href="mix.png">音色与功放</a> · <a href="clock.png">节拍发生器</a> · <a href="basskey.png">伴音开关</a></article>
+<h2>实琴参考 · 演奏与键盘检修</h2>
+<video controls preload=metadata poster="performance.jpg" src="BV1wLkJBAERH.mp4"></video>
+<video controls preload=metadata poster="keyboard.jpg" src="BV1LLrjBkEqs.mp4"></video>
+<p>左侧 03:01 可对照第 15 键的混合音，06:28 可看左手操作伴音键。右侧 00:20 可查看键阻标注。</p>
+<section><button id=jumpA>定位演奏片段</button><button id=jumpB>定位键阻图</button><button id=jumpBass>定位左手伴音</button><button id=compare>试听第 15 键混合音</button></section>
+<script src=voice.js></script><script src=calibration.js></script><script src=reference-bank.js></script>
+<script src=bass-bank.js></script><script src=beats.js></script><script src=template.js></script><script src=realtime.js></script>
+<script src=../engine/three.js></script><script src=../engine/viewer.js></script><script src=assembly.js></script>
+<script>
+let ctx,out,source,modulator,current=-1,tone=0,on=true,timer,beat=0,last=16
+const held=new Map(),letters='zsxdcvgbhnjm,l.;/q2w3er5t6y7ui9o',buttons=[]
+let viewer,bassDown=false
+const bassInputs=new Set(),activeTones=new Set([0])
+function init(){
+ if(!ctx){ctx=new AudioContext();out=ctx.createGain();out.connect(ctx.destination)}
+ ctx.resume();vol.oninput()
+}
+vol.oninput=()=>{if(out)out.gain.value=vol.value/150}
+function play(){
+ const k=on&&!fault.checked?Math.max(-1,...held.values()):-1
+ if(k<0&&keep.checked&&on&&!fault.checked&&current>=0)return
+ if(k===current)return
+ if(source)source.stop()
+ if(modulator){modulator.stop();modulator=null}
+ source=null;current=k
+ buttons.forEach((b,j)=>b.classList.toggle('active',j===k))
+ viewer?.draw()
+ if(k<0){note.value=on?(fault.checked?'触点断开':'就绪'):'已关机';return}
+ init();last=k
+ const sr=ctx.sampleRate,opts={reference:!!engine.selectedIndex,trim:+tuning.value,bass:bassDown}
+ const parts=Array.from(activeTones)
+ const divisor=bassDown?8:Math.max(...parts.map(i=>params33.div[i]))
+ const f=realtime33(k+1,tone,sr,0,opts).frequency*(bassDown?1:params33.div[tone]/divisor)
+ const seconds=Math.round(f*.4)/f
+ const data=new Float32Array(Math.round(sr*seconds))
+ for(const i of parts){
+   const buf=realtime33(k+1,i,sr,seconds,opts).sound
+   for(let j=0;j<buf.length;j++)data[j]+=buf[j]/parts.length
+ }
+ source=ctx.createBufferSource();source.buffer=ctx.createBuffer(1,data.length,sr)
+ const dc=data.reduce((s,v)=>s+v,0)/data.length
+ source.buffer.copyToChannel(data.map(v=>v-dc),0)
+ source.loop=true;source.connect(out);source.start()
+ if(vibrato.checked){
+   const lfo=realtime33.lfo(48000,2)
+   let end=lfo.length-1
+   while(end>1&&!(lfo[end-1]<0&&lfo[end]>0))end--
+   modulator=ctx.createBufferSource()
+   modulator.buffer=ctx.createBuffer(1,end,48000)
+   modulator.buffer.copyToChannel(lfo.slice(0,end).map(x=>x*6),0)
+   modulator.loop=true;modulator.connect(source.detune);modulator.start()
+ }
+ note.value=(k+1)+'　'+f.toFixed(1)+' Hz'
+ plot(data,f,sr,divisor)
+}
+;['月琴','长笛','单簧管','弦乐','双簧管'].forEach((s,i)=>{
+ const b=document.createElement('button');tones.append(b);b.textContent=s
+ b.onclick=()=>{
+   if(!combine.checked||!i||activeTones.has(0))activeTones.clear()
+   if(activeTones.has(i)&&activeTones.size>1)activeTones.delete(i)
+   else activeTones.add(i)
+   tone=Array.from(activeTones).at(-1)
+   Array.from(tones.children).forEach((el,n)=>{el.classList.toggle('active',activeTones.has(n));el.setAttribute('aria-pressed',activeTones.has(n))})
+   refreshTone()
+ }
+ if(!i)b.click()
+})
+let w=0
+for(let k=0;k<32;k++){
+ const black=[1,3,6,8,10].includes((k+5)%12),b=document.createElement('button')
+ b.textContent=letters[k];buttons.push(b);keys.append(b)
+ b.style.left=(w*100/19-(black?1.6:0))+'%'
+ if(black)b.className='black';else w++
+ b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);held.set(e.pointerId,k);play()}
+ b.onlostpointercapture=e=>{held.delete(e.pointerId);play()}
+}
+function refreshTone(){
+ if(current>=0&&keep.checked&&!held.size)held.set('sustain',current)
+ current=-2;play();held.delete('sustain')
+}
+combine.onchange=()=>{if(!combine.checked)tones.children[tone].click()}
+function syncBass(){
+ const state=on&&(bassInputs.size>0||bassLock.checked)
+ if(state===bassDown)return
+ bassDown=state
+ rhythmKey.classList.toggle('active',state)
+ rhythmKey.setAttribute('aria-pressed',state)
+ bassText.value=state?'低音接通 · ÷8':'伴音键释放'
+ refreshTone()
+}
+bassLock.onchange=syncBass
+rhythmKey.onpointerdown=e=>{rhythmKey.setPointerCapture(e.pointerId);bassInputs.add(e.pointerId);syncBass()}
+rhythmKey.onlostpointercapture=e=>{bassInputs.delete(e.pointerId);syncBass()}
+power.onclick=()=>{
+ on=!on;power.classList.toggle('active',on)
+ held.clear();bassInputs.clear();bassLock.checked=false;current=-2;syncBass();play()
+ if(!on){beatTransport.stop();beatTransport.mark(0);if(ctx)ctx.suspend()}
+ else beatTransport.resetPattern()
+}
+window.onkeydown=e=>{
+ if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.code==='Space'){e.preventDefault();bassInputs.add('space');syncBass();return}
+ if(e.code==='Enter'&&!['INPUT','SELECT','VIDEO','AUDIO','A'].includes(e.target.tagName)){e.preventDefault();acc.click();return}
+ const k=letters.indexOf(e.key.toLowerCase());if(k>=0){held.set(e.code,k);play()}
+}
+window.onkeyup=e=>{
+ if(e.code==='Space'){bassInputs.delete('space');syncBass();return}
+ held.delete(e.code);play()
+}
+window.onblur=()=>{held.clear();bassInputs.clear();current=-2;syncBass();play()}
+</script><script src=transport.js></script><script src=panel.js></script></html>

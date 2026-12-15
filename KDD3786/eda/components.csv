@@ -1,0 +1,284 @@
+﻿Module,Ref,Kind,Value,Nets
+Power,D01,D,1N4001,AC1 / RAW
+Power,D02,D,1N4001,AC2 / RAW
+Power,D03,D,1N4001,GND / AC1
+Power,D04,D,1N4001,GND / AC2
+Power,C01,C,330u,RAW / GND
+Power,R01,R,510r,RAW / Z9
+Power,D05,D,2CW14,GND / Z9
+Power,C02,C,22u,Z9 / GND
+Power,Q01,Q,9013,RAW / Z9 / BAT
+Power,C03,C,470u,BAT / GND
+Power,K1,S,SPST,BAT / V9
+Power,B1,B,9V,BAT / GND
+Power,T1,X,220/12V,AC1 / AC2
+Oscillator,R11,R,51r,V9 / V8
+Oscillator,R12,R,1k,V8 / REF
+Oscillator,D11,D,2CW,DZ / REF
+Oscillator,D12,D,2CK,DZ / GND
+Oscillator,Q11,Q,3DG201,V8 / REF / VS
+Oscillator,C11,C,220u,V8 / GND
+Oscillator,C12,C,100u,VS / GND
+Oscillator,R13,R,16k,VS / B12
+Oscillator,R14,R,5.1k,B12 / LIMIT
+Oscillator,D13,D,2CK44,LIMIT / GND
+Oscillator,R15,R,4.3k,VS / B13
+Oscillator,Q12,Q,3DG201,B13 / B12 / KEY
+Oscillator,Q13,Q,3DG201,VS / B13 / OSC
+Oscillator,C13,C,10n,KEY / OSC
+Oscillator,R16,R,51k,OSC / CLK1
+Oscillator,R17,R,10k,OSC / DIV
+Oscillator,R18,R,510r,DIV / GND
+Oscillator,R19,R,10k,DIV / FB
+Oscillator,C14,C,4.7u,DIV / GND
+Tone,IC1,X,4520,VCLK / V9 / FB / NC4 / NC5 / NC6 / GND / GND / CLK1 / V9 / F8 / F4 / F2 / F1 / GND / V9
+Tone,R21,R,47k,VIB / VCLK
+Tone,R22,R,10k,F1 / T1
+Tone,R23,R,20k,F2 / T1
+Tone,R24,R,6.2k,F2 / T2
+Tone,R25,R,15k,F2 / T3
+Tone,R26,R,20k,F4 / T1
+Tone,R27,R,15k,F4 / T3
+Tone,R28,R,3k,F4 / T6
+Tone,R29,R,6.2k,F8 / T3
+Tone,R30,R,8.2k,F8 / T6
+Tone,R31,R,3k,F8 / T5
+Tone,R32,R,4.7k,PICK / LP
+Tone,R33,R,4.7k,LP / MELODY
+Tone,C22,C,6800p,BRIGHT / MELODY
+Tone,C23,C,47n,LP / GND
+Tone,K4,X,2×6,T1 / T2 / T3 / T6 / T5 / T6 / PICK / BRIGHT / T6 / T3 / PLUCK
+Tempo,R20,R,10k,VIBAC / GND
+Tempo,C21,C,47n,VIB / VIBAC
+Tempo,IC2,X,4069,TP0 / TP1 / TP1 / TP2 / TP2 / TEMPO / GND / VIB / VO1 / VO1 / VO2 / VO2 / VO3 / V9
+Tempo,R61,R,100k,TP0 / TP3
+Tempo,R62,R,5.1k,TP1 / TP4
+Tempo,C61,C,4.7u,TP2 / TP3
+Tempo,R63,R,47k,TEMPO / CLK3
+Tempo,R64,R,100k,VO3 / VO4
+Tempo,R65,R,3.9k,VO2 / VO5
+Tempo,C62,C,4.7u,VO1 / VO4
+Tempo,W3,W,47k,TP4 / TP3 / TP3
+Tempo,W5,W,10k,VO5 / VO4 / VO4
+Sequencer,IC3,X,4017,S5 / S1 / S0 / S2 / S6 / S7 / S3 / GND / S8 / S4 / S9 / NC12 / GND / CLK3 / RESET / V9
+Sequencer,C51,C,2.2u,V9 / GND
+Sequencer,R51,R,51k,RESET / GND
+Sequencer,C52,C,22n,CLK3 / GND
+Sequencer,R52,R,10k,DOWN / GND
+Sequencer,R53,R,3k,BEATP / GND
+Sequencer,C53,C,2.2u,DOWN / BEATP
+Sequencer,D51,D,2CK44,S4 / DOWN
+Sequencer,D52,D,2CK44,S0 / DOWN
+Sequencer,R54,R,51k,DOWN / LGB
+Sequencer,R55,R,10k,TRIG / GND
+Sequencer,R56,R,10k,TRIG / LRB
+Sequencer,Q51,Q,3DG201,V9 / LGB / LG
+Sequencer,Q52,Q,3DG201,V9 / LRB / LR
+Sequencer,LED1,D,绿,LG / GND
+Sequencer,LED2,D,红,LR / GND
+Sequencer,CT0,C,2.2u,S1 / P0
+Sequencer,RT0,R,10k,P0 / GND
+Sequencer,DT0,D,2CK44,P0 / TRIG
+Sequencer,CT1,C,2.2u,S2 / P1
+Sequencer,RT1,R,10k,P1 / GND
+Sequencer,DT1,D,2CK44,P1 / TRIG
+Sequencer,CT2,C,2.2u,S6 / P2
+Sequencer,RT2,R,10k,P2 / GND
+Sequencer,DT2,D,2CK44,P2 / TRIG
+Sequencer,CT3,C,2.2u,S3 / P3
+Sequencer,RT3,R,10k,P3 / GND
+Sequencer,DT3,D,2CK44,P3 / TRIG
+Sequencer,K3,X,2×6,S8 / S8 / S4 / S4 / S3 / S2 / RESET / GND / S1 / S2
+Sequencer,K2,X,DPDT,TRIG / CYM / CHG / BEATP / DRUM / CHORD
+Drums,D71,D,2CK44,DRUM / DRD
+Drums,R71,R,10k,DRD / DR1
+Drums,R72,R,51k,DR1 / GND
+Drums,R73,R,10k,V8 / DR2
+Drums,R74,R,100k,DR3 / DR4
+Drums,R75,R,100k,DR2 / DR4
+Drums,R76,R,51k,DR2 / DRO
+Drums,C71,C,22n,DR1 / DR2
+Drums,C72,C,22n,DR1 / DR3
+Drums,C73,C,22n,DR4 / GND
+Drums,C74,C,4.7u,DRO / MIX
+Drums,Q71,Q,3DG201,DR2 / DR3 / GND
+Drums,R81,R,33k,CYM / NZ
+Drums,C81,C,47n,NZ / GND
+Drums,D81,D,2CW,NB / NZ
+Drums,R82,R,10k,V8 / NC
+Drums,R83,R,5.1k,NE / GND
+Drums,Q81,Q,3DG201,NC / NB / NE
+Drums,C82,C,22n,NE / GND
+Drums,C83,C,2000p,NC / NB2
+Drums,R84,R,3k,V8 / NC2
+Drums,R85,R,1r,NC2 / NB2
+Drums,Q82,Q,3DG201,NC2 / NB2 / GND
+Drums,C84,C,1000p,NC2 / NZ3
+Drums,R86,R,51k,NZ3 / NB3
+Drums,R87,R,51k,V8 / NB3
+Drums,R88,R,5.1k,NB3 / NE3
+Drums,R89,R,5.1k,V8 / NC3
+Drums,C85,C,2000p,NC3 / MIX
+Drums,C86,C,4.7u,NE3 / GND
+Drums,Q83,Q,3DG201,NC3 / NB3 / NE3
+Drums,Q84,Q,3DG201,NE3 / NG / GND
+Drums,R90,R,5.1k,CYM / NG
+Envelope,R91,R,8.2k,VIBAC / MB
+Envelope,Q91,Q,3DG201,V8 / MB / ME
+Envelope,C91,C,1u,ME / GND
+Envelope,R92,R,75k,ME / MG
+Envelope,R93,R,7.5k,MG / GND
+Envelope,R94,R,30k,PLUCK / MP
+Envelope,C92,C,47n,MP / MG
+Envelope,R95,R,5.1k,V8 / MO
+Envelope,Q92,Q,3DG201,MO / MG / GND
+Envelope,C93,C,4.7u,MO / MW
+Envelope,W4,W,10k,MA / MW / GND
+Envelope,R96,R,2.2k,MA / LINPUT
+Envelope,R97,R,750r,LINPUT / LV
+Envelope,W2,W,10k,LV / MIXAC / GND
+Chord,R41,R,10k,CHG / CG
+Chord,Q41,Q,3DG201,HC / CG / GND
+Chord,R42,R,51k,V8 / HC
+Chord,C41,C,22n,HC / HB
+Chord,R43,R,51k,F1 / HB
+Chord,D41,D,2CK44,HB / GQ
+Chord,C42,C,2200p,HB / HO
+Chord,Q42,Q,3DG201,HO / HB / HC
+Chord,C43,C,22u,HC / GND
+Chord,R44,R,5.1k,V8 / HO
+Chord,C44,C,4.7u,HO / CHBUS
+Chord,C45,C,1u,F2 / GD
+Chord,D42,D,2CK44,GD / GND
+Chord,D43,D,2CK44,GB / GD
+Chord,C46,C,1u,GB / GND
+Chord,R45,R,100k,V8 / GB
+Chord,Q43,Q,3DG201,GQ / GB / GND
+Chord,D44,D,2CK44,CB / GQ
+Chord,R46,R,51k,V8 / CE
+Chord,R47,R,51k,F2 / CB
+Chord,C47,C,22n,CE / CB
+Chord,C48,C,2200p,CB / CC
+Chord,R48,R,5.1k,V8 / CC
+Chord,Q44,Q,3DG201,CC / CB / CE
+Chord,Q45,Q,3DG201,CE / CG2 / GND
+Chord,C49,C,33u,CE / GND
+Chord,R49,R,10k,CHORD / CG2
+Chord,C413,C,4.7u,CC / CHBUS
+Mixer,R101,R,620k,CHBUS / MIX
+Mixer,C101,C,2200p,MIX / GND
+Mixer,R102,R,270k,MIX / PRE
+Mixer,C102,C,2200p,MIX / PRE
+Mixer,Q101,Q,3DG201,PRE / MIX / GND
+Mixer,R103,R,10k,V8 / PRE
+Mixer,C103,C,4.7u,PRE / MIXAC
+Mixer,C104,C,47n,MIXAC / GND
+Mixer,R104,R,75k,MIX / MICAC
+Mixer,C105,C,1u,MIC / MICAC
+Mixer,R105,R,3k,V9 / MIC
+Mixer,W1,W,10k,RINPUT / MELODY / GND
+Right Amp,CR1,C,10u,RIN / RINPUT
+Right Amp,RR1,R,51k,ROUT / RIN
+Right Amp,CR2,C,2200p,ROUT / RIN
+Right Amp,QR1,Q,3DG201,RLO / RIN / RE
+Right Amp,RR2,R,51r,RE / GND
+Right Amp,QR2,Q,3DG201,RHI / RB / RLO
+Right Amp,RR3,R,10k,RB / RLO
+Right Amp,DR1,D,2CK44,RHI / RB
+Right Amp,QR3,Q,9013,V9 / RHI / ROUT
+Right Amp,QR4,P,9012,GND / RLO / ROUT
+Right Amp,RR4,R,750r,RHI / RSP
+Right Amp,CR3,C,100u,RSP / ROUT
+Left Amp,CL1,C,10u,LIN / LINPUT
+Left Amp,RL1,R,51k,LOUT / LIN
+Left Amp,CL2,C,2200p,LOUT / LIN
+Left Amp,QL1,Q,3DG201,LLO / LIN / LE
+Left Amp,RL2,R,51r,LE / GND
+Left Amp,QL2,Q,3DG201,LHI / LB / LLO
+Left Amp,RL3,R,10k,LB / LLO
+Left Amp,DL1,D,2CK44,LHI / LB
+Left Amp,QL3,Q,9013,V9 / LHI / LOUT
+Left Amp,QL4,P,9012,GND / LLO / LOUT
+Left Amp,RL4,R,750r,LHI / LSP
+Left Amp,CL3,C,100u,LSP / LOUT
+Interfaces,SP1,Y,8r,V9 / RSP
+Interfaces,SP2,Y,8r,V9 / LSP
+Interfaces,J1,X,MIC,MIC / GND
+Interfaces,J2,X,OUT,JACKR / RSP
+Interfaces,J3,X,OUT,JACKL / LSP
+Interfaces,RJ1,R,51k,V9 / JACKR
+Interfaces,RJ2,R,51k,V9 / JACKL
+Keyboard,RK1,R,10.7k,KEY / K1
+Keyboard,SK1,S,NO,K1 / GND
+Keyboard,RK2,R,1.5k,K1 / K2
+Keyboard,SK2,S,NO,K2 / GND
+Keyboard,RK3,R,1.3k,K2 / K3
+Keyboard,SK3,S,NO,K3 / GND
+Keyboard,RK4,R,1.47k,K3 / K4
+Keyboard,SK4,S,NO,K4 / GND
+Keyboard,RK5,R,1.47k,K4 / K5
+Keyboard,SK5,S,NO,K5 / GND
+Keyboard,RK6,R,1.54k,K5 / K6
+Keyboard,SK6,S,NO,K6 / GND
+Keyboard,RK7,R,1.5k,K6 / K7
+Keyboard,SK7,S,NO,K7 / GND
+Keyboard,RK8,R,1.82k,K7 / K8
+Keyboard,SK8,S,NO,K8 / GND
+Keyboard,RK9,R,1.69k,K8 / K9
+Keyboard,SK9,S,NO,K9 / GND
+Keyboard,RK10,R,1.91k,K9 / K10
+Keyboard,SK10,S,NO,K10 / GND
+Keyboard,RK11,R,2k,K10 / K11
+Keyboard,SK11,S,NO,K11 / GND
+Keyboard,RK12,R,2k,K11 / K12
+Keyboard,SK12,S,NO,K12 / GND
+Keyboard,RK13,R,2.21k,K12 / K13
+Keyboard,SK13,S,NO,K13 / GND
+Keyboard,RK14,R,2.37k,K13 / K14
+Keyboard,SK14,S,NO,K14 / GND
+Keyboard,RK15,R,2.43k,K14 / K15
+Keyboard,SK15,S,NO,K15 / GND
+Keyboard,RK16,R,2.61k,K15 / K16
+Keyboard,SK16,S,NO,K16 / GND
+Keyboard,RK17,R,2.74k,K16 / K17
+Keyboard,SK17,S,NO,K17 / GND
+Keyboard,RK18,R,2.8k,K17 / K18
+Keyboard,SK18,S,NO,K18 / GND
+Keyboard,RK19,R,3.09k,K18 / K19
+Keyboard,SK19,S,NO,K19 / GND
+Keyboard,RK20,R,3.4k,K19 / K20
+Keyboard,SK20,S,NO,K20 / GND
+Keyboard,RK21,R,3.4k,K20 / K21
+Keyboard,SK21,S,NO,K21 / GND
+Keyboard,RK22,R,3.57k,K21 / K22
+Keyboard,SK22,S,NO,K22 / GND
+Keyboard,RK23,R,3.92k,K22 / K23
+Keyboard,SK23,S,NO,K23 / GND
+Keyboard,RK24,R,4.02k,K23 / K24
+Keyboard,SK24,S,NO,K24 / GND
+Keyboard,RK25,R,4.42k,K24 / K25
+Keyboard,SK25,S,NO,K25 / GND
+Keyboard,RK26,R,4.42k,K25 / K26
+Keyboard,SK26,S,NO,K26 / GND
+Keyboard,RK27,R,4.87k,K26 / K27
+Keyboard,SK27,S,NO,K27 / GND
+Keyboard,RK28,R,5.11k,K27 / K28
+Keyboard,SK28,S,NO,K28 / GND
+Keyboard,RK29,R,5.36k,K28 / K29
+Keyboard,SK29,S,NO,K29 / GND
+Keyboard,RK30,R,5.76k,K29 / K30
+Keyboard,SK30,S,NO,K30 / GND
+Keyboard,RK31,R,6.04k,K30 / K31
+Keyboard,SK31,S,NO,K31 / GND
+Keyboard,RK32,R,6.34k,K31 / K32
+Keyboard,SK32,S,NO,K32 / GND
+Keyboard,RK33,R,6.81k,K32 / K33
+Keyboard,SK33,S,NO,K33 / GND
+Keyboard,RK34,R,7.15k,K33 / K34
+Keyboard,SK34,S,NO,K34 / GND
+Keyboard,RK35,R,7.68k,K34 / K35
+Keyboard,SK35,S,NO,K35 / GND
+Keyboard,RK36,R,7.87k,K35 / K36
+Keyboard,SK36,S,NO,K36 / GND
+Keyboard,RK37,R,8.45k,K36 / K37
+Keyboard,SK37,S,NO,K37 / GND

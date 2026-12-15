@@ -1,0 +1,17 @@
+from pathlib import Path
+def update(f,fn):
+ p=Path(f);p.write_text(fn(p.read_text(encoding='utf8')),encoding='utf8')
+def boards(s):
+ return s.replace('M:[250,50],R:[40,900],X:[210,1500]','M:[65,285],R:[2245,285],X:[1310,1100]').replace('if(copper[s])','if(flip&&copper[s])').replace('if(!hidden)','if(!hidden&&!flip)').replace('if(nodes.length>1)','if(flip&&view===1&&nodes.length>1)').replace('if(current.board===s)','if(view!==3&&current.board===s)').replace("+'>'+t+'</text>'","+'>'+t+'</text>'").replace('font-size="'+ "'+size+",'font-size="'+"' +size+".replace(' ', '')).replace('text-anchor="middle"','text-anchor="middle" transform="'+ "'+(flip?'translate('+(2*x)+' 0) scale(-1 1)':'')+'"+'"').replace("let out=''\n if(view===1)","let out=''\n if(!flip)return out\n if(view===1)").replace("of wires.entries()", "of [...wires].sort((a,b)=>Number(a.net===net)-Number(b.net===net)).entries()").replace("h=620+i*24","h=w.bend").replace("let d='M'+x+' '+y+'C'+x+' '+h+' '+x+' '+h+' '+(x+u)/2+' '+h+' S'+u+' '+h+' '+u+' '+b","let d='M'+x+' '+y+' C'+x+' '+h+' '+u+' '+h+' '+u+' '+b").replace("+text((x+u)/2,h-8,w.net,18)","+ (w.net===net?text((x+u)/2,(y+b+6*h)/8-17,w.label+' · '+w.net,34):'')").replace("2560","4790").replace("cx=view?1280:1230;cy=view===3?700:990","cx=view===3?3180:view===1?2395:1230;cy=view===3?535:view===1?815:990").replace("v.clientWidth/2640,v.clientHeight/(view===3?1500:2110)","v.clientWidth/(view===3?3340:view===1?4900:2640),v.clientHeight/(view===3?1160:view===1?1720:2110)").replace("view=i;flip=false","view=i;flip=i===3").replace("disabled=!i||i===4","disabled=!i||i===4||i===3").replace("'-30 -30 2620 2100'","view===3||view===1?'-30 -30 4850 1700':'-30 -30 2620 2100'").replace(" $('legend').textContent=p.id"," $('legend').textContent=([1,3].includes(view)?(flip?'焊接面 · ':'元件面 · '):'')+p.id").replace(" $('wireMap').onchange=()=>{let other=wires[val('wireMap')];for(let k of ['color','label','ref']) [other[k],wire[k]]=[wire[k],other[k]];refresh()}"," $('wireMap').onchange=()=>selectNet(wires[val('wireMap')].net)").replace("view=i;flip=i===3;","view=i;flip=i===3;if(i===3&&!wires.some(w=>w.net===net)){net='V9';current=by.K1};")
+update('bench.js',boards)
+def scene(s):
+ s=s.replace('panX=1280','panX=2395').replace('panZ=995','panZ=815').replace('2820/w,2130/h','5020/w,2040/h')
+ s=s.replace('V(a,0,b),V(a,120,b+22),V((a+u)/2,210+4*i,(b+v)/2),V(u,120,v-40),V(u,0,v)','V(a,-15,b),V(a,-82,b+22),V((a+u)/2,-128-4*i,(b+v)/2),V(u,-82,v-40),V(u,-15,v)')
+ s=s.replace('new T.CatmullRomCurve3([V(a,0,b),V(a,85,b),V(a+38,133+i*8,630+i*12),V(u-25,130+i*8,775+i*9),V(u,90,v),V(u,0,v)])','new T.CubicBezierCurve3(V(a,-17,b),V(a,-105-i*9,w.bend),V(u,-105-i*9,w.bend),V(u,-17,v))')
+ s=s.replace(' let u=Math.max(5020',' leads.forEach((o,i)=>{o.visible=el<0&&(!circuit.open.has(o.userData.net)||i>=wires.length)})\n let u=Math.max(5020').replace("flip(){el=-el;render()}","flip(){el=-el;yaw+=Math.PI;render()}")
+ s=s.replace(' let o=mesh(new T.TubeGeometry(curve',' for(let [x,z] of [[a,b],[u,v]]){let joint=mesh(new T.SphereGeometry(10,12,8),silver);joint.position.set(x,-14,z);joint.userData.joint=true}\n let o=mesh(new T.TubeGeometry(curve')
+ return s
+update('assembly3d.js',scene)
+update('export-glb.cjs',lambda s:s.replace('else if(m.userData.net)','else if(m.userData.joint)save(m.geometry,m.material.color,m.matrixWorld,leads,"焊点")\n else if(m.userData.net)'))
+update('analysis/preview.py',lambda s:s.replace('cam=np.array([.12,.88,.45])','cam=np.array([.04,-.94,-.34])').replace('xy*=1.28','xy*=.68'))
+

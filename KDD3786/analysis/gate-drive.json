@@ -1,0 +1,161 @@
+{
+  "opt": {
+    "tone": 0,
+    "mode": 1,
+    "style": 5,
+    "W1": 70,
+    "W2": 70,
+    "W3": 75,
+    "W4": 100,
+    "W5": 85,
+    "rate": 48000,
+    "feedback2A": true,
+    "candidate2A": true
+  },
+  "C91_F": 5e-7,
+  "nodes": [
+    "VIB",
+    "ME",
+    "MG",
+    "MO",
+    "PLUCK",
+    "LINPUT",
+    "V9",
+    "LSP",
+    "RSP",
+    "LOUT",
+    "LHI",
+    "LLO",
+    "LIN",
+    "LE"
+  ],
+  "frames": 24000,
+  "results": [
+    {
+      "tag": "Q92-BF-90-W4-5",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 5,
+      "edges": 1288,
+      "residual_A": 9.99981941438325e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-20",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 20,
+      "edges": 1288,
+      "residual_A": 9.999061290104462e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-40",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 40,
+      "edges": 1288,
+      "residual_A": 9.998676458760507e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-60",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 60,
+      "edges": 1288,
+      "residual_A": 9.999855660143373e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-80",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 80,
+      "edges": 1288,
+      "residual_A": 9.999631685638517e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-95",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 95,
+      "edges": 1288,
+      "residual_A": 9.998123351284155e-9
+    },
+    {
+      "tag": "Q92-BF-90-W4-100",
+      "id": "Q92",
+      "param": "BF",
+      "value": 90,
+      "W4": 100,
+      "edges": 1288,
+      "residual_A": 9.999350906265766e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-5",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 5,
+      "edges": 1288,
+      "residual_A": 9.99973878209404e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-20",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 20,
+      "edges": 1288,
+      "residual_A": 9.99976299413484e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-40",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 40,
+      "edges": 1288,
+      "residual_A": 9.99968094584584e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-60",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 60,
+      "edges": 1288,
+      "residual_A": 9.99909383567515e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-80",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 80,
+      "edges": 1288,
+      "residual_A": 9.999764931871093e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-95",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 95,
+      "edges": 1288,
+      "residual_A": 9.999797887448848e-9
+    },
+    {
+      "tag": "Q92-BF-55-W4-100",
+      "id": "Q92",
+      "param": "BF",
+      "value": 55,
+      "W4": 100,
+      "edges": 1288,
+      "residual_A": 9.998857919508391e-9
+    }
+  ]
+}

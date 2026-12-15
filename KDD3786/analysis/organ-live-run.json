@@ -1,0 +1,45 @@
+{
+  "opt": {
+    "tone": 0,
+    "mode": 1,
+    "style": 5,
+    "W1": 70,
+    "W2": 70,
+    "W3": 75,
+    "W4": 100,
+    "W5": 85,
+    "rate": 48000,
+    "feedback2A": true,
+    "candidate2A": true
+  },
+  "C91_F": 5e-7,
+  "results": {
+    "live": {
+      "rate": 9600,
+      "fast": true,
+      "blocks": 180,
+      "held": 160,
+      "reduced": 160,
+      "edges": 10344,
+      "elapsed_ms": 9943.0851
+    },
+    "full": {
+      "rate": 9600,
+      "fast": false,
+      "blocks": 180,
+      "held": 160,
+      "reduced": 0,
+      "edges": 10330,
+      "elapsed_ms": 29273.8759
+    },
+    "fine": {
+      "rate": 48000,
+      "fast": false,
+      "blocks": 180,
+      "held": 160,
+      "reduced": 0,
+      "edges": 10330,
+      "elapsed_ms": 27874.447400000005
+    }
+  }
+}

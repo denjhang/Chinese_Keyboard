@@ -1,0 +1,353 @@
+{
+  "330": {
+    "id": "C23138",
+    "model": "0603WAF3300T5E",
+    "name": "UNI-ROYAL 0603WAF3300T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 2059122,
+    "checked": "2026-12-15T13:40:13.836Z"
+  },
+  "750": {
+    "id": "C23241",
+    "model": "0603WAF7500T5E",
+    "name": "UNI-ROYAL 0603WAF7500T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 281054,
+    "checked": "2026-12-15T13:40:14.855Z"
+  },
+  "1000": {
+    "id": "C21190",
+    "model": "0603WAF1001T5E",
+    "name": "UNI-ROYAL 0603WAF1001T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 32785043,
+    "checked": "2026-12-15T13:40:15.709Z"
+  },
+  "2050": {
+    "id": "C22900",
+    "model": "0603WAF2051T5E",
+    "name": "UNI-ROYAL 0603WAF2051T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 8092,
+    "checked": "2026-12-15T13:39:20.611Z"
+  },
+  "2150": {
+    "id": "C22901",
+    "model": "0603WAF2151T5E",
+    "name": "UNI-ROYAL 0603WAF2151T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 18396,
+    "checked": "2026-12-15T13:39:21.711Z"
+  },
+  "2320": {
+    "id": "C22905",
+    "model": "0603WAF2321T5E",
+    "name": "UNI-ROYAL 0603WAF2321T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 9818,
+    "checked": "2026-12-15T13:39:22.592Z"
+  },
+  "2430": {
+    "id": "C22906",
+    "model": "0603WAF2431T5E",
+    "name": "UNI-ROYAL 0603WAF2431T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 4020,
+    "checked": "2026-12-15T13:39:23.350Z"
+  },
+  "2550": {
+    "id": "C25965",
+    "model": "0603WAF2551T5E",
+    "name": "UNI-ROYAL 0603WAF2551T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 65858,
+    "checked": "2026-12-15T13:39:24.501Z"
+  },
+  "2740": {
+    "id": "C22944",
+    "model": "0603WAF2741T5E",
+    "name": "UNI-ROYAL 0603WAF2741T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 10189,
+    "checked": "2026-12-15T13:39:25.538Z"
+  },
+  "2870": {
+    "id": "C22907",
+    "model": "0603WAF2871T5E",
+    "name": "UNI-ROYAL 0603WAF2871T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 8683,
+    "checked": "2026-12-15T13:39:26.623Z"
+  },
+  "3090": {
+    "id": "C22992",
+    "model": "0603WAF3091T5E",
+    "name": "UNI-ROYAL 0603WAF3091T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 8778,
+    "checked": "2026-12-15T13:39:27.540Z"
+  },
+  "3240": {
+    "id": "C22994",
+    "model": "0603WAF3241T5E",
+    "name": "UNI-ROYAL 0603WAF3241T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 519208,
+    "checked": "2026-12-15T13:39:28.398Z"
+  },
+  "3300": {
+    "id": "C22978",
+    "model": "0603WAF3301T5E",
+    "name": "UNI-ROYAL 0603WAF3301T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 3919365,
+    "checked": "2026-12-15T13:40:16.511Z"
+  },
+  "3480": {
+    "id": "C22996",
+    "model": "0603WAF3481T5E",
+    "name": "UNI-ROYAL 0603WAF3481T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 8027,
+    "checked": "2026-12-15T13:39:29.308Z"
+  },
+  "3570": {
+    "id": "C22998",
+    "model": "0603WAF3571T5E",
+    "name": "UNI-ROYAL 0603WAF3571T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 10412,
+    "checked": "2026-12-15T13:39:30.530Z"
+  },
+  "3900": {
+    "id": "C23018",
+    "model": "0603WAF3901T5E",
+    "name": "UNI-ROYAL 0603WAF3901T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 646505,
+    "checked": "2026-12-15T13:40:17.339Z"
+  },
+  "3920": {
+    "id": "C23017",
+    "model": "0603WAF3921T5E",
+    "name": "UNI-ROYAL 0603WAF3921T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 13759,
+    "checked": "2026-12-15T13:39:32.005Z"
+  },
+  "4020": {
+    "id": "C23040",
+    "model": "0603WAF4021T5E",
+    "name": "UNI-ROYAL 0603WAF4021T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 189680,
+    "checked": "2026-12-15T13:39:32.933Z"
+  },
+  "4320": {
+    "id": "C23158",
+    "model": "0603WAF4321T5E",
+    "name": "UNI-ROYAL 0603WAF4321T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 14558,
+    "checked": "2026-12-15T13:39:40.065Z"
+  },
+  "4640": {
+    "id": "C23044",
+    "model": "0603WAF4641T5E",
+    "name": "UNI-ROYAL 0603WAF4641T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 18741,
+    "checked": "2026-12-15T13:39:40.960Z"
+  },
+  "4700": {
+    "id": "C23162",
+    "model": "0603WAF4701T5E",
+    "name": "UNI-ROYAL 0603WAF4701T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 17458867,
+    "checked": "2026-12-15T13:40:18.111Z"
+  },
+  "4870": {
+    "id": "C23045",
+    "model": "0603WAF4871T5E",
+    "name": "UNI-ROYAL 0603WAF4871T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 73220,
+    "checked": "2026-12-15T13:39:43.079Z"
+  },
+  "5100": {
+    "id": "C23186",
+    "model": "0603WAF5101T5E",
+    "name": "UNI-ROYAL 0603WAF5101T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 13611516,
+    "checked": "2026-12-15T13:40:18.949Z"
+  },
+  "5110": {
+    "id": "C23067",
+    "model": "0603WAF5111T5E",
+    "name": "UNI-ROYAL 0603WAF5111T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 34831,
+    "checked": "2026-12-15T13:39:55.838Z"
+  },
+  "5490": {
+    "id": "C23069",
+    "model": "0603WAF5491T5E",
+    "name": "UNI-ROYAL 0603WAF5491T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 1290,
+    "checked": "2026-12-15T13:39:57.165Z"
+  },
+  "5600": {
+    "id": "C23189",
+    "model": "0603WAF5601T5E",
+    "name": "UNI-ROYAL 0603WAF5601T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 656145,
+    "checked": "2026-12-15T13:40:19.765Z"
+  },
+  "5760": {
+    "id": "C23070",
+    "model": "0603WAF5761T5E",
+    "name": "UNI-ROYAL 0603WAF5761T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 6595,
+    "checked": "2026-12-15T13:39:59.339Z"
+  },
+  "6190": {
+    "id": "C25978",
+    "model": "0603WAF6191T5E",
+    "name": "UNI-ROYAL 0603WAF6191T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 46263,
+    "checked": "2026-12-15T13:40:00.622Z"
+  },
+  "6490": {
+    "id": "C23088",
+    "model": "0603WAF6491T5E",
+    "name": "UNI-ROYAL 0603WAF6491T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 5427,
+    "checked": "2026-12-15T13:40:01.750Z"
+  },
+  "6810": {
+    "id": "C23211",
+    "model": "0603WAF6811T5E",
+    "name": "UNI-ROYAL 0603WAF6811T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 26975,
+    "checked": "2026-12-15T13:40:05.478Z"
+  },
+  "7320": {
+    "id": "C23101",
+    "model": "0603WAF7321T5E",
+    "name": "UNI-ROYAL 0603WAF7321T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 6773,
+    "checked": "2026-12-15T13:40:06.426Z"
+  },
+  "7680": {
+    "id": "C23102",
+    "model": "0603WAF7681T5E",
+    "name": "UNI-ROYAL 0603WAF7681T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 60610,
+    "checked": "2026-12-15T13:40:08.513Z"
+  },
+  "8250": {
+    "id": "C23113",
+    "model": "0603WAF8251T5E",
+    "name": "UNI-ROYAL 0603WAF8251T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 15233,
+    "checked": "2026-12-15T13:40:10.290Z"
+  },
+  "8660": {
+    "id": "C23114",
+    "model": "0603WAF8661T5E",
+    "name": "UNI-ROYAL 0603WAF8661T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 9055,
+    "checked": "2026-12-15T13:40:11.399Z"
+  },
+  "9090": {
+    "id": "C23125",
+    "model": "0603WAF9091T5E",
+    "name": "UNI-ROYAL 0603WAF9091T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 46252,
+    "checked": "2026-12-15T13:40:12.204Z"
+  },
+  "9760": {
+    "id": "C23128",
+    "model": "0603WAF9761T5E",
+    "name": "UNI-ROYAL 0603WAF9761T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 47004,
+    "checked": "2026-12-15T13:40:12.969Z"
+  },
+  "10000": {
+    "id": "C25804",
+    "model": "0603WAF1002T5E",
+    "name": "UNI-ROYAL 0603WAF1002T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 43204971,
+    "checked": "2026-12-15T13:40:20.586Z"
+  },
+  "22000": {
+    "id": "C31850",
+    "model": "0603WAF2202T5E",
+    "name": "UNI-ROYAL 0603WAF2202T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 2287972,
+    "checked": "2026-12-15T13:40:21.418Z"
+  },
+  "51000": {
+    "id": "C23196",
+    "model": "0603WAF5102T5E",
+    "name": "UNI-ROYAL 0603WAF5102T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "stock": 1956857,
+    "checked": "2026-12-15T13:40:22.334Z"
+  }
+}

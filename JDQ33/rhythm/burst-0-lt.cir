@@ -1,0 +1,52 @@
+JDQ33 K7 0, Y17 1 Hz
+Vbat vcc 0 9
+Vreg reg 0 6
+.model N NPN(IS=1e-14 BF=105 VAF=70 CJE=12p CJC=5p TF=5n)
+.model D D(IS=5e-10 N=1.3)
+Vj3 j3 0 PULSE(9 0.12 5m 5u 5u 0.017 1)
+Vj5 j5 0 9
+Vj8 j8 0 9
+Vy16 y16 0 PULSE(0.06 5.93 0 2u 2u {1/fr-2u} {2/fr})
+Vy17 y17 0 PULSE(0.06 5.93 0 2u 2u {.5/fr-2u} {1/fr})
+R28 j3 g14 20
+D8 e14 g14 D
+C12 c14 a 22n
+C13 a b 22n
+C14 b b14 22n
+R29 a e14 20k
+R30 b e14 20k
+Q14 c14 b14 e14 N
+R31 c14 mix 51k
+R32 b14 c14 1meg
+R33 reg c14 20k
+R34 reg e14 24k
+C16 e14 0 3.3u
+R35 j5 g15 270
+D9 e15 g15 D
+R36 y16 b15 150k
+R37 mix c15 150k
+R38 c15 b15 1meg
+R39 reg c15 20k
+R40 reg e15 24k
+C17 e15 0 2.2u
+Q15 c15 b15 e15 N
+R41 j8 g16 620
+D10 e16 g16 D
+R42 y17 b16 150k
+R43 mix c16 300k
+R44 c16 b16 1meg
+R45 reg c16 20k
+R46 reg e16 51k
+C18 e16 0 2.2u
+Q16 c16 b16 e16 N
+C15 mix j9 1u
+R4W2a j9 level 2500
+R4W2b level 0 2500
+R47 level 0 20k
+Rdummy speaker 0 8
+.options method=gear reltol=0.0002
+.param fr=390.6597815028221
+.tran 12u 145m 0 12u
+.options threads=1 plotwinsize=0
+.save V(j9)
+.end

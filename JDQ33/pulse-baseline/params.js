@@ -1,0 +1,1 @@
+const voices=[[0.32, 10000, 4700], [0.5, 20000, 10000], [0.5, 4700, 1000], [0.19, 4300, 4700], [0.26, 12000, 2200]];if(typeof module!="undefined")module.exports=voices

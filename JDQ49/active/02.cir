@@ -1,0 +1,130 @@
+JDQ49 active bank
+Vbat vcc 0 12
+Vreg reg 0 5
+.model N NPN(IS=1e-14 BF=105 VAF=70 CJE=12p CJC=5p TF=5n)
+.model Ge D(IS=50n N=1.25)
+R1 reg c1 3300
+R2 reg b1 15000
+R3 reg b2 127524.38572634727
+R4 reg c2 5600
+C1 c1 b2 3.3e-08
+C2 c2 b1 3.3e-08
+Q1 c1 b1 0 N
+Q2 c2 b2 0 N
+Cin3 c2 feed3 510p
+Rf3 reg feed3 1k
+Ra3 feed3 c3 3900
+Rb3 feed3 c4 3900
+Rx3 c3 b4 51k
+Ry3 c4 b3 51k
+Cx3 c3 b4 510p
+Cy3 c4 b3 510p
+Q3 c3 b3 0 N
+Q4 c4 b4 0 N
+Cin5 c4 feed5 510p
+Rf5 reg feed5 1k
+Ra5 feed5 c5 3900
+Rb5 feed5 c6 3900
+Rx5 c5 b6 51k
+Ry5 c6 b5 51k
+Cx5 c5 b6 510p
+Cy5 c6 b5 510p
+Q5 c5 b5 0 N
+Q6 c6 b6 0 N
+.model P PNP(IS=1e-7 BF=75 VAF=40)
+.model NP NPN(IS=1e-13 BF=100 VAF=50)
+R13 reg gate 20k
+D48 gate c4 Ge
+D49 gate c5 Ge
+R14 gate soft 100k
+C9 soft 0 4700p
+R15 soft mix 51k
+R7 c3 mix 100k
+R28 mix 0 100k
+Rmix1 c6 blend 47k
+Rmix2 c3 blend 100k
+Rmix3 mix blend 150k
+Rt1 c6 flute 100k
+Rt2 soft flute 33k
+Ct flute 0 2200p
+Ebuf0 in0 0 c6 0 1
+Rtop0 in0 w0 6000
+Rbot0 w0 0 4000
+CinA0 w0 base0 4.7u
+R146_0 vcc base0 62k
+R144_0 base0 0 100k
+Q44_0 vcc base0 em0 N
+R145_0 em0 0 2400
+C68_0 em0 ac0 22u
+Rin0 ac0 d0 24k
+Rfb0 out0 d0 47k
+R147_0 d0 0 10k
+Q46_0 drive0 d0 0 N
+R148_0 vcc drive0 620
+C74_0 d0 drive0 510p
+Q45_0 vcc drive0 out0 NP
+Q47_0 0 drive0 out0 P
+C72_0 out0 y0 2200u
+Rload0 y0 0 8
+Ebuf1 in1 0 gate 0 1
+Rtop1 in1 w1 6000
+Rbot1 w1 0 4000
+CinA1 w1 base1 4.7u
+R146_1 vcc base1 62k
+R144_1 base1 0 100k
+Q44_1 vcc base1 em1 N
+R145_1 em1 0 2400
+C68_1 em1 ac1 22u
+Rin1 ac1 d1 24k
+Rfb1 out1 d1 47k
+R147_1 d1 0 10k
+Q46_1 drive1 d1 0 N
+R148_1 vcc drive1 620
+C74_1 d1 drive1 510p
+Q45_1 vcc drive1 out1 NP
+Q47_1 0 drive1 out1 P
+C72_1 out1 y1 2200u
+Rload1 y1 0 8
+Ebuf2 in2 0 blend 0 1
+Rtop2 in2 w2 6000
+Rbot2 w2 0 4000
+CinA2 w2 base2 4.7u
+R146_2 vcc base2 62k
+R144_2 base2 0 100k
+Q44_2 vcc base2 em2 N
+R145_2 em2 0 2400
+C68_2 em2 ac2 22u
+Rin2 ac2 d2 24k
+Rfb2 out2 d2 47k
+R147_2 d2 0 10k
+Q46_2 drive2 d2 0 N
+R148_2 vcc drive2 620
+C74_2 d2 drive2 510p
+Q45_2 vcc drive2 out2 NP
+Q47_2 0 drive2 out2 P
+C72_2 out2 y2 2200u
+Rload2 y2 0 8
+Ebuf3 in3 0 flute 0 1
+Rtop3 in3 w3 6000
+Rbot3 w3 0 4000
+CinA3 w3 base3 4.7u
+R146_3 vcc base3 62k
+R144_3 base3 0 100k
+Q44_3 vcc base3 em3 N
+R145_3 em3 0 2400
+C68_3 em3 ac3 22u
+Rin3 ac3 d3 24k
+Rfb3 out3 d3 47k
+R147_3 d3 0 10k
+Q46_3 drive3 d3 0 N
+R148_3 vcc drive3 620
+C74_3 d3 drive3 510p
+Q45_3 vcc drive3 out3 NP
+Q47_3 0 drive3 out3 P
+C72_3 out3 y3 2200u
+Rload3 y3 0 8
+Rdummy speaker 0 8
+.options method=gear reltol=0.0002
+.ic V(b1)=0.68 V(b3)=0.68 V(b5)=0.68 V(b2)=0 V(b4)=0 V(b6)=0
+.tran 4u 0.13296778740921322 0 4u
+.end

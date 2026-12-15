@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>佳莺 SDQ-1 · 电子琴实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1250px;padding:0 4vw 40px;font:15px/1.65 system-ui;color:#eeeade;background:#101517}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #354044;padding:19px 0}strong{font-size:22px;letter-spacing:2px}small,p{color:#adbfbe}b,a,output{color:#efbf78}button{background:#242d30;border:1px solid #414b4d;border-radius:7px;padding:8px 14px;color:inherit;cursor:pointer;font:inherit}button:hover,button.on{color:#171919;background:#e5b676}nav{margin:17px 0}nav button{background:none;border:0}article{background:#192023;border:1px solid #313a3c;border-radius:14px;padding:16px;margin:15px 0}img,video,canvas{width:100%;display:block}canvas{height:94px;background:#0c1618;border-radius:7px;margin-top:12px}input{accent-color:#efbf78;vertical-align:middle}
+#piano{position:relative;aspect-ratio:100/46;container-type:inline-size;filter:drop-shadow(0 9px 5px #0008);margin:0 auto 22px;max-width:970px}
+#piano svg{width:100%;height:100%;position:absolute}
+#bed{position:absolute;left:12%;right:3%;bottom:5%;height:38%;background:#101617;touch-action:none;user-select:none}
+#bed button{position:absolute;padding:0;border:1px solid #312b26;border-radius:0 0 .55cqw .55cqw;height:100%;background:linear-gradient(#b6aca0,#f2e9da 30%,#fff7ea 94%,#c2b7a5 95%);color:#716356;font:bold 1.4cqw monospace;display:flex;align-items:end;justify-content:center;padding-bottom:1.6cqw}
+#bed .dark{background:linear-gradient(95deg,#413934,#141414 22%,#211e1e 84%,#050505);height:58%;color:#d8cdc0;z-index:1;box-shadow:0 .6cqw .3cqw #0009,inset 0 -.8cqw #090909}
+#bed button.down{background:#efb764;transform:translateY(.45cqw);color:#36281b}
+#controls{position:absolute;left:2%;width:9%;top:58%;display:grid;justify-items:center;gap:1cqw}
+#controls button{font:bold 1.45cqw system-ui;width:100%;padding:.5cqw 0;border-radius:.5cqw}
+#knob{width:5cqw;height:5cqw;border-radius:100%;background:radial-gradient(#333,#111);box-shadow:0 3px 5px #000;position:relative}
+
+#knob input{position:absolute;inset:0;width:100%;margin:0;opacity:0;cursor:ew-resize}
+@media(max-width:650px){body{padding:0 2vw}article{padding:9px}button{padding:6px 9px}nav{gap:4px}#bed button{font-size:1.8cqw}}
+select,input[type=number]{color:#f3d09b;background:#101517;border:1px solid #475354;border-radius:5px;padding:7px;width:98px}#params label{display:grid;gap:4px;color:#afbfbe}summary{cursor:pointer;color:#efbf78;margin:14px 0}audio{max-width:100%}#viewport{height:clamp(360px,52vh,680px);background:radial-gradient(ellipse at center,#263c44,#101719);border-radius:10px;margin:12px 0}
+#viewport canvas{height:100%;background:none;margin:0;touch-action:none;cursor:grab}
+</style><link rel="stylesheet" href="flow.css">
+<header><strong>佳莺 SDQ-1</strong><small>电子琴实验室　/　29 键双音色　·　DC 6 V</small></header>
+<nav><button class="on">模拟演奏</button><button>电路工作台</button><button>实物与图纸</button><button>3D 拆解</button></nav>
+<div class="row"><label>声源 <select id="backend" style="width:180px"><option value="spice">ngspice · 完整网表</option><option value="wasm">WASM · 实时电路</option><option value="fast">实时分段近似</option></select></label><label><input id="acoustic" type="checkbox"> 录音响应校准</label><small>取消勾选可听 8 Ω 负载原声</small></div><main>
+<div id="piano">
+<svg viewBox="0 0 1000 460">
+<defs><linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#2991d4"/><stop offset=".53" stop-color="#126db3"/><stop offset="1" stop-color="#074479"/></linearGradient><pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#094a80"/></pattern></defs>
+<path d="M3 445V199Q4 66 215 10C377 -28 450 102 650 115L980 144Q997 145 997 162V445Q997 457 985 457H16Q3 457 3 445" fill="url(#blue)" stroke="#317eb2" stroke-width="4"/>
+<rect x="7" y="201" width="985" height="52" rx="7" fill="#09538c" stroke="#4188b7"/>
+<circle cx="268" cy="109" r="85" fill="url(#mesh)"/>
+<path d="M226 107L268 83L310 107L268 131Z" fill="#ebd69c"/>
+<text x="268" y="113" font-size="16" text-anchor="middle" fill="#164d77">佳莺</text>
+<path d="M555 155H919M555 162H919M555 169H919M555 176H919" stroke="#094d84" stroke-width="3"/>
+<rect x="651" y="155" width="167" height="21" fill="#ecdaac"/><text x="734" y="171" text-anchor="middle" letter-spacing="4">佳莺电子琴</text>
+<rect x="346" y="212" width="308" height="29" rx="2" fill="#ead9ac"/><text x="500" y="234" text-anchor="middle" font-size="21" letter-spacing="3">SDQ-1　双音色电子琴</text>
+</svg>
+<div id="controls"><div id="knob"><input type="range" aria-label="音量旋钮" value="40"></div><button id="tone">单簧管</button><button id="power" class="on">电源 通</button></div><div id="bed"></div></div>
+<div class="row"><button id="demo">▶ 试听音阶</button><button id="hold">保持音</button><button id="stop">停止</button><label>音量 <input type="range" id="vol" value="40"></label><output id="note"></output></div>
+<p>点击或滑奏琴键，也可按键帽字母演奏。左侧切换音色和电源，空格停止。单音模式，多键按下时高音优先。</p>
+</main>
+<section hidden>
+<article><div class="row" id="stages"></div><p id="detail"></p><div id="flowPanel">
+<div class="bar"><span id="flowInfo"></span><div class="spacer"></div>
+<button id="minusFlow" title="缩小">−</button><button id="zoom" title="适应画面">100%</button><button id="plusFlow" title="放大">＋</button></div>
+<div class="plotScroll"><svg id="schematic" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" aria-label="SDQ-1 动态电路"></svg></div>
+<div id="flowHint"></div>
+<div class="legend"><b>● 〉常规电流</b>　光点越快，电流绝对值越大　<span style="color:#6cefa7">● 正电压</span>　<span style="color:#78a7c4">● 地 0 V</span>　<span style="color:#c499ff">● 负电压</span>　B 基极 · C 集电极 · E 发射极</div>
+<div class="bar"><button id="flowPause">Ⅱ 暂停</button><button id="flowStep" title="暂停并前进一个采样点">单步</button>
+<select id="flowRate" aria-label="回放速度"><option value=".25">¼ ×</option><option value=".5">½ ×</option><option value="1" selected>1 ×</option><option value="2">2 ×</option><option value="4">4 ×</option></select>
+<input type="range" min="0" max="239" value="0" id="flowTime" aria-label="瞬态时间"><output id="flowStamp"></output></div>
+<div id="flowMonitor"><div><span id="probeName"></span><output id="probeValue"></output><small id="probeRange"></small></div><svg viewBox="0 0 500 64" preserveAspectRatio="none" aria-label="当前探针波形"><polyline id="flowGraph" fill="none" stroke="#66e7cf" stroke-width="1.7" vector-effect="non-scaling-stroke"/><path id="flowCursor" d="M0 0V64" stroke="#f5bd61" stroke-width="2"/></svg></div>
+<details id="nodeDetails"><summary>全部节点电压 · 点选查看波形</summary><div id="allNodes"></div></details>
+</div>
+<p class="row"><button id="cut">模拟断开</button><button id="reset">恢复电路</button><button id="test">保持 A 键</button><button id="switch">切换音色</button></p>
+<p>点电压标签看对地电压，点元件看支路电流（三极管取集电极）。同名端口相连。动画将二级分频的一个周期放慢至 8 秒，光点速度按对数缩放。未按键时预览试算琴键，默认电路的回放与声音独立。</p><h2>实琴对照 · 第四个白键</h2>
+<div class="row"><audio id="refAudio" src="AB.wav" controls></audio><button id="compare">保持 C 键</button><small>原片 71.77–77.39 秒　/　按「切换音色」比较两档，按空格停止</small></div>
+<h2>电路求解</h2>
+<div id="spInfo"><p>默认取 ngspice 扬声器两端电压，循环稳定波形。预计算时 W1 为 40%，音量滑块调节播放增益。本机后台重算时才将当前滑块值写入 W1。断路演示和颤音倍率仅用于实时近似。</p>
+<button id="solveSP" hidden>用 ngspice 重算当前键</button> <output id="solveStatus"></output></div><p><select id="format"><option>ngspice</option><option>LTspice</option></select> <button id="exportNet">导出当前接线 .cir</button>　按通电与接通状态导出，忽略断路演示。</p>
+<div class="row"><label>试算琴键 <select id="probe"></select></label><button id="listen">试听 / 停止</button><label>音量 W1 <input type="range" id="benchVol" value="40"></label></div>
+<p id="results" style="color:#78dfce;font:16px/2 monospace"></p>
+<div class="row" id="params"></div><details><summary>其余器件与等效参数</summary><div class="row" id="more"></div></details>
+<p><label>键链 <select id="res"></select> <input id="ohm" type="number" min="0" max="100000" step="1"> Ω</label>　<span id="path"></span></p>
+<details><summary>实时近似模型与缺失参数</summary>
+<p>1R6 暂读 22 kΩ，上端接键链左端。按第 4 个白键约 275 Hz 反推 28 个未标值电阻。键名表示键位，音高保留实琴偏差。多键按下时取最短电阻路径。</p>
+<p>BG1–BG4 按阈值计算 RC 充放电，BG5–BG8 按脉冲电荷和恢复时间判定翻转。K1-a 取长笛高档，K1-c 取单簧管低档。BG9–BG11 按分段导通求 1C13 和 8 Ω 负载电压。</p>
+<p>1C1、1C2 和耦合深度由约 5.1 Hz 的颤音估算。稳压、晶体管参数及功率均为近似，未计电池内阻与输出限流。校准滤波包含扬声器、环境和录音设备影响。<a href="comparison.txt">查看留出片段测量</a></p></details></article></section>
+<section hidden><article><video controls preload="metadata" poster="ref.jpg" src="0.mp4"></video><p><a href="https://www.bilibili.com/video/BV1CDk7B8EqU/">B 站实物演示 · BV1CDk7B8EqU</a>　 /　<a href="佳莺SDQ-1说明书带原理图.pdf">打开完整说明书</a></p><img src="1.jpg"><img src="2.jpg"><img src="3.jpg"></article></section>
+<section hidden><article>
+<div class="row"><strong>SDQ-1</strong><label>拆解程度 <input type="range" id="spread" value="45"></label><button id="home3d">复位视角</button><button id="link3d">查看对应电路</button></div>
+<div id="viewport"></div><output id="inspect">点选器件查看位号，点击琴键试听</output>
+<p>拖动旋转，滚轮缩放。外形按视频估算，内部按电路功能排列。元件位置和尺寸未经实物测绘。</p></article></section>
+<article id="scope"><div class="row"><b>扬声器输出</b><span id="state"></span></div><canvas width="1200" height="120"></canvas></article>
+<script src="../engine/core.js"></script><script src="../engine/runtime.js"></script><script src="realtime.js"></script><script src="circuit.js"></script><script src="bank.js"></script><script src="spice-ui.js"></script><script src="netlist.js"></script><script src="response.js"></script><script src="playback.js"></script><script src="../engine/three.js"></script><script src="../engine/viewer.js"></script><script src="assembly.js"></script><script src="flow-bank.js"></script><script src="diagram.js"></script><script src="flow.js"></script><script src="app.js"></script></html>
+
+

@@ -1,0 +1,298 @@
+JDQ33 integrated reconstruction, provisional
+.model N NPN(IS=1e-14 BF=90 VAF=70 CJE=12p CJC=5p TF=5n)
+.model diode D(IS=1e-12 N=1.2)
+.model NP NPN(IS=1e-13 BF=110 VAF=50)
+.model PP PNP(IS=1e-7 BF=75 VAF=40)
+.model N2 NPN(IS=1e-14 BF=100 VAF=70 CJE=12p CJC=5p TF=5n)
+.model D D(Is=5e-10 N=1.3)
+.model LED D(Is=1e-18 N=2)
+.model Z8 D(BV=8.65 IBV=0.1m)
+.model Z6 D(BV=6.6 IBV=1m)
+Vbat vcc 0 9
+R7 reg c3 3.3k
+R8 tap0 w 10k
+RW1 w b4 8700
+RW2 reg t 8000
+R9 t b3 15k
+R10 reg c4 5.6k
+C5 c3 b4 10.1n
+C6 c4 b3 6.8n
+Q3 c3 b3 0 N
+Q4 c4 b4 0 N
+RK32 reg tap0 1000000000000.0
+R3_1 tap0 tap1 2000
+RK31 reg tap1 1000000000000.0
+R3_2 tap1 tap2 2000
+RK30 reg tap2 1000000000000.0
+R3_3 tap2 tap3 2000
+RK29 reg tap3 1000000000000.0
+R3_4 tap3 tap4 2200
+RK28 reg tap4 1000000000000.0
+R3_5 tap4 tap5 2400
+RK27 reg tap5 1000000000000.0
+R3_6 tap5 tap6 2700
+RK26 reg tap6 1000000000000.0
+R3_7 tap6 tap7 2700
+RK25 reg tap7 1000000000000.0
+R3_8 tap7 tap8 3000
+RK24 reg tap8 1000000000000.0
+R3_9 tap8 tap9 3000
+RK23 reg tap9 1000000000000.0
+R3_10 tap9 tap10 3300
+RK22 reg tap10 1000000000000.0
+R3_11 tap10 tap11 3600
+RK21 reg tap11 1000000000000.0
+R3_12 tap11 tap12 3900
+RK20 reg tap12 1000000000000.0
+R3_13 tap12 tap13 3900
+RK19 reg tap13 1000000000000.0
+R3_14 tap13 tap14 4300
+RK18 reg tap14 1000000000000.0
+R3_15 tap14 tap15 4700
+RK17 reg tap15 0.02
+R3_16 tap15 tap16 4700
+RK16 reg tap16 1000000000000.0
+R3_17 tap16 tap17 5100
+RK15 reg tap17 1000000000000.0
+R3_18 tap17 tap18 5600
+RK14 reg tap18 1000000000000.0
+R3_19 tap18 tap19 5600
+RK13 reg tap19 1000000000000.0
+R3_20 tap19 tap20 6200
+RK12 reg tap20 1000000000000.0
+R3_21 tap20 tap21 6200
+RK11 reg tap21 1000000000000.0
+R3_22 tap21 tap22 6800
+RK10 reg tap22 1000000000000.0
+R3_23 tap22 tap23 7500
+RK9 reg tap23 1000000000000.0
+R3_24 tap23 tap24 7500
+RK8 reg tap24 1000000000000.0
+R3_25 tap24 tap25 8200
+RK7 reg tap25 1000000000000.0
+R3_26 tap25 tap26 9100
+RK6 reg tap26 1000000000000.0
+R3_27 tap26 tap27 9100
+RK5 reg tap27 1000000000000.0
+R3_28 tap27 tap28 10000
+RK4 reg tap28 1000000000000.0
+R3_29 tap28 tap29 10000
+RK3 reg tap29 1000000000000.0
+R3_30 tap29 tap30 11000
+RK2 reg tap30 1000000000000.0
+R3_31 tap30 tap31 12000
+RK1 reg tap31 1000000000000.0
+C7 c4 f0 1000p
+R11 reg f0 1k
+R12 f0 c5 3.9k
+R13 f0 c6 3.9k
+R14 c5 b6 51k
+R15 c6 b5 51k
+C8 c5 b6 1000p
+C9 c6 b5 1000p
+Q5 c5 b5 0 N
+Q6 c6 b6 0 N
+C10 c6 f1 1000p
+R16 reg f1 1k
+R17 f1 c7 3.9k
+R18 f1 c8 3.9k
+R19 c7 b8 51k
+R20 c8 b7 51k
+C11 c7 b8 1000p
+C12 c8 b7 1000p
+Q7 c7 b7 0 N
+Q8 c8 b8 0 N
+C13 c8 f2 1000p
+R21 reg f2 1k
+R22 f2 c9 3.9k
+R23 f2 c10 3.9k
+R24 c9 b10 51k
+R25 c10 b9 51k
+C14 c9 b10 1000p
+C15 c10 b9 1000p
+Q9 c9 b9 0 N
+Q10 c10 b10 0 N
+C17 c11 mix6 1u
+R30 mix6 c8 51k
+C18 mix6 j9 4700p
+R31 j9 y9 10k
+C19 c6 j10 4.7u
+R32 j10 j10a 6.8k
+R33 j10 0 10k
+C20 j10a 0 10n
+R34 j10a y10 20k
+R35 c5 j11 39k
+R36 c7 j11 20k
+R37 j11 0 9.1k
+C21 j11 0 1000p
+R38 j11 y11 4.7k
+R39 c7 j12 39k
+R40 c9 j12 51k
+R41 j12 0 5.1k
+C22 j12 0 47n
+R42 j12 y12 4.3k
+C23 c8 j13 4.7u
+R43 j13 0 10k
+R44 j13 0 20k
+C24 j13 0 22n
+R45 j13 y13 12k
+RK_2 y9 top 1000000000000.0
+RK_3 y10 top 0.02
+RK_4 y11 top 1000000000000.0
+RK_5 y12 top 1000000000000.0
+RK_6 y13 top 1000000000000.0
+RW4a top vol 3k
+RW4b vol 0 2k
+R46 vol input 24k
+C26 input b12 3.3u IC=-0.63
+R47 level input2 20k
+Q12 c12 b12 0 N
+R48 c12 b12 180k
+C28 c12 b12 100p
+R49 pre c12 6.9k
+C29 c12 b13 3.3u IC=3.4
+Q13 drive b13 0 N
+R50 vcc pre 2k
+C30 drive b13 100p
+R51 up anode 6.1
+D1 anode drive diode
+Q14 vcc up out NP
+Q15 0 drive out PP
+C31 out speaker 220u IC=4.5
+Rload speaker vcc 8
+R2_1 vcc r_c1 10k
+R2_2 vcc r_b2 27k
+R2_4W3 vcc r_w 73.9016k
+R2_3 r_w r_b1 12k
+R2_4 vcc r_c2 2k
+C2_1 r_c1 r_b2 1u
+C2_2 r_c2 r_b1 15u
+Q2_1 r_c1 r_b1 0 N2
+Q2_2 r_c2 r_b2 0 N2
+C2_3 r_c2 r_f1 1n
+R2_5 vcc r_f1 3k
+R2_6 r_f1 r_c3 6.8k
+R2_7 r_f1 r_c4 6.8k
+R2_8 r_c3 r_b4 51k
+R2_9 r_c4 r_b3 51k
+C2_4 r_c3 r_b4 1n
+C2_5 r_c4 r_b3 1n
+Q2_3 r_c3 r_b3 0 N2
+Q2_4 r_c4 r_b4 0 N2
+C2_6 r_c4 r_f2 1n
+R2_10 vcc r_f2 3k
+R2_11 r_f2 r_c5 6.8k
+R2_12 r_f2 r_c6 6.8k
+R2_13 r_c5 r_b6 51k
+R2_14 r_c6 r_b5 51k
+C2_7 r_c5 r_b6 1n
+C2_8 r_c6 r_b5 1n
+Q2_5 r_c5 r_b5 0 N2
+Q2_6 r_c6 r_b6 0 N2
+R2_K89 r_c6 r_j15 0.02
+C2_9 r_j15 r_b7 1n
+R2_15 r_b7 0 20k
+Q2_7 r_c7 r_b7 0 N2
+R2_16 vcc r_c7 20k
+D2_1 r_c3 r_c7 D
+D2_2 r_c5 r_c7 D
+D2_4 r_gate r_c3 D
+D2_5 r_gate r_c5 D
+D2_6 r_b9 r_c2 D
+D2_7 r_b12 r_c2 D
+R2_18 vcc r_gate 39k
+R2_19 r_gate r_b9 20k
+R2_20 r_gate r_b11 20k
+R2_21 r_b11 0 20k
+R2_22 vcc r_c9 24k
+Q2_9 r_c9 r_b9 r_b10 N2
+Q2_10 r_heavy r_b10 0 N2
+R2_23 vcc r_heavy 10k
+R2_24 r_lamp r_heavy 510
+D2_led vcc r_lamp LED
+Q2_11 r_b12 r_b11 0 N2
+R2_25 vcc r_b12 51k
+R2_26 vcc r_c12 24k
+Q2_12 r_c12 r_b12 r_b13 N2
+R2_27 vcc r_weak 10k
+Q2_13 r_weak r_b13 0 N2
+R2_28 r_j3 r_g14 20
+D2_8 r_e14 r_g14 D
+C2_12 r_c14 r_a 22n
+C2_13 r_a r_b 22n
+C2_14 r_b r_b14 22n
+R2_29 r_a r_e14 20k
+R2_30 r_b r_e14 20k
+Q2_14 r_c14 r_b14 r_e14 N2
+R2_31 r_c14 r_mix 51k
+R2_32 r_b14 r_c14 1meg
+R2_33 r_reg r_c14 20k
+R2_34 r_reg r_e14 24k
+C2_16 r_e14 0 3.3u
+R2_35 r_j5 r_g15 270
+D2_9 r_e15 r_g15 D
+R2_36 c10 r_b15 150k
+R2_37 r_mix r_c15 150k
+R2_38 r_c15 r_b15 1meg
+R2_39 r_reg r_c15 20k
+R2_40 r_reg r_e15 24k
+C2_17 r_e15 0 2.2u
+Q2_15 r_c15 r_b15 r_e15 N2
+R2_41 r_j8 r_g16 620
+D2_10 r_e16 r_g16 D
+R2_42 c8 r_b16 150k
+R2_43 r_mix r_c16 300k
+R2_44 r_c16 r_b16 1meg
+R2_45 r_reg r_c16 20k
+R2_46 r_reg r_e16 51k
+C2_18 r_e16 0 2.2u
+Q2_16 r_c16 r_b16 r_e16 N2
+C2_15 r_mix r_j9 1u
+R2_4W2a r_j9 level 2500
+R2_4W2b level 0 2500
+R2_K7j3 r_j3 r_heavy 0.02
+R2_K7j5 r_j5 r_weak 0.02
+R2_K7j8 r_j8 vcc 0.02
+R1 reg c1 5.6k
+R2 reg b2 56k
+R3 reg b1 56k
+R4 reg c2 5.6k
+C1 c1 b2 1u
+C2 c2 b1 1u
+Q1 c1 b1 0 N
+Q2 c2 b2 0 N
+C3 c2 lfo 4.7u
+R5 lfo mod 3.3k
+R6 mod c3 15k
+C4 mod 0 1u
+R26 mod env 10k
+C16 env 0 1u
+R27 env b11 22k
+R28 reg c11 2k
+Q11 c11 b11 e11 N
+R29 e11 0 510
+R52 up speaker 390
+R53 vcc snub 300
+R54 snub speaker 15
+C32 speaker up 22n
+R55 vcc z8 2k
+D2 0 z8 Z8
+Q16 vcc z8 reg N
+C33 reg 0 220u
+R2_17 vcc z6 2k
+D2_3 0 z6 Z6
+Q2_8 vcc z6 r_reg N2
+C2_10 r_reg 0 47u
+C2_11 vcc 0 100u
+C25 pre 0 100u
+C27 input2 b12 33u
+CBass c9 y7 4.7u
+RBass y7 0 10k
+CShunt y7 0 22n
+R3_32 y7 d3 12k
+Rcontact d3 top 1e12
+RW3 out b13 62k
+.options method=gear reltol=0.0002
+.ic V(b1)=0.68 V(b2)=0 V(b3)=0.68 V(b4)=0 V(b5)=0.68 V(b6)=0 V(b7)=0.68 V(b8)=0 V(b9)=0.68 V(b10)=0 V(r_b1)=0.68 V(r_b2)=0 V(r_b3)=0.68 V(r_b4)=0 V(r_b5)=0.68 V(r_b6)=0
+.tran 6u 65m 0 6u
+.end

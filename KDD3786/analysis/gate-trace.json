@@ -1,0 +1,40 @@
+{
+  "opt": {
+    "tone": 0,
+    "mode": 1,
+    "style": 5,
+    "W1": 70,
+    "W2": 70,
+    "W3": 75,
+    "W4": 100,
+    "W5": 85,
+    "rate": 48000,
+    "feedback2A": true,
+    "candidate2A": true
+  },
+  "C91_F": 5e-7,
+  "nodes": [
+    "VIB",
+    "CLK3",
+    "TRIG",
+    "ME",
+    "PLUCK",
+    "MP",
+    "MG",
+    "MO",
+    "MW",
+    "LINPUT",
+    "V9",
+    "LSP",
+    "RSP",
+    "LIN",
+    "LE",
+    "LLO",
+    "LB",
+    "LHI",
+    "LOUT"
+  ],
+  "frames": 216000,
+  "peak": 9.999999149430575e-9,
+  "edges": 10330
+}
