@@ -1,16 +1,8 @@
 // LCEDA / EasyEDA Standard 6.5.61. Run in Advanced > Extensions > Run Script.
-// Adds one session-only toolbar button. No design writes or external services.
+// Optional one-shot native export. No toolbar registration, design writes or external services.
 (function (api, $) {
   'use strict';
-  const id = 'keyboard-export-three';
-  const existing = $('#' + id);
-  if (existing.length) return;
-  const button = api('createToolbarButton', {
-    text: '导出三件', title: '当前原理图全部子页 · JSON + Protel + PDF', fordoctype: 'sch'
-  });
-  if (!button || !button.length) throw Error('无法创建标准版工具栏按钮');
-  button.attr('id', id);
-  let busy = false;
+  $('#keyboard-export-three').remove(); // Retire the previous session-only shortcut.
 
   function requireState(ok, reason) {
     if (!ok) throw Error(reason);
@@ -84,16 +76,7 @@
                  '请核对本地引擎、线宽和页数');
     pressFirst(pdf);
   }
-  button.on('click', async function (event) {
-    event.preventDefault();
-    if (busy) return;
-    busy = true;
-    try {
-      await exportSet();
-    } catch (err) {
-      $.messager.error('导出中止，已下载的文件会保留。' + err.message);
-    } finally {
-      busy = false;
-    }
+  exportSet().catch(err => {
+    $.messager.error('导出中止，已下载的文件会保留。' + err.message);
   });
 })(api, $);
