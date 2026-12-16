@@ -58,15 +58,25 @@ def protel(f):
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
-def check_downloads(folder,date):
+def check_downloads(folder,date,latest=False):
     manifest=[]
     paths=[]
-    candidates={x:protel(x) for x in folder.glob('01-Power_'+date+'*.net')}
+    candidates={}
+    for x in folder.glob('*_'+date+'*.net'):
+        if not re.fullmatch(r'\d\d-.+_'+re.escape(date)+r'(?: \(\d+\))?\.net',x.name):
+            continue
+        candidates[x]=protel(x)
     for name,count in names.items():
         stem=name.replace(' ','-')
         filename=stem+'_'+date
         src=folder/('SCH_'+filename+'.json')
         pdf=folder/('Schematic_'+filename+'.pdf')
+        if latest:
+            def newest(file):
+                versions=[x for x in folder.glob(file.stem+'*'+file.suffix)
+                          if re.fullmatch(re.escape(file.stem)+r'(?: \(\d+\))?'+re.escape(file.suffix),x.name)]
+                return max(versions,key=lambda x:x.stat().st_mtime_ns)
+            src,pdf=newest(src),newest(pdf)
         doc=json.loads(src.read_bytes())
         assert doc['title']==name and str(doc['docType'])=='5'
         pages=doc['schematics']
@@ -82,9 +92,11 @@ def check_downloads(folder,date):
             assert re.sub(r'\s','',frame).upper() in text,(name,i,title)
             if name=='Jiaying SDQ-1' and i==1:assert '01POWERSUPPLYANDREFERENCE' in text
         refs,groups,labels=schematic(doc)
-        hits=[f for f,(r,n) in candidates.items() if r==refs and set(n.values())==groups]
-        assert len(hits)==1,(name,hits)
-        net=hits[0]
+        hits=[f for f,(r,n) in candidates.items() if r==refs and set(n.values())==groups
+              and all(n.get(k)==pads for k,pads in labels.items())]
+        assert hits,(name,'no matching Protel netlist')
+        # Equivalent downloads can have different ordering or a different active sheet.
+        net=min(hits,key=lambda x:abs(x.stat().st_mtime_ns-src.stat().st_mtime_ns))
         nn=candidates[net][1]
         assert len(nn)==len(set(nn.values()))
         for k,pads in labels.items():
@@ -132,5 +144,10 @@ def package(folder,date):
         for f in files:assert z.read(f.relative_to(dest).as_posix())==f.read_bytes()
     print(output,output.stat().st_size)
 if __name__=='__main__':
-    if len(sys.argv)!=3:raise SystemExit('native_export.py DOWNLOAD_DIRECTORY YYYY-MM-DD')
-    package(Path(sys.argv[1]),sys.argv[2])
+    if len(sys.argv)==4 and sys.argv[3]=='--check-latest':
+        manifest,_=check_downloads(Path(sys.argv[1]),sys.argv[2],latest=True)
+        for row in manifest:print(row[0],row[-2])
+    elif len(sys.argv)==3:
+        package(Path(sys.argv[1]),sys.argv[2])
+    else:
+        raise SystemExit('native_export.py DOWNLOAD_DIRECTORY YYYY-MM-DD [--check-latest]')
