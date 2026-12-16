@@ -86,3 +86,7 @@ KDD3786/analysis/contact-stereo.wav
 /SDQ-1/eda/Jiaying-SDQ-1.svg
 /SDQ-1/lceda-inspect.cjs
 /eda-workbench/RELEASES.md
+
+# Local EDA exports with online sheet identifiers
+/output/pdf/LCEDA-Standard/
+/output/pdf/LCEDA-Native/
